@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Токени візуальної системи</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+</style>
+</helmet>
+<div style="width: 1280px; height: 1420px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px; padding: 56px; overflow: hidden; background: #FFFFFF; color: #121A16; font-family: Roboto, system-ui, sans-serif">
+
+<header style="display: flex; flex-direction: column; gap: 8px">
+<h1 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 40px; line-height: 48px; font-weight: 600; letter-spacing: -0.01em">Візуальна система</h1>
+<div style="font-size: 16px; line-height: 24px; color: #4D5B54">To-do app · Ф1a · назви ролей збігаються з Theme.kt</div>
+</header>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+<section style="display: flex; flex-direction: column; gap: 20px; padding: 24px; background: #F1F4EE; border-radius: 24px">
+<h2 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 24px; font-weight: 600">Світла тема</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 12px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; box-sizing: border-box; border: 1px solid #D3D9D2; border-radius: 12px; background: #F1F4EE"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">background · surface</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#F1F4EE · тло екрана й листів</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; box-sizing: border-box; border: 1px solid #D3D9D2; border-radius: 12px; background: #FFFFFF"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">tile</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#FFFFFF · плитка, панель вкладок</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; box-sizing: border-box; border: 1px solid #D3D9D2; border-radius: 12px; background: #E6EBE3"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">surfaceContainerHigh</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#E6EBE3 · скелет, натиснутий стан</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #121A16"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">onSurface</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#121A16 · основний текст</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #4D5B54"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">onSurfaceVariant</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#4D5B54 · рядок мети, іконки</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #77847C"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">outline</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#77847C · чекбокс p4, шеврони</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #D3D9D2"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">outlineVariant</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#D3D9D2 · межі чипів і панелі</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #0B5B45"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">primary</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#0B5B45 · дії, час на сьогодні</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #CBEBDC"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">primaryContainer</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#CBEBDC · активна вкладка, токени</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #C5F04A"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">tertiaryContainer</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#C5F04A · лише кнопка «+»</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #B3261E"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">error</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#B3261E · прострочене, p1, помилки</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #27312C"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">inverseSurface</div>
+<div style="font-size: 12px; line-height: 16px; color: #4D5B54">#27312C · snackbar з Undo</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 4px">
+<h3 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 600">Пріоритет</h3>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; align-items: center; gap: 10px">
+<span aria-hidden="true" style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border: 3px solid #B3261E; background: #FBDAD5; border-radius: 7px"></span>
+<span style="font-size: 12px; line-height: 16px; color: #4D5B54"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #121A16">p1</strong>#B3261E · рамка 3 dp, заливка</span>
+</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<span aria-hidden="true" style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #BF7300; background: #FBEACB; border-radius: 7px"></span>
+<span style="font-size: 12px; line-height: 16px; color: #4D5B54"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #121A16">p2</strong>#BF7300 · рамка 2 dp, заливка</span>
+</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<span aria-hidden="true" style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #2866C4; border-radius: 7px"></span>
+<span style="font-size: 12px; line-height: 16px; color: #4D5B54"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #121A16">p3</strong>#2866C4 · рамка 2 dp</span>
+</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<span aria-hidden="true" style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span>
+<span style="font-size: 12px; line-height: 16px; color: #4D5B54"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #121A16">p4</strong>#77847C · рамка 1,5 dp</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px; padding: 24px; background: #0C1310; color: #E4EBE6; border-radius: 24px">
+<h2 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 24px; font-weight: 600">Темна тема</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 12px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; box-sizing: border-box; border: 1px solid #34423B; border-radius: 12px; background: #0C1310"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">background · surface</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#0C1310 · тло екрана й листів</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; box-sizing: border-box; border: 1px solid #34423B; border-radius: 12px; background: #1C2822"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">tile</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#1C2822 · плитка, панель вкладок</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; box-sizing: border-box; border: 1px solid #34423B; border-radius: 12px; background: #242F2A"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">surfaceContainerHigh</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#242F2A · скелет, натиснутий стан</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #E4EBE6"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">onSurface</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#E4EBE6 · основний текст</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #A5B3AB"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">onSurfaceVariant</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#A5B3AB · рядок мети, іконки</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #83918A"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">outline</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#83918A · чекбокс p4, шеврони</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #34423B"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">outlineVariant</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#34423B · межі чипів і панелі</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #7FDDB8"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">primary</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#7FDDB8 · дії, час на сьогодні</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #0E4F3C"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">primaryContainer</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#0E4F3C · активна вкладка, токени</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #C5F04A"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">tertiaryContainer</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#C5F04A · лише кнопка «+»</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #FFB4AB"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">error</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#FFB4AB · прострочене, p1, помилки</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="height: 48px; margin-bottom: 4px; border-radius: 12px; background: #E4EBE6"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 500">inverseSurface</div>
+<div style="font-size: 12px; line-height: 16px; color: #A5B3AB">#E4EBE6 · snackbar з Undo</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 4px">
+<h3 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 600">Пріоритет</h3>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; align-items: center; gap: 10px">
+<span aria-hidden="true" style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border: 3px solid #FFB4AB; background: #5C1A14; border-radius: 7px"></span>
+<span style="font-size: 12px; line-height: 16px; color: #A5B3AB"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #E4EBE6">p1</strong>#FFB4AB · рамка 3 dp, заливка</span>
+</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<span aria-hidden="true" style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #F0B14E; background: #40300C; border-radius: 7px"></span>
+<span style="font-size: 12px; line-height: 16px; color: #A5B3AB"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #E4EBE6">p2</strong>#F0B14E · рамка 2 dp, заливка</span>
+</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<span aria-hidden="true" style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #86B6FF; border-radius: 7px"></span>
+<span style="font-size: 12px; line-height: 16px; color: #A5B3AB"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #E4EBE6">p3</strong>#86B6FF · рамка 2 dp</span>
+</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<span aria-hidden="true" style="flex: none; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #83918A; border-radius: 7px"></span>
+<span style="font-size: 12px; line-height: 16px; color: #A5B3AB"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #E4EBE6">p4</strong>#83918A · рамка 1,5 dp</span>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+<section style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0 0 12px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 24px; font-weight: 600">Типографіка</h2>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2">
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 30px; line-height: 36px; font-weight: 600; letter-spacing: -0.01em">Сьогодні</span>
+<span style="flex: none; text-align: right; font-size: 13px; line-height: 18px; color: #4D5B54">headlineMedium · Geologica 600 · 30/36</span>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2">
+<span style="font-size: 22px; line-height: 28px; font-weight: 500">Назва в деталях</span>
+<span style="flex: none; text-align: right; font-size: 13px; line-height: 18px; color: #4D5B54">titleLarge · системний 500 · 22/28</span>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2">
+<span style="font-size: 16px; line-height: 22px">Зустріч із бухгалтером</span>
+<span style="flex: none; text-align: right; font-size: 13px; line-height: 18px; color: #4D5B54">bodyLarge · системний 400 · 16/22</span>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2">
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 600">Прострочені</span>
+<span style="flex: none; text-align: right; font-size: 13px; line-height: 18px; color: #4D5B54">titleSmall · Geologica 600 · 15/20</span>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2">
+<span style="font-size: 14px; line-height: 20px; font-weight: 500">Перенести всі…</span>
+<span style="flex: none; text-align: right; font-size: 13px; line-height: 18px; color: #4D5B54">labelLarge · системний 500 · 14/20</span>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2">
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">09:30 · 3 дні · # Робота</span>
+<span style="flex: none; text-align: right; font-size: 13px; line-height: 18px; color: #4D5B54">bodySmall · системний 400 · 13/18</span>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2; border-bottom: 1px solid #D3D9D2">
+<span style="font-size: 12px; line-height: 16px; font-weight: 500">Майбутні</span>
+<span style="flex: none; text-align: right; font-size: 13px; line-height: 18px; color: #4D5B54">labelMedium · системний 500 · 12/16</span>
+</div>
+<p style="margin: 12px 0 0; font-size: 13px; line-height: 18px; color: #4D5B54">Міжлітерний інтервал усюди 0 замість типових для Material 3 значень 0,25–0,5 sp. Системний шрифт на Android це Roboto.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0 0 12px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 24px; font-weight: 600">Форма й відступи</h2>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; align-items: end; padding: 20px 16px; background: #F1F4EE; border-radius: 24px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span aria-hidden="true" style="width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span>
+<span style="text-align: center; font-size: 12px; line-height: 16px; color: #4D5B54"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #121A16">7 dp</strong>чекбокс 22 dp</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span aria-hidden="true" style="width: 72px; height: 36px; box-sizing: border-box; border: 1px solid #D3D9D2; background: #FFFFFF; border-radius: 10px"></span>
+<span style="text-align: center; font-size: 12px; line-height: 16px; color: #4D5B54"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #121A16">10 dp</strong>чип, індикатор вкладки</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span aria-hidden="true" style="width: 56px; height: 56px; background: #C5F04A; border-radius: 18px"></span>
+<span style="text-align: center; font-size: 12px; line-height: 16px; color: #4D5B54"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #121A16">18 dp</strong>кнопка «+»</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span aria-hidden="true" style="display: flex; flex-direction: column; gap: 3px; width: 84px">
+<span style="height: 22px; background: #FFFFFF; border-radius: 20px 20px 6px 6px"></span>
+<span style="height: 22px; background: #FFFFFF; border-radius: 6px"></span>
+<span style="height: 22px; background: #FFFFFF; border-radius: 6px 6px 20px 20px"></span>
+</span>
+<span style="text-align: center; font-size: 12px; line-height: 16px; color: #4D5B54"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #121A16">20 / 6 dp</strong>група плиток, проміжок 3 dp</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span aria-hidden="true" style="width: 84px; height: 48px; box-sizing: border-box; border: 1px solid #D3D9D2; border-bottom: 0; background: #FFFFFF; border-radius: 28px 28px 0 0"></span>
+<span style="text-align: center; font-size: 12px; line-height: 16px; color: #4D5B54"><strong style="display: block; font-size: 13px; line-height: 18px; font-weight: 500; color: #121A16">28 dp</strong>верх листа</span>
+</div>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-top: 12px; padding: 12px 0; border-top: 1px solid #D3D9D2">
+<span style="font-size: 16px; line-height: 22px">Поля екрана</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">12 dp</span>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2">
+<span style="font-size: 16px; line-height: 22px">Між групами плиток</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">12 dp</span>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2">
+<span style="font-size: 16px; line-height: 22px">Мінімальна ціль дотику</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">48 × 48 dp</span>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2">
+<span style="font-size: 16px; line-height: 22px">Рядок задачі</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">від 52 dp, з рядком мети 69 dp</span>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #D3D9D2; border-bottom: 1px solid #D3D9D2">
+<span style="font-size: 16px; line-height: 22px">Відступ підзадачі</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">24 dp на рівень</span>
+</div>
+</section>
+
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1420}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

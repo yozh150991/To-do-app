@@ -1,0 +1,43 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-12-05T18:05:35Z" },
+  "title": "To-do app — дизайн Ф1a",
+  "launch": { "view": "canvas" },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": { "x": 0, "y": 0, "w": 390, "h": 844, "title": "Сьогодні", "is_interactive": true },
+    "Inbox.dc.html": { "x": 470, "y": 0, "w": 390, "h": 844, "title": "Вхідні", "is_interactive": true },
+    "Upcoming.dc.html": { "x": 940, "y": 0, "w": 390, "h": 844, "title": "Майбутні", "is_interactive": true },
+    "Browse.dc.html": { "x": 1410, "y": 0, "w": 390, "h": 844, "title": "Огляд", "is_interactive": true },
+    "TaskDetail.dc.html": { "x": 1880, "y": 0, "w": 390, "h": 844, "title": "Деталі задачі", "is_interactive": true },
+    "QuickAdd.dc.html": { "x": 2350, "y": 0, "w": 390, "h": 400, "title": "Quick Add", "is_interactive": true },
+    "TodayDark.dc.html": { "x": 0, "y": 1200, "w": 390, "h": 844, "title": "Сьогодні · темна" },
+    "QuickAddDark.dc.html": { "x": 470, "y": 1200, "w": 390, "h": 400, "title": "Quick Add · темна" },
+    "Tokens.dc.html": { "x": 940, "y": 1200, "w": 1280, "h": 1420, "title": "Токени" },
+    "StateEmpty.dc.html": { "x": 0, "y": 2980, "w": 390, "h": 844, "title": "Вхідні · порожньо" },
+    "StateSwipe.dc.html": { "x": 470, "y": 2980, "w": 390, "h": 844, "title": "Жести й виконання" },
+    "StateDetailEmpty.dc.html": { "x": 940, "y": 2980, "w": 390, "h": 844, "title": "Деталі · поля не задано" },
+    "StatePl200.dc.html": { "x": 1410, "y": 2980, "w": 390, "h": 844, "title": "Польська · шрифт 200 %" }
+  },
+  "order": [
+    "Main.dc.html",
+    "Inbox.dc.html",
+    "Upcoming.dc.html",
+    "Browse.dc.html",
+    "TaskDetail.dc.html",
+    "QuickAdd.dc.html",
+    "TodayDark.dc.html",
+    "QuickAddDark.dc.html",
+    "Tokens.dc.html",
+    "StateEmpty.dc.html",
+    "StateSwipe.dc.html",
+    "StateDetailEmpty.dc.html",
+    "StatePl200.dc.html"
+  ],
+  "notes": {
+    "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 2740 },
+    "row-dark": { "x": 0, "y": 940, "text": "Темна тема й токени", "kind": "title1", "maxW": 2220 },
+    "row-states": { "x": 0, "y": 2720, "text": "Стани · перша партія", "kind": "title1", "maxW": 1800 }
+  },
+  "designSystems": []
+}
