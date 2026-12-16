@@ -17,7 +17,16 @@
     "StateEmpty.dc.html": { "x": 0, "y": 2980, "w": 390, "h": 844, "title": "Вхідні · порожньо" },
     "StateSwipe.dc.html": { "x": 470, "y": 2980, "w": 390, "h": 844, "title": "Жести й виконання" },
     "StateDetailEmpty.dc.html": { "x": 940, "y": 2980, "w": 390, "h": 844, "title": "Деталі · поля не задано" },
-    "StatePl200.dc.html": { "x": 1410, "y": 2980, "w": 390, "h": 844, "title": "Польська · шрифт 200 %" }
+    "StatePl200.dc.html": { "x": 1410, "y": 2980, "w": 390, "h": 844, "title": "Польська · шрифт 200 %" },
+    "StateSkeleton.dc.html": { "x": 0, "y": 4204, "w": 390, "h": 844, "title": "Сьогодні · завантаження" },
+    "StateDbError.dc.html": { "x": 470, "y": 4204, "w": 390, "h": 844, "title": "Помилка відкриття бази" },
+    "StateLongTitle.dc.html": { "x": 940, "y": 4204, "w": 390, "h": 844, "title": "Довга назва й помилка збереження" },
+    "StateDatePicker.dc.html": { "x": 1410, "y": 4204, "w": 390, "h": 844, "title": "Вибір дати", "is_interactive": true },
+    "StateProjectPicker.dc.html": { "x": 1880, "y": 4204, "w": 390, "h": 844, "title": "Вибір проєкту", "is_interactive": true },
+    "StateDrag.dc.html": { "x": 2350, "y": 4204, "w": 390, "h": 844, "title": "Вхідні · перетягування" },
+    "StateCompleted.dc.html": { "x": 2820, "y": 4204, "w": 390, "h": 844, "title": "Вхідні · показано виконані" },
+    "StateTodayDone.dc.html": { "x": 3290, "y": 4204, "w": 390, "h": 844, "title": "Сьогодні · усе виконано", "is_interactive": true },
+    "StateUpcomingEmpty.dc.html": { "x": 3760, "y": 4204, "w": 390, "h": 844, "title": "Майбутні · порожньо" }
   },
   "order": [
     "Main.dc.html",
@@ -32,12 +41,22 @@
     "StateEmpty.dc.html",
     "StateSwipe.dc.html",
     "StateDetailEmpty.dc.html",
-    "StatePl200.dc.html"
+    "StatePl200.dc.html",
+    "StateSkeleton.dc.html",
+    "StateDbError.dc.html",
+    "StateLongTitle.dc.html",
+    "StateDatePicker.dc.html",
+    "StateProjectPicker.dc.html",
+    "StateDrag.dc.html",
+    "StateCompleted.dc.html",
+    "StateTodayDone.dc.html",
+    "StateUpcomingEmpty.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 2740 },
     "row-dark": { "x": 0, "y": 940, "text": "Темна тема й токени", "kind": "title1", "maxW": 2220 },
-    "row-states": { "x": 0, "y": 2720, "text": "Стани · перша партія", "kind": "title1", "maxW": 1800 }
+    "row-states": { "x": 0, "y": 2720, "text": "Стани · перша партія", "kind": "title1", "maxW": 1800 },
+    "row-states-2": { "x": 0, "y": 3944, "text": "Стани · друга партія", "kind": "title1", "maxW": 4150 }
   },
   "designSystems": []
 }

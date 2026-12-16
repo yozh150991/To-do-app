@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Вибір дати</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;family=Roboto+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #989D98; color: #121A16; font-family: Roboto, system-ui, sans-serif">
+<a href="StateSwipe.dc.html" aria-label="Закрити вибір дати" style="flex: none; display: block; height: 96px"></a>
+<div role="dialog" aria-label="Запланувати «Подзвонити мамі»" style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; padding: 0 12px 24px; background: #F1F4EE; border-radius: 28px 28px 0 0">
+<div aria-hidden="true" style="align-self: center; width: 36px; height: 4px; margin: 10px 0 10px; border-radius: 2px; background: #77847C"></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 4px 8px 12px">
+<h2 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 20px; line-height: 26px; font-weight: 600">Запланувати</h2>
+<div style="font-size: 14px; line-height: 20px; color: #4D5B54">Подзвонити мамі · зараз сьогодні о 18:00</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 4px; background: #FFFFFF; border-radius: 20px 20px 6px 6px">
+<button style="display: flex; align-items: center; gap: 14px; width: 100%; min-height: 52px; box-sizing: border-box; padding: 0 16px; border-radius: 14px; font-size: 16px; line-height: 22px">
+<span style="flex: none; color: #4D5B54"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg></span>
+<span style="flex: 1; min-width: 0;">Сьогодні</span>
+<span style="flex: none; font-size: 14px; line-height: 20px; color: #4D5B54">сб</span>
+</button>
+<button aria-current="true" style="display: flex; align-items: center; gap: 14px; width: 100%; min-height: 52px; box-sizing: border-box; padding: 0 16px; border-radius: 14px; background: #CBEBDC; font-size: 16px; line-height: 22px">
+<span style="flex: none; color: #0B5B45"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18h14M7.5 18a4.5 4.5 0 0 1 9 0M12 6v4M9.5 8.5L12 6l2.5 2.5"></path><path d="M4 21h16"></path></svg></span>
+<span style="flex: 1; min-width: 0; font-weight: 500; color: #062A1F;">Завтра</span>
+<span style="flex: none; font-size: 14px; line-height: 20px; color: #4D5B54">нд</span>
+</button>
+<button style="display: flex; align-items: center; gap: 14px; width: 100%; min-height: 52px; box-sizing: border-box; padding: 0 16px; border-radius: 14px; font-size: 16px; line-height: 22px">
+<span style="flex: none; color: #4D5B54"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16M10 13l3 2.5-3 2.5"></path></svg></span>
+<span style="flex: 1; min-width: 0;">Наступного тижня</span>
+<span style="flex: none; font-size: 14px; line-height: 20px; color: #4D5B54">пн, 7 груд.</span>
+</button>
+<button style="display: flex; align-items: center; gap: 14px; width: 100%; min-height: 52px; box-sizing: border-box; padding: 0 16px; border-radius: 14px; font-size: 16px; line-height: 22px">
+<span style="flex: none; color: #4D5B54"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16M3 3l18 18"></path></svg></span>
+<span style="flex: 1; min-width: 0;">Без дати</span>
+<span style="flex: none; font-size: 14px; line-height: 20px; color: #4D5B54"></span>
+</button>
+</div>
+<div style="display: flex; flex-direction: column; margin-top: 3px; padding: 6px 8px 8px; background: #FFFFFF; border-radius: 6px">
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 0 0 4px 8px">
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 600">Грудень 2026</span>
+<span style="display: flex">
+<button aria-label="Попередній місяць" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #4D5B54"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6l-6 6 6 6"></path></svg></button>
+<button aria-label="Наступний місяць" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #4D5B54"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6l6 6-6 6"></path></svg></button>
+</span>
+</div>
+<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); padding: 2px 0 4px"><span style="text-align: center; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">пн</span><span style="text-align: center; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">вт</span><span style="text-align: center; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">ср</span><span style="text-align: center; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">чт</span><span style="text-align: center; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">пт</span><span style="text-align: center; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">сб</span><span style="text-align: center; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">нд</span></div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr))">
+<button style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #77847C"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">30</span></button>
+<button aria-label="1 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">1</span></button>
+<button aria-label="2 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">2</span></button>
+<button aria-label="3 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">3</span></button>
+<button aria-label="4 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">4</span></button>
+<button aria-label="5 грудня" aria-current="date" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px; border: 1.5px solid #0B5B45; box-sizing: border-box; color: #0B5B45">5</span></button>
+<button aria-label="6 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px; background: #0B5B45; color: #FFFFFF">6</span></button>
+<button aria-label="7 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">7</span></button>
+<button aria-label="8 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">8</span></button>
+<button aria-label="9 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">9</span></button>
+<button aria-label="10 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">10</span></button>
+<button aria-label="11 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">11</span></button>
+<button aria-label="12 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">12</span></button>
+<button aria-label="13 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">13</span></button>
+<button aria-label="14 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">14</span></button>
+<button aria-label="15 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">15</span></button>
+<button aria-label="16 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">16</span></button>
+<button aria-label="17 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">17</span></button>
+<button aria-label="18 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">18</span></button>
+<button aria-label="19 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">19</span></button>
+<button aria-label="20 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">20</span></button>
+<button aria-label="21 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">21</span></button>
+<button aria-label="22 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">22</span></button>
+<button aria-label="23 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">23</span></button>
+<button aria-label="24 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">24</span></button>
+<button aria-label="25 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">25</span></button>
+<button aria-label="26 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">26</span></button>
+<button aria-label="27 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">27</span></button>
+<button aria-label="28 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">28</span></button>
+<button aria-label="29 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">29</span></button>
+<button aria-label="30 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">30</span></button>
+<button aria-label="31 грудня" style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #121A16"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">31</span></button>
+<button style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #77847C"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">1</span></button>
+<button style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #77847C"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">2</span></button>
+<button style="display: flex; align-items: center; justify-content: center; height: 44px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 15px; line-height: 20px; font-weight: 500; color: #77847C"><span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 13px">3</span></button>
+</div>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; margin-top: 3px; padding: 4px 4px 4px 16px; background: #FFFFFF; border-radius: 6px 6px 20px 20px">
+<span style="color: #4D5B54"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2.5"></path></svg></span>
+<span style="flex: 1; font-size: 15px; line-height: 20px">Час</span>
+<button style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 12px; background: #CBEBDC; color: #062A1F; font-size: 15px; line-height: 20px; font-weight: 500">18:00</button>
+<button style="min-height: 44px; padding: 0 12px; font-size: 15px; line-height: 20px; font-weight: 500; color: #0B5B45">Без часу</button>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
