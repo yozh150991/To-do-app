@@ -28,7 +28,14 @@
     "StateTodayDone.dc.html": { "x": 3290, "y": 4204, "w": 390, "h": 844, "title": "Сьогодні · усе виконано", "is_interactive": true },
     "StateUpcomingEmpty.dc.html": { "x": 3760, "y": 4204, "w": 390, "h": 844, "title": "Майбутні · порожньо" },
     "WideExpanded.dc.html": { "x": 0, "y": 5428, "w": 1280, "h": 800, "title": "Широкий екран · список і деталі", "is_interactive": true },
-    "WideMedium.dc.html": { "x": 1360, "y": 5428, "w": 720, "h": 1024, "title": "Планшет · деталі поверх списку", "is_interactive": true }
+    "WideMedium.dc.html": { "x": 1360, "y": 5428, "w": 720, "h": 1024, "title": "Планшет · деталі поверх списку", "is_interactive": true },
+    "StateLowSpace.dc.html": { "x": 4230, "y": 4204, "w": 390, "h": 844, "title": "Бракує місця для оновлення" },
+    "StateImportReport.dc.html": { "x": 4700, "y": 4204, "w": 390, "h": 844, "title": "Звіт невдалого відновлення" },
+    "StateInvalidInput.dc.html": { "x": 5170, "y": 4204, "w": 390, "h": 844, "title": "Деталі · помилки введення" },
+    "WebOtherTab.dc.html": { "x": 0, "y": 6808, "w": 1280, "h": 800, "title": "Web · відкрито в іншій вкладці" },
+    "WebNoWebGL.dc.html": { "x": 1360, "y": 6808, "w": 1280, "h": 800, "title": "Web · немає WebGL 2" },
+    "WebNoStorage.dc.html": { "x": 2720, "y": 6808, "w": 1280, "h": 800, "title": "Web · сховище недоступне" },
+    "WebPersistHint.dc.html": { "x": 4080, "y": 6808, "w": 1280, "h": 800, "title": "Web · підказка про постійне сховище" }
   },
   "order": [
     "Main.dc.html",
@@ -54,14 +61,22 @@
     "StateTodayDone.dc.html",
     "StateUpcomingEmpty.dc.html",
     "WideExpanded.dc.html",
-    "WideMedium.dc.html"
+    "WideMedium.dc.html",
+    "StateLowSpace.dc.html",
+    "StateImportReport.dc.html",
+    "StateInvalidInput.dc.html",
+    "WebOtherTab.dc.html",
+    "WebNoWebGL.dc.html",
+    "WebNoStorage.dc.html",
+    "WebPersistHint.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 2740 },
     "row-dark": { "x": 0, "y": 940, "text": "Темна тема й токени", "kind": "title1", "maxW": 2220 },
     "row-states": { "x": 0, "y": 2720, "text": "Стани · перша партія", "kind": "title1", "maxW": 1800 },
-    "row-states-2": { "x": 0, "y": 3944, "text": "Стани · друга партія", "kind": "title1", "maxW": 4150 },
-    "row-wide": { "x": 0, "y": 5168, "text": "Широкий екран", "kind": "title1", "maxW": 2080 }
+    "row-states-2": { "x": 0, "y": 3944, "text": "Стани · друга партія", "kind": "title1", "maxW": 5560 },
+    "row-wide": { "x": 0, "y": 5168, "text": "Широкий екран", "kind": "title1", "maxW": 2080 },
+    "row-web": { "x": 0, "y": 6548, "text": "Web · стани помилок і сховища", "kind": "title1", "maxW": 5360 }
   },
   "designSystems": []
 }
