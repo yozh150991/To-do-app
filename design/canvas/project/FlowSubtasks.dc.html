@@ -15,8 +15,135 @@ a{color:inherit;text-decoration:none}a:hover{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left}
 </style>
 </helmet>
-<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #989D98; color: #121A16; font-family: Roboto, system-ui, sans-serif">
-<a aria-label="Закрити деталі" style="flex: none; display: block; height: 72px"></a><div style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; padding: 0 12px 24px; background: #F1F4EE; border-radius: 28px 28px 0 0"><div aria-hidden="true" style="align-self: center; width: 36px; height: 4px; margin: 10px 0 14px; border-radius: 2px; background: #77847C"></div><div style="display: flex; flex-direction: column; gap: 3px"><div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 20px"><button aria-label="Виконати «Записатися до лікаря»" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center"><span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span></button><div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px"><div style="font-size: 22px; line-height: 28px; font-weight: 500">Записатися до лікаря</div><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54"><span>Вхідні</span></div></div></div></div><div style="margin-top: 8px"><div style="display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 0 0 8px"><h2 style="margin: 0; display: flex; gap: 8px; align-items: baseline; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600">Підзадачі<span style="font-size: 14px; color: #4D5B54; font-weight: 400">1/2</span></h2><button aria-label="Згорнути підзадачі" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #4D5B54"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button></div></div><div style="display: flex; flex-direction: column; gap: 3px"><div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 20px 20px 6px 6px"><button aria-label="Виконати «Знайти номер поліса»" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center"><span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span></button><div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px"><div style="font-size: 16px; line-height: 22px">Знайти номер поліса</div><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54"><span>Вхідні</span></div></div></div></div><div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 6px"><button aria-label="Повернути «Узяти направлення»" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center"><span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #0B5B45; background: #0B5B45; border-radius: 7px"></span></button><div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0"><div style="font-size: 16px; line-height: 22px; color: #4D5B54; text-decoration: line-through">Узяти направлення</div></div></div><button style="display: flex; align-items: center; gap: 14px; min-height: 52px; padding: 0 16px; background: #FFFFFF; border-radius: 6px 6px 20px 20px; font-size: 14px; line-height: 20px; color: #0B5B45; font-weight: 500"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg>Додати підзадачу</button></div><p style="margin: 12px 8px 0; font-size: 13px; line-height: 18px; color: #4D5B54">До 4 рівнів вкладеності. Підзадача з власними підзадачами має лічильник і шеврон; у списку гілку можна згорнути.</p></div>
+<div style="position: relative; isolation: isolate; width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #F1F4EE; color: #121A16; font-family: Roboto, system-ui, sans-serif">
+<div aria-hidden="true" inert style="position: absolute; inset: 0; z-index: -1; display: flex; flex-direction: column">
+<main style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 52px 12px 0">
+
+<header style="display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 0 0 8px 8px">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<h1 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 30px; line-height: 36px; font-weight: 600">Вхідні</h1>
+<div style="font-size: 14px; line-height: 20px; color: #4D5B54">6 задач</div>
+</div>
+<div style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #4D5B54">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5.5" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="12" cy="18.5" r="1.7"></circle></svg>
+</div>
+</header>
+
+<section aria-label="Задачі" style="display: flex; flex-direction: column; gap: 3px">
+
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 20px 20px 6px 6px">
+<div style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 3px solid #B3261E; background: #FBDAD5; border-radius: 7px"></span>
+</div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<span style="font-size: 16px; line-height: 22px">Оплатити рахунок за інтернет</span>
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<span style="display: flex; align-items: center; gap: 4px">
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg>
+пн 10:00
+</span>
+<span style="display: flex; align-items: center; gap: 4px">
+<svg role="img" aria-label="Дедлайн" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10M7 20h10M8.5 4v3.2c0 .9.4 1.7 1.1 2.3L12 12l2.4-2.5c.7-.6 1.1-1.4 1.1-2.3V4M8.5 20v-3.2c0-.9.4-1.7 1.1-2.3L12 12l2.4 2.5c.7.6 1.1 1.4 1.1 2.3V20"></path></svg>
+30 груд.
+</span>
+<span style="display: flex; align-items: center">
+<svg role="img" aria-label="Є опис" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14M5 12h14M5 17h8"></path></svg>
+</span>
+</span>
+</div>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 6px">
+<div style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #BF7300; background: #FBEACB; border-radius: 7px"></span>
+</div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<div style="font-size: 16px; line-height: 22px">Подзвонити мамі</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<span style="display: flex; align-items: center; gap: 4px; font-weight: 500; color: #0B5B45">
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg>
+Сьогодні 18:00
+</span>
+</div>
+</div>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 6px">
+<div style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #BF7300; background: #FBEACB; border-radius: 7px"></span>
+</div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<div style="font-size: 16px; line-height: 22px">Стоматолог</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<span style="display: flex; align-items: center; gap: 4px">
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg>
+ср 15:00
+</span>
+</div>
+</div>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 6px">
+<div style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span>
+</div>
+<div style="flex: 1; min-width: 0; padding: 13px 0; font-size: 16px; line-height: 22px">Записатися до лікаря</div>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 28px; background: #FFFFFF; border-radius: 6px">
+<div style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span>
+</div>
+<div style="flex: 1; min-width: 0; padding: 13px 0; font-size: 16px; line-height: 22px">Знайти номер поліса</div>
+</div>
+
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 6px 6px 20px 20px">
+<div style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span>
+</div>
+<div style="flex: 1; min-width: 0; padding: 13px 0; font-size: 16px; line-height: 22px">Купити молоко</div>
+</div>
+
+</section>
+
+</main>
+
+
+<div role="status" style="flex: none; display: flex; align-items: center; justify-content: space-between; gap: 4px; margin: 0 12px 8px; min-height: 48px; padding: 0 2px 0 16px; background: #27312C; color: #ECF1EC; border-radius: 14px; font-size: 14px; line-height: 20px">
+<span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Виконано: Купити хліб</span>
+<div style="flex: none; min-height: 48px; padding: 0 12px; font-weight: 700; color: #7FDDB8">Відмінити</div>
+<div style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #ECF1EC"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></div>
+</div>
+
+<nav aria-label="Основна навігація" style="flex: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; padding: 8px 8px 22px; background: #FFFFFF; border-top: 1px solid #D3D9D2">
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 700; color: #062A1F">
+<span style="width: 56px; height: 30px; border-radius: 10px; background: #CBEBDC; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l2.2-7.1A2 2 0 0 1 8.1 4.5h7.8a2 2 0 0 1 1.9 1.4L20 13v4.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V13z"></path><path d="M4 13h4.5l1 2.5h5l1-2.5H20"></path></svg>
+</span>
+Вхідні
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16"></path><rect x="10" y="12.5" width="4" height="4" rx="1" fill="currentColor" stroke="none"></rect></svg>
+</span>
+Сьогодні
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16M8 13.5h2.5M13.5 13.5H16M8 16.5h2.5"></path></svg>
+</span>
+Майбутні
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2"></rect><rect x="13" y="4" width="7" height="7" rx="2"></rect><rect x="4" y="13" width="7" height="7" rx="2"></rect><rect x="13" y="13" width="7" height="7" rx="2"></rect></svg>
+</span>
+Огляд
+</div>
+</nav>
+<div style="position: absolute; inset: 0; background: rgba(0, 0, 0, 0.32)"></div>
+</div>
+<a aria-label="Закрити деталі" style="flex: none; display: block; height: 72px"></a><div style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; padding: 0 12px 24px; background: #F1F4EE; border-radius: 28px 28px 0 0"><div aria-hidden="true" style="align-self: center; width: 36px; height: 4px; margin: 10px 0 14px; border-radius: 2px; background: #77847C"></div><div style="display: flex; flex-direction: column; gap: 3px"><div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 20px"><button aria-label="Виконати «Записатися до лікаря»" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center"><span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span></button><div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px"><div style="font-size: 22px; line-height: 28px; font-weight: 500">Записатися до лікаря</div><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54"><span>Вхідні</span></div></div></div></div><div style="margin-top: 8px"><div style="display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 0 0 8px"><h2 style="margin: 0; display: flex; gap: 8px; align-items: baseline; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600">Підзадачі<span style="font-size: 14px; color: #4D5B54; font-weight: 400">1/2</span></h2><button aria-label="Згорнути підзадачі" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #4D5B54"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button></div></div><div style="display: flex; flex-direction: column; gap: 3px"><div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 20px 20px 6px 6px"><button aria-label="Виконати «Знайти номер поліса»" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center"><span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span></button><div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px"><div style="font-size: 16px; line-height: 22px">Знайти номер поліса</div><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54"><span>Вхідні</span></div></div></div></div><div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 6px"><button aria-label="Повернути «Узяти направлення»" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center"><span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #0B5B45; background: #0B5B45; border-radius: 7px"></span></button><div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0"><div style="font-size: 16px; line-height: 22px; color: #4D5B54; text-decoration: line-through">Узяти направлення</div></div></div><button style="display: flex; align-items: center; gap: 14px; min-height: 52px; padding: 0 16px; background: #FFFFFF; border-radius: 6px 6px 20px 20px; font-size: 14px; line-height: 20px; color: #0B5B45; font-weight: 500"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg>Додати підзадачу</button><p style="margin: 12px 8px 0; font-size: 13px; line-height: 18px; color: #4D5B54">До 4 рівнів вкладеності. Підзадача з власними підзадачами має лічильник і шеврон; у списку гілку можна згорнути.</p></div></div>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>

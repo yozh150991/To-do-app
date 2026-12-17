@@ -370,7 +370,7 @@ object Dimens {
 }
 
 // ---------------------------------------------------------------------------------------------
-// Motion (ADR-009, artboard "Рух і виконання")
+// Motion and haptics (ADR-009, ADR-010, artboard "Рух і виконання")
 // ---------------------------------------------------------------------------------------------
 
 /**
@@ -388,11 +388,27 @@ object AppMotion {
     /** A sheet (Quick Add, task details) enters from the bottom (medium4). */
     const val SheetEnterMillis = 400
 
-    /** A sheet leaves; the details pane on an expanded screen fades; snackbar and FAB (short4). */
+    /**
+     * A sheet leaves; the details pane on an expanded screen fades; snackbar and FAB; a swipe released
+     * before the threshold returns, a swipe past it leaves the edge; dragged rows settle (short4).
+     */
     const val ShortMillis = 200
+
+    /** Long press lifts a row for dragging, with elevation (short3). ADR-010. */
+    const val DragLiftMillis = 150
 
     /** Switching bottom tabs: fade through (medium2). */
     const val TabFadeThroughMillis = 300
+
+    /*
+     * Haptics (ADR-009, ADR-010), android.view.HapticFeedbackConstants:
+     *  - checkbox completes a task ............ CONFIRM (API 30+)
+     *  - swipe crosses the threshold .......... GESTURE_THRESHOLD_ACTIVATE (API 34+)
+     *  - swipe goes back before the threshold . GESTURE_THRESHOLD_DEACTIVATE (API 34+)
+     *  - swipe released past the threshold .... nothing more; on API 30-33 a completing swipe gives CONFIRM
+     *  - long press lifts a row to drag ....... DRAG_START (API 34+)
+     * No haptics on API 26-29, Web and Desktop. No sound.
+     */
 
     /** Movement within the screen. */
     val Standard: Easing = CubicBezierEasing(0.2f, 0f, 0f, 1f)
