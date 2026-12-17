@@ -87,7 +87,27 @@
     "StateBackupDue.dc.html": { "x": 1880, "y": 13324, "w": 390, "h": 844, "title": "Огляд · давня резервна копія" },
     "SettingsXiaomi.dc.html": { "x": 2350, "y": 13324, "w": 390, "h": 844, "title": "Налаштування · Xiaomi" },
     "HomeShortcut.dc.html": { "x": 2820, "y": 13324, "w": 390, "h": 844, "title": "Ярлик і віджет «Нова задача»" },
-    "ImportScript.dc.html": { "x": 3290, "y": 13324, "w": 1280, "h": 800, "title": "Скрипт перенесення · звіт" }
+    "ImportScript.dc.html": { "x": 3290, "y": 13324, "w": 1280, "h": 800, "title": "Скрипт перенесення · звіт" },
+    "F1bProject.dc.html": { "x": 0, "y": 14688, "w": 390, "h": 844, "title": "Проєкт із секціями" },
+    "F1bSectionMenu.dc.html": { "x": 470, "y": 14688, "w": 390, "h": 844, "title": "Меню секції" },
+    "F1bSectionDelete.dc.html": { "x": 940, "y": 14688, "w": 390, "h": 844, "title": "Видалення секції" },
+    "F1bViewOptions.dc.html": { "x": 1410, "y": 14688, "w": 390, "h": 844, "title": "Вигляд проєкту" },
+    "F1bBrowse.dc.html": { "x": 1880, "y": 14688, "w": 390, "h": 844, "title": "Огляд · Ф1b" },
+    "F1bLabels.dc.html": { "x": 2350, "y": 14688, "w": 390, "h": 844, "title": "Мітки" },
+    "F1bLabelMerge.dc.html": { "x": 2820, "y": 14688, "w": 390, "h": 844, "title": "Об’єднання міток" },
+    "F1bLabelPicker.dc.html": { "x": 3290, "y": 14688, "w": 390, "h": 844, "title": "Вибір міток" },
+    "F1bLabel.dc.html": { "x": 3760, "y": 14688, "w": 390, "h": 844, "title": "Мітка" },
+    "F1bDetail.dc.html": { "x": 4230, "y": 14688, "w": 390, "h": 844, "title": "Деталі · Ф1b" },
+    "F1bDuration.dc.html": { "x": 4700, "y": 14688, "w": 390, "h": 844, "title": "Тривалість" },
+    "F1bLinkConfirm.dc.html": { "x": 5170, "y": 14688, "w": 390, "h": 844, "title": "Відкрити посилання" },
+    "F1bBulk.dc.html": { "x": 0, "y": 15792, "w": 390, "h": 844, "title": "Масовий вибір" },
+    "F1bBulkMore.dc.html": { "x": 470, "y": 15792, "w": 390, "h": 844, "title": "Масовий вибір · ще" },
+    "F1bBulkConfirm.dc.html": { "x": 940, "y": 15792, "w": 390, "h": 844, "title": "Масова дія · підтвердження" },
+    "F1bBulkUndo.dc.html": { "x": 1410, "y": 15792, "w": 390, "h": 844, "title": "Масова дія · Відмінити" },
+    "F1bSearch.dc.html": { "x": 1880, "y": 15792, "w": 390, "h": 844, "title": "Пошук" },
+    "F1bSearchEmpty.dc.html": { "x": 2350, "y": 15792, "w": 390, "h": 844, "title": "Пошук · нічого" },
+    "F1bTrash.dc.html": { "x": 2820, "y": 15792, "w": 390, "h": 844, "title": "Кошик" },
+    "F1bTrashEmpty.dc.html": { "x": 3290, "y": 15792, "w": 390, "h": 844, "title": "Очистити кошик" }
   },
   "order": [
     "Main.dc.html",
@@ -172,7 +192,27 @@
     "StateBackupDue.dc.html",
     "SettingsXiaomi.dc.html",
     "HomeShortcut.dc.html",
-    "ImportScript.dc.html"
+    "ImportScript.dc.html",
+    "F1bProject.dc.html",
+    "F1bSectionMenu.dc.html",
+    "F1bSectionDelete.dc.html",
+    "F1bViewOptions.dc.html",
+    "F1bBrowse.dc.html",
+    "F1bLabels.dc.html",
+    "F1bLabelMerge.dc.html",
+    "F1bLabelPicker.dc.html",
+    "F1bLabel.dc.html",
+    "F1bDetail.dc.html",
+    "F1bDuration.dc.html",
+    "F1bLinkConfirm.dc.html",
+    "F1bBulk.dc.html",
+    "F1bBulkMore.dc.html",
+    "F1bBulkConfirm.dc.html",
+    "F1bBulkUndo.dc.html",
+    "F1bSearch.dc.html",
+    "F1bSearchEmpty.dc.html",
+    "F1bTrash.dc.html",
+    "F1bTrashEmpty.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -185,7 +225,8 @@
     "row-later-2": { "x": 0, "y": 9244, "text": "Пізніші фази · темна тема й тиждень", "kind": "title1", "maxW": 3160 },
     "row-reminders": { "x": 0, "y": 10604, "text": "Ф1a · нагадування", "kind": "title1", "maxW": 3160 },
     "row-flows": { "x": 0, "y": 11964, "text": "Ф1a · підзадачі, проєкти, резервна копія, налаштування", "kind": "title1", "maxW": 5090 },
-    "row-todoist": { "x": 0, "y": 13064, "text": "Ф1a · перехід із Todoist (ADR-015)", "kind": "title1", "maxW": 4570 }
+    "row-todoist": { "x": 0, "y": 13064, "text": "Ф1a · перехід із Todoist (ADR-015)", "kind": "title1", "maxW": 4570 },
+    "row-f1b": { "x": 0, "y": 14428, "text": "Ф1b · проєкти, секції, мітки, масові дії, пошук, кошик", "kind": "title1", "maxW": 5560 }
   },
   "designSystems": []
 }
