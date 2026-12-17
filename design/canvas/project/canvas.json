@@ -157,7 +157,16 @@
     "F4Complete.dc.html": { "x": 1410, "y": 23976, "w": 390, "h": 844, "title": "Віджет · виконання" },
     "F4States.dc.html": { "x": 1880, "y": 23976, "w": 390, "h": 844, "title": "Віджет · стани" },
     "F4Config.dc.html": { "x": 2350, "y": 23976, "w": 390, "h": 844, "title": "Налаштування віджета · рядок і заголовок" },
-    "F4UpcomingDark.dc.html": { "x": 2820, "y": 23976, "w": 390, "h": 844, "title": "Віджет «Майбутні» · темна" }
+    "F4UpcomingDark.dc.html": { "x": 2820, "y": 23976, "w": 390, "h": 844, "title": "Віджет «Майбутні» · темна" },
+    "F6aFilters.dc.html": { "x": 0, "y": 25340, "w": 390, "h": 844, "title": "Фільтри · список" },
+    "F6aBuilder.dc.html": { "x": 470, "y": 25340, "w": 390, "h": 844, "title": "Конструктор фільтра" },
+    "F6aFieldPicker.dc.html": { "x": 940, "y": 25340, "w": 390, "h": 844, "title": "Вибір умови · семантика дат" },
+    "F6aQuery.dc.html": { "x": 1410, "y": 25340, "w": 390, "h": 844, "title": "Запит текстом" },
+    "F6aQueryError.dc.html": { "x": 1880, "y": 25340, "w": 390, "h": 844, "title": "Запит з помилкою" },
+    "F6aSmartView.dc.html": { "x": 2350, "y": 25340, "w": 390, "h": 844, "title": "Smart View · результат" },
+    "F6aGroupSort.dc.html": { "x": 2820, "y": 25340, "w": 390, "h": 844, "title": "Групувати й сортувати" },
+    "F6aImportReview.dc.html": { "x": 3290, "y": 25340, "w": 390, "h": 844, "title": "Імпортований фільтр · перевірка" },
+    "F6aTemplateApply.dc.html": { "x": 3760, "y": 25340, "w": 390, "h": 844, "title": "Застосувати шаблон" }
   },
   "order": [
     "Main.dc.html",
@@ -312,7 +321,16 @@
     "F4Complete.dc.html",
     "F4States.dc.html",
     "F4Config.dc.html",
-    "F4UpcomingDark.dc.html"
+    "F4UpcomingDark.dc.html",
+    "F6aFilters.dc.html",
+    "F6aBuilder.dc.html",
+    "F6aFieldPicker.dc.html",
+    "F6aQuery.dc.html",
+    "F6aQueryError.dc.html",
+    "F6aSmartView.dc.html",
+    "F6aGroupSort.dc.html",
+    "F6aImportReview.dc.html",
+    "F6aTemplateApply.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -332,7 +350,8 @@
     "row-f2-2": { "x": 0, "y": 19624, "text": "Ф2 · темна тема й широкий екран", "kind": "title1", "maxW": 4990 },
     "row-f3": { "x": 0, "y": 20988, "text": "Ф3 · нагадування: кілька, повтор, сповіщення, доставка", "kind": "title1", "maxW": 4620 },
     "row-f3-2": { "x": 0, "y": 22352, "text": "Ф3 · темна тема й широкий екран", "kind": "title1", "maxW": 3630 },
-    "row-f4": { "x": 0, "y": 23716, "text": "Ф4 · віджети: розміри, екземпляри, джерело, стани", "kind": "title1", "maxW": 3210 }
+    "row-f4": { "x": 0, "y": 23716, "text": "Ф4 · віджети: розміри, екземпляри, джерело, стани", "kind": "title1", "maxW": 3210 },
+    "row-f6a": { "x": 0, "y": 25080, "text": "Ф6a · фільтри, Smart Views, шаблони", "kind": "title1", "maxW": 4150 }
   },
   "designSystems": []
 }
