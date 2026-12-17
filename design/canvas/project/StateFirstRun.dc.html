@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Сьогодні · перший запуск</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&amp;icon_names=add,calendar_month,grid_view,inbox,today,upload_file&amp;display=block" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #F1F4EE; color: #121A16; font-family: Roboto, system-ui, sans-serif">
+<main style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 52px 12px 0">
+<header style="display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 0 0 8px 8px">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<h1 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 30px; line-height: 36px; font-weight: 600">Сьогодні</h1>
+<div style="font-size: 14px; line-height: 20px; color: #4D5B54">сб, 5 грудня</div>
+</div>
+</header>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #FFFFFF; border-radius: 16px">
+<h2 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 22px; line-height: 28px; font-weight: 600">Почнімо</h2>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #4D5B54">Тут будуть задачі на сьогодні. Якщо задачі вже є в іншому застосунку чи резервній копії, перенесіть їх зараз: відновлення працює лише в порожнє сховище.</p>
+<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 4px">
+<a href="FlowImportPreview.dc.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 20px; border-radius: 16px; background: #0B5B45; color: #FFFFFF; font-size: 14px; line-height: 20px; font-weight: 500; text-align: center"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 18px">upload_file</span>Відновити з файлу…</a>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #4D5B54">Підходить резервна копія цього застосунку або файл, який створює скрипт перенесення з Todoist.</p>
+</div>
+<div style="display: flex; flex-direction: column; padding: 4px 0 0">
+<p style="margin: 0 8px 8px; font-size: 14px; line-height: 20px; color: #4D5B54">Або почніть з нуля. Дату, проєкт і пріоритет можна писати просто в назві — торкніться прикладу:</p>
+<a href="QuickAdd.dc.html" aria-label="Спробувати: Подзвонити мамі завтра о 18" style="display: flex; align-items: center; gap: 4px; min-height: 52px; padding: 0 8px 0 4px; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 52px 100% / calc(100% - 52px) 1px">
+<span style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #0B5B45"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 20px">add</span></span>
+<span style="flex: 1; font-size: 16px; line-height: 22px">Подзвонити мамі <span style="padding: 1px 4px; border-radius: 6px; background: #CBEBDC; color: #062A1F">завтра о 18</span></span></a>
+<a href="QuickAdd.dc.html" aria-label="Спробувати: Купити фарбу #Дім" style="display: flex; align-items: center; gap: 4px; min-height: 52px; padding: 0 8px 0 4px; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 52px 100% / calc(100% - 52px) 1px">
+<span style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #0B5B45"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 20px">add</span></span>
+<span style="flex: 1; font-size: 16px; line-height: 22px">Купити фарбу <span style="padding: 1px 4px; border-radius: 6px; background: #CBEBDC; color: #062A1F">#Дім</span></span></a>
+<a href="QuickAdd.dc.html" aria-label="Спробувати: Оплатити рахунок p1" style="display: flex; align-items: center; gap: 4px; min-height: 52px; padding: 0 8px 0 4px; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 52px 100% / calc(100% - 52px) 1px">
+<span style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #0B5B45"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 20px">add</span></span>
+<span style="flex: 1; font-size: 16px; line-height: 22px">Оплатити рахунок <span style="padding: 1px 4px; border-radius: 6px; background: #CBEBDC; color: #062A1F">p1</span></span></a>
+</div>
+</main>
+<a href="QuickAdd.dc.html" aria-label="Додати задачу" style="position: absolute; right: 16px; bottom: 103px; width: 56px; height: 56px; border-radius: 16px; background: #C5F04A; color: #172100; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 2px rgba(18, 26, 22, 0.3), 0 2px 6px 2px rgba(18, 26, 22, 0.15)">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 26px">add</span>
+</a>
+<nav aria-label="Основна навігація" style="flex: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; padding: 8px 8px 22px; background: #FFFFFF; border-top: 1px solid #D3D9D2">
+<a href="Inbox.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">inbox</span>
+</span>
+Вхідні
+</a>
+<a href="Main.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 700; color: #062A1F">
+<span style="width: 56px; height: 30px; border-radius: 10px; background: #CBEBDC; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">today</span>
+</span>
+Сьогодні
+</a>
+<a href="Upcoming.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">calendar_month</span>
+</span>
+Майбутні
+</a>
+<a href="Browse.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">grid_view</span>
+</span>
+Огляд
+</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

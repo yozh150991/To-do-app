@@ -79,7 +79,15 @@
     "Settings.dc.html": { "x": 4230, "y": 12224, "w": 390, "h": 844, "title": "Налаштування" },
     "FlowClearData.dc.html": { "x": 4700, "y": 12224, "w": 390, "h": 844, "title": "Видалити всі дані" },
     "WideLarge.dc.html": { "x": 3520, "y": 5608, "w": 1440, "h": 900, "title": "Широкий · large (1200–1599)" },
-    "WideXL.dc.html": { "x": 5040, "y": 5608, "w": 1920, "h": 1080, "title": "Широкий · extra-large (від 1600)" }
+    "WideXL.dc.html": { "x": 5040, "y": 5608, "w": 1920, "h": 1080, "title": "Широкий · extra-large (від 1600)" },
+    "StateFirstRun.dc.html": { "x": 0, "y": 13324, "w": 390, "h": 844, "title": "Сьогодні · перший запуск" },
+    "FlowImportPreview.dc.html": { "x": 470, "y": 13324, "w": 390, "h": 844, "title": "Перевірка файлу з Todoist" },
+    "FlowImportDone.dc.html": { "x": 940, "y": 13324, "w": 390, "h": 844, "title": "Перенесено з Todoist" },
+    "FlowTodoistDeferred.dc.html": { "x": 1410, "y": 13324, "w": 390, "h": 844, "title": "Лишилися в Todoist" },
+    "StateBackupDue.dc.html": { "x": 1880, "y": 13324, "w": 390, "h": 844, "title": "Огляд · давня резервна копія" },
+    "SettingsXiaomi.dc.html": { "x": 2350, "y": 13324, "w": 390, "h": 844, "title": "Налаштування · Xiaomi" },
+    "HomeShortcut.dc.html": { "x": 2820, "y": 13324, "w": 390, "h": 844, "title": "Ярлик і віджет «Нова задача»" },
+    "ImportScript.dc.html": { "x": 3290, "y": 13324, "w": 1280, "h": 800, "title": "Скрипт перенесення · звіт" }
   },
   "order": [
     "Main.dc.html",
@@ -156,7 +164,15 @@
     "FlowRestoreDone.dc.html",
     "FlowMoveAll.dc.html",
     "Settings.dc.html",
-    "FlowClearData.dc.html"
+    "FlowClearData.dc.html",
+    "StateFirstRun.dc.html",
+    "FlowImportPreview.dc.html",
+    "FlowImportDone.dc.html",
+    "FlowTodoistDeferred.dc.html",
+    "StateBackupDue.dc.html",
+    "SettingsXiaomi.dc.html",
+    "HomeShortcut.dc.html",
+    "ImportScript.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -168,7 +184,8 @@
     "row-later": { "x": 0, "y": 8044, "text": "Пізніші фази · ескізи", "kind": "title1", "maxW": 5560 },
     "row-later-2": { "x": 0, "y": 9244, "text": "Пізніші фази · темна тема й тиждень", "kind": "title1", "maxW": 3160 },
     "row-reminders": { "x": 0, "y": 10604, "text": "Ф1a · нагадування", "kind": "title1", "maxW": 3160 },
-    "row-flows": { "x": 0, "y": 11964, "text": "Ф1a · підзадачі, проєкти, резервна копія, налаштування", "kind": "title1", "maxW": 5090 }
+    "row-flows": { "x": 0, "y": 11964, "text": "Ф1a · підзадачі, проєкти, резервна копія, налаштування", "kind": "title1", "maxW": 5090 },
+    "row-todoist": { "x": 0, "y": 13064, "text": "Ф1a · перехід із Todoist (ADR-015)", "kind": "title1", "maxW": 4570 }
   },
   "designSystems": []
 }
