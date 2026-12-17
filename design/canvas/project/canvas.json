@@ -193,7 +193,12 @@
     "F7WebOffline.dc.html": { "x": 4560, "y": 29432, "w": 1440, "h": 900, "title": "Web · без мережі" },
     "F7WebSignIn.dc.html": { "x": 6080, "y": 29432, "w": 1440, "h": 900, "title": "Web · перший вхід" },
     "F7WebCleared.dc.html": { "x": 7600, "y": 29432, "w": 1440, "h": 900, "title": "Web · браузер очистив сховище" },
-    "F7WebPhone.dc.html": { "x": 9120, "y": 29432, "w": 360, "h": 780, "title": "Web · телефон, 360 px" }
+    "F7WebPhone.dc.html": { "x": 9120, "y": 29432, "w": 360, "h": 780, "title": "Web · телефон, 360 px" },
+    "F8Window.dc.html": { "x": 0, "y": 30852, "w": 1440, "h": 900, "title": "Desktop · вікно застосунку" },
+    "F8GlobalQuickAdd.dc.html": { "x": 1520, "y": 30852, "w": 1440, "h": 900, "title": "Desktop · глобальне швидке додавання" },
+    "F8Tray.dc.html": { "x": 3040, "y": 30852, "w": 1440, "h": 900, "title": "Desktop · меню в треї" },
+    "F8Notification.dc.html": { "x": 4560, "y": 30852, "w": 1440, "h": 900, "title": "Desktop · системне сповіщення" },
+    "F8Settings.dc.html": { "x": 6080, "y": 30852, "w": 1440, "h": 900, "title": "Desktop · налаштування ПК і нагадувань" }
   },
   "order": [
     "Main.dc.html",
@@ -384,7 +389,12 @@
     "F7WebOffline.dc.html",
     "F7WebSignIn.dc.html",
     "F7WebCleared.dc.html",
-    "F7WebPhone.dc.html"
+    "F7WebPhone.dc.html",
+    "F8Window.dc.html",
+    "F8GlobalQuickAdd.dc.html",
+    "F8Tray.dc.html",
+    "F8Notification.dc.html",
+    "F8Settings.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -408,7 +418,8 @@
     "row-f6a": { "x": 0, "y": 25080, "text": "Ф6a · фільтри, Smart Views, шаблони", "kind": "title1", "maxW": 4150 },
     "row-f6c": { "x": 0, "y": 26444, "text": "Ф1b за ADR-016 і Ф6c · виконані, копії, налаштування, історія, коментарі", "kind": "title1", "maxW": 5090 },
     "row-f6b": { "x": 0, "y": 27808, "text": "Ф6b · дошка й календар", "kind": "title1", "maxW": 4150 },
-    "row-f7": { "x": 0, "y": 29172, "text": "Ф7 · Web", "kind": "title1", "maxW": 9480 }
+    "row-f7": { "x": 0, "y": 29172, "text": "Ф7 · Web", "kind": "title1", "maxW": 9480 },
+    "row-f8": { "x": 0, "y": 30592, "text": "Ф8 · Desktop (Windows)", "kind": "title1", "maxW": 7520 }
   },
   "designSystems": []
 }
