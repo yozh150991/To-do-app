@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Рух і виконання</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+code{font-family: "Roboto Mono", ui-monospace, monospace; font-size: 13px}
+</style>
+</helmet>
+<div style="width: 1280px; height: 1100px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px; padding: 48px; background: #FFFFFF; color: #121A16; font-family: Roboto, system-ui, sans-serif">
+<header style="display: flex; flex-direction: column; gap: 8px">
+<h1 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 40px; line-height: 48px; font-weight: 600">Рух і виконання</h1>
+<div style="font-size: 16px; line-height: 24px; color: #4D5B54">Переходи на токенах тривалості й кривих Material 3; рух лише там, де пояснює зміну стану (ADR-009)</div>
+</header>
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 22px; font-weight: 600">Виконання задачі</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 20px; background: #F1F4EE; border-radius: 24px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 8px">
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600">1. Дотик</span>
+<span style="flex: none; font-size: 13px; line-height: 18px; color: #0B5B45; font-weight: 500">0 мс</span>
+</div>
+<div style="height: 128px; display: flex; flex-direction: column; justify-content: center; gap: 8px">
+<div aria-hidden="true" style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 20px">
+<span style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center"><span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #2866C4; border-radius: 7px"></span></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<span style="font-size: 16px; line-height: 22px; ">Полити квіти</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">Дім</span>
+</span>
+</div>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #4D5B54">Чекбокс p3 у рядку. Ціль дотику 48 dp.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 20px; background: #F1F4EE; border-radius: 24px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 8px">
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600">2. Галочка</span>
+<span style="flex: none; font-size: 13px; line-height: 18px; color: #0B5B45; font-weight: 500">0–150 мс</span>
+</div>
+<div style="height: 128px; display: flex; flex-direction: column; justify-content: center; gap: 8px">
+<div aria-hidden="true" style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 20px">
+<span style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center"><span style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; box-sizing: border-box; background: #0B5B45; border-radius: 7px; color: #FFFFFF"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<span style="font-size: 16px; line-height: 22px; color: #4D5B54; text-decoration: line-through">Полити квіти</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">Дім</span>
+</span>
+</div>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #4D5B54">Заливка <code>primary</code> і галочка, 150 мс (short3), standard. Одночасно вібрація <code>CONFIRM</code>.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 20px; background: #F1F4EE; border-radius: 24px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 8px">
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600">3. Рядок згортається</span>
+<span style="flex: none; font-size: 13px; line-height: 18px; color: #0B5B45; font-weight: 500">150–450 мс</span>
+</div>
+<div style="height: 128px; display: flex; flex-direction: column; justify-content: center; gap: 8px">
+<div aria-hidden="true" style="height: 30px; overflow: hidden; opacity: 0.45; border-radius: 14px"><div aria-hidden="true" style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 20px">
+<span style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center"><span style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; box-sizing: border-box; background: #0B5B45; border-radius: 7px; color: #FFFFFF"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<span style="font-size: 16px; line-height: 22px; color: #4D5B54; text-decoration: line-through">Полити квіти</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">Дім</span>
+</span>
+</div></div>
+<div aria-hidden="true" style="align-self: center; font-size: 13px; line-height: 18px; color: #4D5B54">рядки нижче піднімаються</div>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #4D5B54">Висота й прозорість до 0 за 300 мс (medium2), standard. Сусідні рядки зсуваються тією ж кривою.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 20px; background: #F1F4EE; border-radius: 24px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 8px">
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600">4. Snackbar</span>
+<span style="flex: none; font-size: 13px; line-height: 18px; color: #0B5B45; font-weight: 500">450–650 мс</span>
+</div>
+<div style="height: 128px; display: flex; flex-direction: column; justify-content: center; gap: 8px">
+<div aria-hidden="true" style="display: flex; align-items: center; justify-content: space-between; gap: 4px; min-height: 48px; padding: 6px 2px 6px 14px; background: #27312C; color: #ECF1EC; border-radius: 14px; font-size: 14px; line-height: 20px">
+<span style="min-width: 0">Виконано: Полити квіти</span>
+<span style="flex: none; padding: 0 8px; font-weight: 700; color: #7FDDB8">Відмінити</span>
+<span style="flex: none; width: 32px; height: 48px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>
+</div>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #4D5B54">З’являється fade за 200 мс (short4); FAB піднімається над ним тією ж кривою. «Відмінити» повертає рядок зворотним згортанням.</p>
+</li>
+</ol>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 22px; font-weight: 600">Переходи</h2>
+<table style="width: 100%; border-collapse: collapse; font-size: 14px; line-height: 20px; border-bottom: 1px solid #D3D9D2"><tr><th style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2; font-weight: 500; color: #4D5B54; font-size: 13px; line-height: 18px">Перехід</th><th style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2; font-weight: 500; color: #4D5B54; font-size: 13px; line-height: 18px">Шаблон Material 3</th><th style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2; font-weight: 500; color: #4D5B54; font-size: 13px; line-height: 18px">Тривалість</th><th style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2; font-weight: 500; color: #4D5B54; font-size: 13px; line-height: 18px">Крива</th><th style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2; font-weight: 500; color: #4D5B54; font-size: 13px; line-height: 18px">Зі зменшеним рухом</th></tr><tr><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Виконання задачі</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">—</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">150 мс + 300 мс</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">standard</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Галочка без анімації, рядок зникає одразу</td></tr><tr><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">«+» → Quick Add</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Лист знизу; FAB — fade</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">400 мс (medium4)</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">emphasized decelerate</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Лист з’являється одразу</td></tr><tr><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Закрити Quick Add, деталі</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Лист униз</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">200 мс (short4)</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">emphasized accelerate</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Зникає одразу</td></tr><tr><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Рядок → деталі (телефон)</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Лист знизу на висоту вмісту</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">400 мс (medium4)</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">emphasized decelerate</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Лист з’являється одразу</td></tr><tr><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Рядок → деталі (expanded)</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Панель — fade</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">200 мс (short4)</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">standard</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Без змін: fade і так без руху</td></tr><tr><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Перемикання вкладок</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Fade through</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">300 мс (medium2)</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">standard</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Миттєва заміна</td></tr><tr><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Snackbar і підйом FAB</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Fade; FAB зсувається</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">200 мс (short4)</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">standard</td><td style="padding: 12px 16px; text-align: left; vertical-align: top; border-top: 1px solid #D3D9D2">Fade лишається, FAB без руху</td></tr></table>
+<ul style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 22px; color: #4D5B54">
+<li><b style="color: #121A16">standard</b> <code>cubic-bezier(0.2, 0, 0, 1)</code> — рух у межах екрана.</li>
+<li><b style="color: #121A16">emphasized decelerate</b> <code>cubic-bezier(0.05, 0.7, 0.1, 1)</code> — вхід на екран; <b style="color: #121A16">emphasized accelerate</b> <code>cubic-bezier(0.3, 0, 0.8, 0.15)</code> — вихід.</li>
+<li><b style="color: #121A16">Зменшений рух</b>: Android «Вимкнути анімацію» (масштаб тривалості 0), Web і Desktop <code>prefers-reduced-motion: reduce</code>. Зміна стану лишається, переміщення зникає.</li>
+<li><b style="color: #121A16">Вібрація</b> лише на виконання, <code>HapticFeedbackConstants.CONFIRM</code> (Android 11+); на Android 8–10, Web і Desktop її немає. Звуку немає.</li>
+</ul>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1100}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,5 +1,7 @@
 package io.github.yozh150991.todo.ui
 
+import androidx.compose.animation.core.CubicBezierEasing
+import androidx.compose.animation.core.Easing
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ColorScheme
@@ -44,7 +46,8 @@ import androidx.compose.ui.unit.sp
  * One rule for dates in a task row: neutral onSurfaceVariant by default; today -> primary, Medium;
  * overdue -> error, Medium, with the alert icon. The icon is a calendar when a date is written and
  * a clock when only the time is (Today, Upcoming). A deadline has the hourglass icon; the flag icon
- * means priority.
+ * means priority. A deadline in a row reads "сьогодні", "ще 3 дні" within 7 days and the date
+ * ("30 груд.") further out, never a bare number of days: that would read as a duration (ADR-009).
  */
 
 // ---------------------------------------------------------------------------------------------
@@ -197,7 +200,15 @@ private fun appTypography(display: FontFamily): Typography = Typography(
         fontWeight = FontWeight.SemiBold,
         fontSize = 30.sp,
         lineHeight = 36.sp,
-        letterSpacing = (-0.3).sp,
+        letterSpacing = 0.sp,
+    ),
+    // Title of a sheet, a dialog or a pushed screen: "Резервна копія", "Перенести 1 прострочену".
+    headlineSmall = TextStyle(
+        fontFamily = display,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 24.sp,
+        lineHeight = 30.sp,
+        letterSpacing = 0.sp,
     ),
     // Task title in the details sheet.
     titleLarge = TextStyle(
@@ -218,18 +229,19 @@ private fun appTypography(display: FontFamily): Typography = Typography(
     titleSmall = TextStyle(
         fontFamily = display,
         fontWeight = FontWeight.SemiBold,
-        fontSize = 15.sp,
+        fontSize = 14.sp,
         lineHeight = 20.sp,
         letterSpacing = 0.sp,
     ),
-    // Task title in a list; value of a field in the details sheet (there with FontWeight.Medium).
+    // Task title in a list; the Quick Add field; value of a field in the details sheet (there with
+    // FontWeight.Medium).
     bodyLarge = TextStyle(
         fontWeight = FontWeight.Normal,
         fontSize = 16.sp,
         lineHeight = 22.sp,
         letterSpacing = 0.sp,
     ),
-    // Screen subtitle, snackbar, "Додано: …".
+    // Screen subtitle, snackbar, "Додано: …", text of a dialog, menu items.
     bodyMedium = TextStyle(
         fontWeight = FontWeight.Normal,
         fontSize = 14.sp,
@@ -250,19 +262,19 @@ private fun appTypography(display: FontFamily): Typography = Typography(
         lineHeight = 20.sp,
         letterSpacing = 0.sp,
     ),
-    // Tab labels (FontWeight.Bold on the selected tab).
+    // Tab labels (FontWeight.Bold on the selected tab); weekday in the week strip, in lower case.
     labelMedium = TextStyle(
         fontWeight = FontWeight.Medium,
         fontSize = 12.sp,
         lineHeight = 16.sp,
         letterSpacing = 0.sp,
     ),
-    // Weekday in upper case in the week strip.
+    // Smallest text (UX_SPEC §6).
     labelSmall = TextStyle(
-        fontWeight = FontWeight.Bold,
+        fontWeight = FontWeight.Medium,
         fontSize = 11.sp,
         lineHeight = 14.sp,
-        letterSpacing = 0.66.sp,
+        letterSpacing = 0.sp,
     ),
 )
 
@@ -355,6 +367,41 @@ object Dimens {
 
     /** Smallest text anywhere (Material 3 labelSmall). */
     val MinTextSize = 11.sp
+}
+
+// ---------------------------------------------------------------------------------------------
+// Motion (ADR-009, artboard "Рух і виконання")
+// ---------------------------------------------------------------------------------------------
+
+/**
+ * Durations and curves are the Material 3 motion tokens. Motion is used only where it explains a
+ * change of state. With reduced motion (Android "Remove animations", Web and Desktop
+ * prefers-reduced-motion) movement is dropped and the end state shows at once; fades may stay.
+ */
+object AppMotion {
+    /** Checkbox fills and draws its tick (short3). */
+    const val CompleteCheckMillis = 150
+
+    /** The completed row collapses; rows below move up (medium2). Undo plays it backwards. */
+    const val CompleteCollapseMillis = 300
+
+    /** A sheet (Quick Add, task details) enters from the bottom (medium4). */
+    const val SheetEnterMillis = 400
+
+    /** A sheet leaves; the details pane on an expanded screen fades; snackbar and FAB (short4). */
+    const val ShortMillis = 200
+
+    /** Switching bottom tabs: fade through (medium2). */
+    const val TabFadeThroughMillis = 300
+
+    /** Movement within the screen. */
+    val Standard: Easing = CubicBezierEasing(0.2f, 0f, 0f, 1f)
+
+    /** Entering the screen. */
+    val EmphasizedDecelerate: Easing = CubicBezierEasing(0.05f, 0.7f, 0.1f, 1f)
+
+    /** Leaving the screen. */
+    val EmphasizedAccelerate: Easing = CubicBezierEasing(0.3f, 0f, 0.8f, 0.15f)
 }
 
 // ---------------------------------------------------------------------------------------------
