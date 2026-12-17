@@ -144,7 +144,13 @@
     "F3Snoozed.dc.html": { "x": 2820, "y": 21248, "w": 390, "h": 844, "title": "Відкладене нагадування" },
     "F3Settings.dc.html": { "x": 3290, "y": 21248, "w": 390, "h": 844, "title": "Налаштування нагадувань" },
     "F3ExactRevoked.dc.html": { "x": 3760, "y": 21248, "w": 390, "h": 844, "title": "Точні будильники відкликано" },
-    "F3StopRecur.dc.html": { "x": 4230, "y": 21248, "w": 390, "h": 844, "title": "Зупинити повтор · нагадування" }
+    "F3StopRecur.dc.html": { "x": 4230, "y": 21248, "w": 390, "h": 844, "title": "Зупинити повтор · нагадування" },
+    "F3RemindersDark.dc.html": { "x": 0, "y": 22612, "w": 390, "h": 844, "title": "Кілька нагадувань · темна" },
+    "F3ReminderRecurringDark.dc.html": { "x": 470, "y": 22612, "w": 390, "h": 844, "title": "Нагадування в повторюваній задачі · темна" },
+    "F3NotificationsDark.dc.html": { "x": 940, "y": 22612, "w": 390, "h": 844, "title": "Сповіщення · дії · темна" },
+    "F3SettingsDark.dc.html": { "x": 1410, "y": 22612, "w": 390, "h": 844, "title": "Налаштування нагадувань · темна" },
+    "F3ExactRevokedDark.dc.html": { "x": 1880, "y": 22612, "w": 390, "h": 844, "title": "Точні будильники відкликано · темна" },
+    "F3WideReminders.dc.html": { "x": 2350, "y": 22612, "w": 1280, "h": 800, "title": "Нагадування · широкий екран" }
   },
   "order": [
     "Main.dc.html",
@@ -286,7 +292,13 @@
     "F3Snoozed.dc.html",
     "F3Settings.dc.html",
     "F3ExactRevoked.dc.html",
-    "F3StopRecur.dc.html"
+    "F3StopRecur.dc.html",
+    "F3RemindersDark.dc.html",
+    "F3ReminderRecurringDark.dc.html",
+    "F3NotificationsDark.dc.html",
+    "F3SettingsDark.dc.html",
+    "F3ExactRevokedDark.dc.html",
+    "F3WideReminders.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -304,7 +316,8 @@
     "row-f1b-2": { "x": 0, "y": 16896, "text": "Ф1b · темна тема й широкий екран", "kind": "title1", "maxW": 5460 },
     "row-f2": { "x": 0, "y": 18260, "text": "Ф2 · повний Quick Add, «Поділитися», повтори", "kind": "title1", "maxW": 5560 },
     "row-f2-2": { "x": 0, "y": 19624, "text": "Ф2 · темна тема й широкий екран", "kind": "title1", "maxW": 4990 },
-    "row-f3": { "x": 0, "y": 20988, "text": "Ф3 · нагадування: кілька, повтор, сповіщення, доставка", "kind": "title1", "maxW": 4620 }
+    "row-f3": { "x": 0, "y": 20988, "text": "Ф3 · нагадування: кілька, повтор, сповіщення, доставка", "kind": "title1", "maxW": 4620 },
+    "row-f3-2": { "x": 0, "y": 22352, "text": "Ф3 · темна тема й широкий екран", "kind": "title1", "maxW": 3630 }
   },
   "designSystems": []
 }
