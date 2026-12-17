@@ -330,16 +330,30 @@ private val AppShapes = Shapes(
     extraSmall = RoundedCornerShape(7.dp), // checkbox, Quick Add token
     small = RoundedCornerShape(10.dp), // chip, tab indicator
     medium = RoundedCornerShape(16.dp), // "Додати" button, cell of the week strip
-    large = RoundedCornerShape(20.dp), // a tile that stands alone
+    large = RoundedCornerShape(16.dp), // a card: one list group, a tile that stands alone, FAB (ADR-012)
     extraLarge = RoundedCornerShape(28.dp), // top of a bottom sheet
 )
 
 /**
- * Tiles of one group are stacked with [Dimens.TileGap] between them: the outer corners of the
- * group are large, the corners between neighbours small.
+ * Lists (ADR-012): one group of rows is one card ([ListGroup.Shape], colour `tile`); rows inside it
+ * have no shape of their own and are separated by a 1 dp `outlineVariant` divider inset to the text
+ * start ([ListGroup.TaskDividerInset] for task rows, [ListGroup.DividerInset] for others). A row in
+ * keyboard focus draws its 3 dp ring inside the row, because the card would clip an outer ring.
+ */
+object ListGroup {
+    val Shape: Shape = RoundedCornerShape(16.dp)
+    val TaskDividerInset = 52.dp
+    val DividerInset = 16.dp
+    val DividerThickness = 1.dp
+}
+
+/**
+ * Tiles of a grid (the 2 × 2 fields of task details) are stacked with [Dimens.TileGap] between
+ * them: the outer corners of the grid are large, the corners between neighbours small. Lists use
+ * [ListGroup] instead.
  */
 object TileShapes {
-    private val Outer = 20.dp
+    private val Outer = 16.dp
     private val Inner = 6.dp
 
     val Single: Shape = RoundedCornerShape(Outer)
@@ -360,7 +374,7 @@ object Dimens {
     /** Left and right margin of a screen and of a sheet. */
     val ScreenPadding = 12.dp
 
-    /** Between tiles of one group. */
+    /** Between tiles of a grid (not between rows of a list: those share one card, ADR-012). */
     val TileGap = 3.dp
 
     /** Between groups, and between the header and the first group. */
@@ -380,9 +394,9 @@ object Dimens {
     /** Indent of a subtask, per level. */
     val SubtaskIndent = 24.dp
 
-    /** The "+" button: floats 16 dp above the bottom bar and from the edge; corner 18 dp. */
+    /** The "+" button: floats 16 dp above the bottom bar and from the edge; corner 16 dp and elevation level 3, as the M3 FAB (ADR-012). */
     val AddButton = 56.dp
-    val AddButtonCorner = 18.dp
+    val AddButtonCorner = 16.dp
     val AddButtonMargin = 16.dp
 
     /** How far a row slides before a swipe action is taken; the icon sits in this strip. */
