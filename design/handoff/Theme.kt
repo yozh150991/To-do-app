@@ -2,6 +2,7 @@ package io.github.yozh150991.todo.ui
 
 import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.Easing
+import androidx.compose.animation.core.PathEasing
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ColorScheme
@@ -16,6 +17,7 @@ import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
@@ -42,6 +44,16 @@ import androidx.compose.ui.unit.sp
  *  - swipe right (complete) ............... primary / onPrimary
  *  - swipe left (schedule) ................ primaryContainer / onPrimaryContainer
  *  - priority .............................. AppTheme.colors.priority*, on the checkbox only
+ *  - calendar event of a p2 / p1 task ..... priority2Container / onPriority2Container,
+ *                                            errorContainer / onErrorContainer
+ *  - warning banner (reminders may be late)  AppTheme.colors.warning*
+ *  - project and label colour .............. ProjectColor (the dot, and label text)
+ *  - disabled text and icons ............... onSurface at 38 % (Material 3 disabled content)
+ *  - scrim under a modal sheet ............. scrim at 32 % (BottomSheetDefaults.ScrimColor)
+ *
+ * Every colour on the design canvas maps to one of these roles (ADR-011). The only exceptions are
+ * Android's own windows drawn for context: permission dialog, notification, lock screen,
+ * keyboard and the home-screen wallpaper behind a widget.
  *
  * One rule for dates in a task row: neutral onSurfaceVariant by default; today -> primary, Medium;
  * overdue -> error, Medium, with the alert icon. The icon is a calendar when a date is written and
@@ -155,8 +167,15 @@ data class AppColors(
     val onPriority1Container: Color,
     val priority2: Color,
     val priority2Container: Color,
+    /** Text on [priority2Container]: a calendar event of a p2 task. */
+    val onPriority2Container: Color,
     val priority3: Color,
     val priority4: Color,
+    /** Icon and text of a warning banner ("reminders may be late"); always with an icon (UX_SPEC §6). */
+    val warning: Color,
+    val warningContainer: Color,
+    /** 1.5 dp inner border of the warning banner. */
+    val warningOutline: Color,
 )
 
 private val LightAppColors = AppColors(
@@ -166,8 +185,12 @@ private val LightAppColors = AppColors(
     onPriority1Container = Color(0xFF8C1D18),
     priority2 = Color(0xFFBF7300),
     priority2Container = Color(0xFFFBEACB),
+    onPriority2Container = Color(0xFF4A2C00),
     priority3 = Color(0xFF2866C4),
     priority4 = Color(0xFF77847C),
+    warning = Color(0xFF8A4B00),
+    warningContainer = Color(0xFFFFF6E5),
+    warningOutline = Color(0xFFF0D9AE),
 )
 
 private val DarkAppColors = AppColors(
@@ -177,9 +200,30 @@ private val DarkAppColors = AppColors(
     onPriority1Container = Color(0xFFFFDAD5),
     priority2 = Color(0xFFF0B14E),
     priority2Container = Color(0xFF40300C),
+    onPriority2Container = Color(0xFFFBEACB),
     priority3 = Color(0xFF86B6FF),
     priority4 = Color(0xFF83918A),
+    warning = Color(0xFFF0B14E),
+    warningContainer = Color(0xFF2E2308),
+    warningOutline = Color(0xFF5C4516),
 )
+
+/**
+ * Colours a person picks for a project or a label (ADR-011). Each has a light and a dark tone.
+ * As a dot or an icon every tone has at least 3:1 on surface and surfaceContainerLowest. As label text
+ * in the light theme only Purple, Blue and Brick reach 4.5:1 on every surface; with the others the
+ * tag icon takes the colour and the name stays onSurfaceVariant. All dark tones reach 4.5:1.
+ * The colour is never the only sign of a project: its name is always next to it (UX_SPEC §6).
+ */
+enum class ProjectColor(val light: Color, val dark: Color) {
+    Purple(Color(0xFF7A4FD0), Color(0xFFC9B2FF)),
+    Teal(Color(0xFF0E7C86), Color(0xFF6FD3DC)),
+    Olive(Color(0xFF6B7F1F), Color(0xFFB7CC6A)),
+    Blue(Color(0xFF2866C4), Color(0xFF86B6FF)),
+    Orange(Color(0xFFBF7300), Color(0xFFF0B14E)),
+    Brick(Color(0xFFC2410C), Color(0xFFFFB68A)),
+    Grey(Color(0xFF77847C), Color(0xFF83918A)),
+}
 
 private val LocalAppColors = staticCompositionLocalOf { LightAppColors }
 
@@ -385,20 +429,35 @@ object AppMotion {
     /** The completed row collapses; rows below move up (medium2). Undo plays it backwards. */
     const val CompleteCollapseMillis = 300
 
-    /** A sheet (Quick Add, task details) enters from the bottom (medium4). */
-    const val SheetEnterMillis = 400
+    /*
+     * Sheets (Quick Add, task details on a phone, date, project picker) have no durations here (ADR-011):
+     * use ModalBottomSheet as is. It shows with the default spatial spring (damping 0.9, stiffness 700),
+     * hides with the fast effects spring (1.0, 3800) and follows the predictive back gesture on its own
+     * (scales to 48 dp narrower and 24 dp lower, anchored at the bottom). Back progress events need
+     * Android 14 (API 34); predictive back is on by default, do not set enableOnBackInvokedCallback="false".
+     * Before Android 14 the sheet just closes after Back.
+     */
 
     /**
-     * A sheet leaves; the details pane on an expanded screen fades; snackbar and FAB; a swipe released
-     * before the threshold returns, a swipe past it leaves the edge; dragged rows settle (short4).
+     * The details pane on an expanded screen fades; snackbar and FAB; a swipe released before the
+     * threshold returns, a swipe past it leaves the edge; dragged rows settle (short4).
      */
     const val ShortMillis = 200
 
     /** Long press lifts a row for dragging, with elevation (short3). ADR-010. */
     const val DragLiftMillis = 150
 
-    /** Switching bottom tabs: fade through (medium2). */
+    /** Switching bottom tabs; the last task of the day turns the list into «На сьогодні все»: fade through (medium2). */
     const val TabFadeThroughMillis = 300
+
+    /** Next or previous day, week or month in Upcoming and Calendar: shared axis X with [Emphasized] (long1). ADR-011. */
+    const val SharedAxisMillis = 450
+
+    /** Shared axis X slide distance; the outgoing content fades out, the incoming fades in. */
+    val SharedAxisSlide = 30.dp
+
+    /** The «На сьогодні все» icon rises 8 dp and fades in after the fade through, [EmphasizedDecelerate] (medium4). ADR-011. */
+    const val EmptyIconRiseMillis = 400
 
     /*
      * Haptics (ADR-009, ADR-010), android.view.HapticFeedbackConstants:
@@ -412,6 +471,15 @@ object AppMotion {
 
     /** Movement within the screen. */
     val Standard: Easing = CubicBezierEasing(0.2f, 0f, 0f, 1f)
+
+    /** Emphasized (M3 path easing), for shared axis. Compose's own token approximates it with [Standard]. */
+    val Emphasized: Easing = PathEasing(
+        Path().apply {
+            moveTo(0f, 0f)
+            cubicTo(0.05f, 0f, 0.133333f, 0.06f, 0.166666f, 0.4f)
+            cubicTo(0.208333f, 0.82f, 0.25f, 1f, 1f, 1f)
+        },
+    )
 
     /** Entering the screen. */
     val EmphasizedDecelerate: Easing = CubicBezierEasing(0.05f, 0.7f, 0.1f, 1f)

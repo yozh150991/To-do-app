@@ -9,6 +9,7 @@
 <x-dc>
 <helmet>
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;family=Roboto+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&amp;icon_names=content_copy,database,download,expand_more,refresh&amp;display=block" rel="stylesheet">
 <style>
 body{margin:0}
 a{color:inherit;text-decoration:none}a:hover{color:inherit}
@@ -18,7 +19,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 <div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #F1F4EE; color: #121A16; font-family: Roboto, system-ui, sans-serif">
 <main style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; padding: 108px 20px 34px">
 <div style="display: flex; flex-direction: column; gap: 10px; padding: 0 4px">
-<span style="display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; margin-bottom: 10px; border-radius: 18px; background: #FBDAD5; color: #B3261E"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.8"></ellipse><path d="M5 6v6c0 1.5 3.1 2.8 7 2.8M19 6v4.5M5 12v6c0 1.5 3.1 2.8 7 2.8"></path><path d="M18 14v3.5M18 20.3v.2"></path></svg></span>
+<span style="display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; margin-bottom: 10px; border-radius: 18px; background: #FBDAD5; color: #B3261E"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 28px">database</span></span>
 <h1 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 24px; line-height: 30px; font-weight: 600">Базу даних не вдалося відкрити</h1>
 <p style="margin: 0; font-size: 16px; line-height: 24px; color: #4D5B54">Дані не змінено. Оновлення схеми відкотилось через тимчасову помилку запису. Зазвичай допомагає повтор; якщо ні — перезапустіть телефон.</p>
 </div>
@@ -26,7 +27,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 <div style="display: flex; flex-direction: column; margin-top: 24px; background: #FFFFFF; border-radius: 20px">
 <button aria-expanded="true" style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; padding: 0 12px 0 16px; font-size: 14px; line-height: 20px; font-weight: 500">
 Технічні деталі
-<span style="color: #4D5B54"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"></path></svg></span>
+<span style="color: #4D5B54"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 20px">expand_more</span></span>
 </button>
 <pre style="margin: 0 16px 16px; padding: 12px; border-radius: 10px; background: #F1F4EE; font-family: 'Roboto Mono', ui-monospace, monospace; font-size: 12px; line-height: 18px; color: #4D5B54; white-space: pre-wrap">MigrationRolledBack: 7 → 8
 SQLITE_IOERR_WRITE (778)
@@ -38,15 +39,15 @@ app 0.4.0 · Android 15</pre>
 
 <div style="display: flex; flex-direction: column; gap: 10px">
 <button style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 20px; border-radius: 16px; background: #0B5B45; color: #FFFFFF; font-size: 14px; line-height: 20px; font-weight: 500; text-align: center">
-<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12a7 7 0 1 1-2.05-4.95"></path><path d="M19 5v4.5h-4.5"></path></svg>
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 18px">refresh</span>
 Спробувати ще раз
 </button>
 <button style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 20px; border-radius: 16px; border: 1px solid #77847C; color: #0B5B45; font-size: 14px; line-height: 20px; font-weight: 500; text-align: center">
-<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"></path></svg>
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 18px">download</span>
 Експортувати резервну копію
 </button>
 <button style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; font-size: 14px; line-height: 20px; font-weight: 500; color: #0B5B45">
-<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg>
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 18px">content_copy</span>
 Скопіювати деталі
 </button>
 </div>
