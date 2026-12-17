@@ -186,7 +186,14 @@
     "F6bBlockActions.dc.html": { "x": 2350, "y": 28068, "w": 390, "h": 844, "title": "Блок календаря · дії без перетягування" },
     "F6bWeek.dc.html": { "x": 2820, "y": 28068, "w": 390, "h": 844, "title": "Тиждень · появи, багатоденні й нічні блоки" },
     "F6bViewOptions.dc.html": { "x": 3290, "y": 28068, "w": 390, "h": 844, "title": "Календар · налаштування вигляду" },
-    "F6bVirtualDrag.dc.html": { "x": 3760, "y": 28068, "w": 390, "h": 844, "title": "Перенести майбутню появу" }
+    "F6bVirtualDrag.dc.html": { "x": 3760, "y": 28068, "w": 390, "h": 844, "title": "Перенести майбутню появу" },
+    "F7WebDesktop.dc.html": { "x": 0, "y": 29432, "w": 1440, "h": 900, "title": "Web · браузер на компʼютері" },
+    "F7WebShortcuts.dc.html": { "x": 1520, "y": 29432, "w": 1440, "h": 900, "title": "Web · клавіші" },
+    "F7WebContextMenu.dc.html": { "x": 3040, "y": 29432, "w": 1440, "h": 900, "title": "Web · меню правої кнопки" },
+    "F7WebOffline.dc.html": { "x": 4560, "y": 29432, "w": 1440, "h": 900, "title": "Web · без мережі" },
+    "F7WebSignIn.dc.html": { "x": 6080, "y": 29432, "w": 1440, "h": 900, "title": "Web · перший вхід" },
+    "F7WebCleared.dc.html": { "x": 7600, "y": 29432, "w": 1440, "h": 900, "title": "Web · браузер очистив сховище" },
+    "F7WebPhone.dc.html": { "x": 9120, "y": 29432, "w": 360, "h": 780, "title": "Web · телефон, 360 px" }
   },
   "order": [
     "Main.dc.html",
@@ -370,7 +377,14 @@
     "F6bBlockActions.dc.html",
     "F6bWeek.dc.html",
     "F6bViewOptions.dc.html",
-    "F6bVirtualDrag.dc.html"
+    "F6bVirtualDrag.dc.html",
+    "F7WebDesktop.dc.html",
+    "F7WebShortcuts.dc.html",
+    "F7WebContextMenu.dc.html",
+    "F7WebOffline.dc.html",
+    "F7WebSignIn.dc.html",
+    "F7WebCleared.dc.html",
+    "F7WebPhone.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -393,7 +407,8 @@
     "row-f4": { "x": 0, "y": 23716, "text": "Ф4 · віджети: розміри, екземпляри, джерело, стани", "kind": "title1", "maxW": 3210 },
     "row-f6a": { "x": 0, "y": 25080, "text": "Ф6a · фільтри, Smart Views, шаблони", "kind": "title1", "maxW": 4150 },
     "row-f6c": { "x": 0, "y": 26444, "text": "Ф1b за ADR-016 і Ф6c · виконані, копії, налаштування, історія, коментарі", "kind": "title1", "maxW": 5090 },
-    "row-f6b": { "x": 0, "y": 27808, "text": "Ф6b · дошка й календар", "kind": "title1", "maxW": 4150 }
+    "row-f6b": { "x": 0, "y": 27808, "text": "Ф6b · дошка й календар", "kind": "title1", "maxW": 4150 },
+    "row-f7": { "x": 0, "y": 29172, "text": "Ф7 · Web", "kind": "title1", "maxW": 9480 }
   },
   "designSystems": []
 }
