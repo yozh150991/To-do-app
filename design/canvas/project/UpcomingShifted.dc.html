@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Майбутні · гортнуто вперед</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&amp;icon_names=add,calendar_month,chevron_left,chevron_right,expand_more,first_page,grid_view,hourglass_empty,inbox,more_vert,schedule,today&amp;display=block" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #F1F4EE; color: #121A16; font-family: Roboto, system-ui, sans-serif">
+
+<main style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 52px 12px 0">
+
+<header style="display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 0 0 8px 8px">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<h1 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 30px; line-height: 36px; font-weight: 600">Майбутні</h1>
+<button aria-label="Січень 2027. Вибрати дату" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 2px; min-height: 48px; margin: -6px 0 -6px -8px; padding: 0 8px; border-radius: 10px; font-size: 14px; line-height: 20px; font-weight: 500; color: #0B5B45">Січень 2027<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 18px">expand_more</span></button>
+</div>
+<button aria-label="Повернутися до найближчих днів" style="flex: none; width: 48px; height: 48px; margin-right: -14px; display: flex; align-items: center; justify-content: center; color: #121A16"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 22px">first_page</span></button>
+<button aria-label="Попередній тиждень" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #121A16"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 22px">chevron_left</span></button>
+<button aria-label="Наступний тиждень" style="flex: none; width: 48px; height: 48px; margin-left: -14px; display: flex; align-items: center; justify-content: center; color: #121A16"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 22px">chevron_right</span></button>
+<button aria-label="Меню екрана" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #4D5B54">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">more_vert</span>
+</button>
+</header>
+
+<div role="tablist" aria-label="Тиждень" style="flex: none; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px">
+<button aria-label="Неділя, 3 січня, є задачі" role="tab" aria-selected="true" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: 64px; border-radius: 16px; background: #0B5B45; color: #FFFFFF">
+<span style="font-size: 12px; line-height: 16px; font-weight: 500; color: #CBEBDC">нд</span>
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 22px; font-weight: 600">3</span>
+<span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 2px; background: #FFFFFF"></span>
+</button>
+<button aria-label="Понеділок, 4 січня, є задачі" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: 64px; border-radius: 16px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">пн</span>
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 22px; font-weight: 600">4</span>
+<span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 2px; background: #0B5B45"></span>
+</button>
+<button aria-label="Вівторок, 5 січня" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: 64px; border-radius: 16px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">вт</span>
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 22px; font-weight: 600">5</span>
+<span aria-hidden="true" style="width: 5px; height: 5px"></span>
+</button>
+<button aria-label="Середа, 6 січня" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: 64px; border-radius: 16px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">ср</span>
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 22px; font-weight: 600">6</span>
+<span aria-hidden="true" style="width: 5px; height: 5px"></span>
+</button>
+<button aria-label="Четвер, 7 січня, є задачі" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: 64px; border-radius: 16px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">чт</span>
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 22px; font-weight: 600">7</span>
+<span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 2px; background: #0B5B45"></span>
+</button>
+<button aria-label="П'ятниця, 8 січня" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: 64px; border-radius: 16px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">пт</span>
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 22px; font-weight: 600">8</span>
+<span aria-hidden="true" style="width: 5px; height: 5px"></span>
+</button>
+<button aria-label="Субота, 9 січня" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: 64px; border-radius: 16px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">сб</span>
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 22px; font-weight: 600">9</span>
+<span aria-hidden="true" style="width: 5px; height: 5px"></span>
+</button>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 4px">
+
+<section style="display: flex; flex-direction: column">
+<div style="display: flex; align-items: center; min-height: 44px; padding: 0 8px">
+<h2 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600">нд, 3 січ.</h2>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 16px">
+<button aria-label="Виконати «Повернутися з відпустки», пріоритет 4" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<div style="font-size: 16px; line-height: 22px">Повернутися з відпустки</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<span>Дім</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column">
+<div style="display: flex; align-items: center; min-height: 44px; padding: 0 8px">
+<h2 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600">пн, 4 січ.</h2>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 16px">
+<button aria-label="Виконати «Планування кварталу», пріоритет 2" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #BF7300; background: #FBEACB; border-radius: 7px"></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<div style="font-size: 16px; line-height: 22px">Планування кварталу</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<span style="display: flex; align-items: center; gap: 4px">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 14px">schedule</span>
+10:00
+</span>
+<span>Робота</span>
+</div>
+</div>
+</div>
+</section>
+
+<button aria-label="Додати задачу на вівторок, 5 січня" style="display: flex; align-items: center; gap: 6px; width: 100%; min-height: 48px; box-sizing: border-box; padding: 0 8px; color: #4D5B54">
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500">вт, 5 січ.</span>
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">add</span>
+</button>
+
+<button aria-label="Додати задачу на середу, 6 січня" style="display: flex; align-items: center; gap: 6px; width: 100%; min-height: 48px; box-sizing: border-box; padding: 0 8px; color: #4D5B54">
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500">ср, 6 січ.</span>
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">add</span>
+</button>
+
+<section style="display: flex; flex-direction: column">
+<div style="display: flex; align-items: center; min-height: 44px; padding: 0 8px">
+<h2 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600">чт, 7 січ.</h2>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 16px">
+<button aria-label="Виконати «Оплатити оренду», пріоритет 3" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #2866C4; border-radius: 7px"></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<div style="font-size: 16px; line-height: 22px">Оплатити оренду</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<span>Дім</span>
+</div>
+</div>
+</div>
+</section>
+
+<button aria-label="Додати задачу на п'ятницю, 8 січня" style="display: flex; align-items: center; gap: 6px; width: 100%; min-height: 48px; box-sizing: border-box; padding: 0 8px; color: #4D5B54">
+<span style="font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500">пт, 8 січ.</span>
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">add</span>
+</button>
+
+</div>
+
+</main>
+
+<a href="QuickAdd.dc.html" aria-label="Додати задачу" style="position: absolute; right: 16px; bottom: 103px; width: 56px; height: 56px; border-radius: 16px; background: #C5F04A; color: #172100; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 2px rgba(18, 26, 22, 0.3), 0 2px 6px 2px rgba(18, 26, 22, 0.15)">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 26px">add</span>
+</a>
+
+<nav aria-label="Основна навігація" style="flex: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; padding: 8px 8px 22px; background: #FFFFFF; border-top: 1px solid #D3D9D2">
+<a href="Inbox.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">inbox</span>
+</span>
+Вхідні
+</a>
+<a href="Main.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">today</span>
+</span>
+Сьогодні
+</a>
+<a href="Upcoming.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 700; color: #062A1F">
+<span style="width: 56px; height: 30px; border-radius: 10px; background: #CBEBDC; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">calendar_month</span>
+</span>
+Майбутні
+</a>
+<a href="Browse.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">grid_view</span>
+</span>
+Огляд
+</a>
+</nav>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
