@@ -8,6 +8,7 @@
 | [ADR-002](ADR-002-client-computed-recurrence.md) | Переходи повторів рахує KMP-ядро, сервер перевіряє інваріанти | Accepted | Ф2, Ф5b | §8.1.0 (FIX-03), Ф5b, §12.1, TR-17 |
 | [ADR-003](ADR-003-update-channel.md) | Збірка APK на комп'ютері власника (GitHub — запасна), ручне встановлення без оновлювача | Accepted | Ф0 і всі релізи | §3.4 «Канал оновлень», відкрите питання §14 |
 | [ADR-005](ADR-005-duration-in-days.md) | Тривалість задачі в днях (`duration_days`) поруч із хвилинами | Accepted | Ф1a, Ф2, Ф6b | §4.1 (`duration_min`), §5.4 «Тривалість», §6.1 «Duration контракт Ф6b», §9.3 (`duration`) |
+| [ADR-006](ADR-006-visual-design-f1a.md) | Візуальна система «ялиця й лайм» і дизайн екранів Ф1a, вісім відхилень від `UX_SPEC.md` | Accepted | Ф1a (перенесення в код), ескізи Ф1b–Ф6c | `docs/UX_SPEC.md` §3.1 (група «Сьогодні», «Перенести всі…», дата в рядку мети), §3.2 (Inbox в «Огляді»), §3.4 (хрестик на чипі, «Відкрити»), §8 (смуга тижня), §9 (системний шрифт, палітра `App.kt`) |
 | [ADR-004](ADR-004-web-storage.md) | Web: Room 3 + SQLite WASM на OPFS (`opfs-sahpool`) у власному worker, без COOP/COEP, одна вкладка | Accepted | Ф0, Ф7 | §3.3.1 (Web-рядки, пункти 1–4 про worker, COOP/COEP і хостинг), §14 «COOP/COEP і headers», ADR-001 п. 3 (FTS5 у WASM) |
 
 ## Правила
