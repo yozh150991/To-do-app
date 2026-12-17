@@ -107,7 +107,15 @@
     "F1bSearch.dc.html": { "x": 1880, "y": 15792, "w": 390, "h": 844, "title": "Пошук" },
     "F1bSearchEmpty.dc.html": { "x": 2350, "y": 15792, "w": 390, "h": 844, "title": "Пошук · нічого" },
     "F1bTrash.dc.html": { "x": 2820, "y": 15792, "w": 390, "h": 844, "title": "Кошик" },
-    "F1bTrashEmpty.dc.html": { "x": 3290, "y": 15792, "w": 390, "h": 844, "title": "Очистити кошик" }
+    "F1bTrashEmpty.dc.html": { "x": 3290, "y": 15792, "w": 390, "h": 844, "title": "Очистити кошик" },
+    "F1bProjectDark.dc.html": { "x": 0, "y": 17156, "w": 390, "h": 844, "title": "Проєкт із секціями · темна" },
+    "F1bDetailDark.dc.html": { "x": 470, "y": 17156, "w": 390, "h": 844, "title": "Деталі · Ф1b · темна" },
+    "F1bBulkDark.dc.html": { "x": 940, "y": 17156, "w": 390, "h": 844, "title": "Масовий вибір · темна" },
+    "F1bSearchDark.dc.html": { "x": 1410, "y": 17156, "w": 390, "h": 844, "title": "Пошук · темна" },
+    "F1bLabelsDark.dc.html": { "x": 1880, "y": 17156, "w": 390, "h": 844, "title": "Мітки · темна" },
+    "F1bTrashDark.dc.html": { "x": 2350, "y": 17156, "w": 390, "h": 844, "title": "Кошик · темна" },
+    "F1bWideProject.dc.html": { "x": 2820, "y": 17156, "w": 1280, "h": 800, "title": "Проєкт · широкий екран" },
+    "F1bWideSearch.dc.html": { "x": 4180, "y": 17156, "w": 1280, "h": 800, "title": "Пошук · широкий екран" }
   },
   "order": [
     "Main.dc.html",
@@ -212,7 +220,15 @@
     "F1bSearch.dc.html",
     "F1bSearchEmpty.dc.html",
     "F1bTrash.dc.html",
-    "F1bTrashEmpty.dc.html"
+    "F1bTrashEmpty.dc.html",
+    "F1bProjectDark.dc.html",
+    "F1bDetailDark.dc.html",
+    "F1bBulkDark.dc.html",
+    "F1bSearchDark.dc.html",
+    "F1bLabelsDark.dc.html",
+    "F1bTrashDark.dc.html",
+    "F1bWideProject.dc.html",
+    "F1bWideSearch.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -226,7 +242,8 @@
     "row-reminders": { "x": 0, "y": 10604, "text": "Ф1a · нагадування", "kind": "title1", "maxW": 3160 },
     "row-flows": { "x": 0, "y": 11964, "text": "Ф1a · підзадачі, проєкти, резервна копія, налаштування", "kind": "title1", "maxW": 5090 },
     "row-todoist": { "x": 0, "y": 13064, "text": "Ф1a · перехід із Todoist (ADR-015)", "kind": "title1", "maxW": 4570 },
-    "row-f1b": { "x": 0, "y": 14428, "text": "Ф1b · проєкти, секції, мітки, масові дії, пошук, кошик", "kind": "title1", "maxW": 5560 }
+    "row-f1b": { "x": 0, "y": 14428, "text": "Ф1b · проєкти, секції, мітки, масові дії, пошук, кошик", "kind": "title1", "maxW": 5560 },
+    "row-f1b-2": { "x": 0, "y": 16896, "text": "Ф1b · темна тема й широкий екран", "kind": "title1", "maxW": 5460 }
   },
   "designSystems": []
 }
