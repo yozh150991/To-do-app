@@ -46,6 +46,8 @@ import androidx.compose.ui.unit.sp
  *  - swipe right (complete) ............... primary / onPrimary
  *  - swipe left (schedule) ................ primaryContainer / onPrimaryContainer
  *  - priority .............................. AppTheme.colors.priority*, on the checkbox only
+ *  - Quick Add token that needs a choice .. priority2Container / onPriority2Container ("03.04", "!30хв")
+ *  - calendar block coloured by project ... ProjectColor.lightContainer / darkContainer, text onSurface
  *  - calendar event of a p2 / p1 task ..... priority2Container / onPriority2Container,
  *                                            errorContainer / onErrorContainer
  *  - warning banner (reminders may be late)  AppTheme.colors.warning*
@@ -169,7 +171,7 @@ data class AppColors(
     val onPriority1Container: Color,
     val priority2: Color,
     val priority2Container: Color,
-    /** Text on [priority2Container]: a calendar event of a p2 task. */
+    /** Text on [priority2Container]: a calendar event of a p2 task; a Quick Add token that needs a choice. */
     val onPriority2Container: Color,
     val priority3: Color,
     val priority4: Color,
@@ -213,18 +215,29 @@ private val DarkAppColors = AppColors(
 /**
  * Colours a person picks for a project or a label (ADR-011). Each has a light and a dark tone.
  * As a dot or an icon every tone has at least 3:1 on surface and surfaceContainerLowest. As label text
- * in the light theme only Purple, Blue and Brick reach 4.5:1 on every surface; with the others the
- * tag icon takes the colour and the name stays onSurfaceVariant. All dark tones reach 4.5:1.
+ * in the light theme only Purple, Blue and Brick reach 4.5:1, and only on surface and tile; on a tinted
+ * chip or a selected row (surfaceVariant, secondaryContainer) the name is onSurface and only the tag
+ * icon takes the colour (ADR-017). With the other tones the icon takes the colour and the name stays
+ * onSurfaceVariant. All dark tones reach 4.5:1.
+ *
+ * [lightContainer] / [darkContainer] fill a calendar block of a task in this project (Ф6b, ADR-017):
+ * the tone at 14 % over tile in the light theme and 22 % over tile in the dark one. Text on them is
+ * onSurface (at least 7:1); the 3 dp stripe on the start edge is the tone itself.
  * The colour is never the only sign of a project: its name is always next to it (UX_SPEC §6).
  */
-enum class ProjectColor(val light: Color, val dark: Color) {
-    Purple(Color(0xFF7A4FD0), Color(0xFFC9B2FF)),
-    Teal(Color(0xFF0E7C86), Color(0xFF6FD3DC)),
-    Olive(Color(0xFF6B7F1F), Color(0xFFB7CC6A)),
-    Blue(Color(0xFF2866C4), Color(0xFF86B6FF)),
-    Orange(Color(0xFFBF7300), Color(0xFFF0B14E)),
-    Brick(Color(0xFFC2410C), Color(0xFFFFB68A)),
-    Grey(Color(0xFF77847C), Color(0xFF83918A)),
+enum class ProjectColor(
+    val light: Color,
+    val dark: Color,
+    val lightContainer: Color,
+    val darkContainer: Color,
+) {
+    Purple(Color(0xFF7A4FD0), Color(0xFFC9B2FF), Color(0xFFECE6F8), Color(0xFF424653)),
+    Teal(Color(0xFF0E7C86), Color(0xFF6FD3DC), Color(0xFFDDEDEE), Color(0xFF2E4E4B)),
+    Olive(Color(0xFF6B7F1F), Color(0xFFB7CC6A), Color(0xFFEAEDE0), Color(0xFF3E4C32)),
+    Blue(Color(0xFF2866C4), Color(0xFF86B6FF), Color(0xFFE1EAF7), Color(0xFF334753)),
+    Orange(Color(0xFFBF7300), Color(0xFFF0B14E), Color(0xFFF6EBDB), Color(0xFF4B462C)),
+    Brick(Color(0xFFC2410C), Color(0xFFFFB68A), Color(0xFFF6E4DD), Color(0xFF4E4739)),
+    Grey(Color(0xFF77847C), Color(0xFF83918A), Color(0xFFECEEED), Color(0xFF333F39)),
 }
 
 private val LocalAppColors = staticCompositionLocalOf { LightAppColors }
