@@ -166,7 +166,18 @@
     "F6aSmartView.dc.html": { "x": 2350, "y": 25340, "w": 390, "h": 844, "title": "Smart View · результат" },
     "F6aGroupSort.dc.html": { "x": 2820, "y": 25340, "w": 390, "h": 844, "title": "Групувати й сортувати" },
     "F6aImportReview.dc.html": { "x": 3290, "y": 25340, "w": 390, "h": 844, "title": "Імпортований фільтр · перевірка" },
-    "F6aTemplateApply.dc.html": { "x": 3760, "y": 25340, "w": 390, "h": 844, "title": "Застосувати шаблон" }
+    "F6aTemplateApply.dc.html": { "x": 3760, "y": 25340, "w": 390, "h": 844, "title": "Застосувати шаблон" },
+    "F1bDone.dc.html": { "x": 0, "y": 26704, "w": 390, "h": 844, "title": "Виконані (Ф1b, ADR-016)" },
+    "F1bAutoBackup.dc.html": { "x": 470, "y": 26704, "w": 390, "h": 844, "title": "Автоматична копія (Ф1b, ADR-016)" },
+    "F6cSettings.dc.html": { "x": 940, "y": 26704, "w": 390, "h": 844, "title": "Налаштування · повний екран" },
+    "F6cLanguage.dc.html": { "x": 1410, "y": 26704, "w": 390, "h": 844, "title": "Вибір мови" },
+    "F6cPrivacy.dc.html": { "x": 1880, "y": 26704, "w": 390, "h": 844, "title": "Приватність" },
+    "F6cBackupEncrypt.dc.html": { "x": 2350, "y": 26704, "w": 390, "h": 844, "title": "Шифрування резервних копій" },
+    "F6cRestorePassword.dc.html": { "x": 2820, "y": 26704, "w": 390, "h": 844, "title": "Відновлення · неправильний пароль" },
+    "F6cHistory.dc.html": { "x": 3290, "y": 26704, "w": 390, "h": 844, "title": "Історія задачі" },
+    "F6cComments.dc.html": { "x": 3760, "y": 26704, "w": 390, "h": 844, "title": "Коментарі з Markdown" },
+    "F6cDescriptionEdit.dc.html": { "x": 4230, "y": 26704, "w": 390, "h": 844, "title": "Опис · Markdown і текст із Todoist" },
+    "F6cTrashPreview.dc.html": { "x": 4700, "y": 26704, "w": 390, "h": 844, "title": "Кошик · перегляд проєкту" }
   },
   "order": [
     "Main.dc.html",
@@ -330,7 +341,18 @@
     "F6aSmartView.dc.html",
     "F6aGroupSort.dc.html",
     "F6aImportReview.dc.html",
-    "F6aTemplateApply.dc.html"
+    "F6aTemplateApply.dc.html",
+    "F1bDone.dc.html",
+    "F1bAutoBackup.dc.html",
+    "F6cSettings.dc.html",
+    "F6cLanguage.dc.html",
+    "F6cPrivacy.dc.html",
+    "F6cBackupEncrypt.dc.html",
+    "F6cRestorePassword.dc.html",
+    "F6cHistory.dc.html",
+    "F6cComments.dc.html",
+    "F6cDescriptionEdit.dc.html",
+    "F6cTrashPreview.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -351,7 +373,8 @@
     "row-f3": { "x": 0, "y": 20988, "text": "Ф3 · нагадування: кілька, повтор, сповіщення, доставка", "kind": "title1", "maxW": 4620 },
     "row-f3-2": { "x": 0, "y": 22352, "text": "Ф3 · темна тема й широкий екран", "kind": "title1", "maxW": 3630 },
     "row-f4": { "x": 0, "y": 23716, "text": "Ф4 · віджети: розміри, екземпляри, джерело, стани", "kind": "title1", "maxW": 3210 },
-    "row-f6a": { "x": 0, "y": 25080, "text": "Ф6a · фільтри, Smart Views, шаблони", "kind": "title1", "maxW": 4150 }
+    "row-f6a": { "x": 0, "y": 25080, "text": "Ф6a · фільтри, Smart Views, шаблони", "kind": "title1", "maxW": 4150 },
+    "row-f6c": { "x": 0, "y": 26444, "text": "Ф1b за ADR-016 і Ф6c · виконані, копії, налаштування, історія, коментарі", "kind": "title1", "maxW": 5090 }
   },
   "designSystems": []
 }
