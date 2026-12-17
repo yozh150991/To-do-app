@@ -42,7 +42,17 @@
     "LaterBoard.dc.html": { "x": 1410, "y": 7964, "w": 390, "h": 844, "title": "Дошка (Ф6b)" },
     "LaterCalendar.dc.html": { "x": 1880, "y": 7964, "w": 390, "h": 844, "title": "Календар · 3 дні (Ф6b)" },
     "LaterWidget.dc.html": { "x": 2350, "y": 7964, "w": 390, "h": 844, "title": "Віджети (Ф4)", "is_interactive": true },
-    "LaterWidgetConfig.dc.html": { "x": 2820, "y": 7964, "w": 390, "h": 844, "title": "Налаштування віджета (Ф4)" }
+    "LaterWidgetConfig.dc.html": { "x": 2820, "y": 7964, "w": 390, "h": 844, "title": "Налаштування віджета (Ф4)" },
+    "LaterCalDay.dc.html": { "x": 3290, "y": 7964, "w": 390, "h": 844, "title": "Календар · день (Ф6b)" },
+    "LaterCalMonth.dc.html": { "x": 3760, "y": 7964, "w": 390, "h": 844, "title": "Календар · місяць (Ф6b)" },
+    "LaterTray.dc.html": { "x": 4230, "y": 7964, "w": 390, "h": 844, "title": "Панель «Без дати» (Ф6b)" },
+    "LaterTrash.dc.html": { "x": 4700, "y": 7964, "w": 390, "h": 844, "title": "Кошик (Ф1b)" },
+    "LaterSettings.dc.html": { "x": 5170, "y": 7964, "w": 390, "h": 844, "title": "Налаштування (Ф6c)" },
+    "LaterSmartViewDark.dc.html": { "x": 0, "y": 9164, "w": 390, "h": 844, "title": "Фільтр «Фокус» · темна" },
+    "LaterBoardDark.dc.html": { "x": 470, "y": 9164, "w": 390, "h": 844, "title": "Дошка · темна" },
+    "LaterCalendarDark.dc.html": { "x": 940, "y": 9164, "w": 390, "h": 844, "title": "Календар · темна" },
+    "LaterWidgetDark.dc.html": { "x": 1410, "y": 9164, "w": 390, "h": 844, "title": "Віджети · темна" },
+    "LaterCalWeek.dc.html": { "x": 1880, "y": 9164, "w": 1280, "h": 800, "title": "Календар · тиждень, широкий (Ф6b)" }
   },
   "order": [
     "Main.dc.html",
@@ -82,7 +92,17 @@
     "LaterBoard.dc.html",
     "LaterCalendar.dc.html",
     "LaterWidget.dc.html",
-    "LaterWidgetConfig.dc.html"
+    "LaterWidgetConfig.dc.html",
+    "LaterCalDay.dc.html",
+    "LaterCalMonth.dc.html",
+    "LaterTray.dc.html",
+    "LaterTrash.dc.html",
+    "LaterSettings.dc.html",
+    "LaterSmartViewDark.dc.html",
+    "LaterBoardDark.dc.html",
+    "LaterCalendarDark.dc.html",
+    "LaterWidgetDark.dc.html",
+    "LaterCalWeek.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 2740 },
@@ -91,7 +111,8 @@
     "row-states-2": { "x": 0, "y": 3944, "text": "Стани · друга партія", "kind": "title1", "maxW": 5560 },
     "row-wide": { "x": 0, "y": 5168, "text": "Широкий екран", "kind": "title1", "maxW": 2080 },
     "row-web": { "x": 0, "y": 6548, "text": "Web · стани помилок і сховища", "kind": "title1", "maxW": 5360 },
-    "row-later": { "x": 0, "y": 7704, "text": "Пізніші фази · ескізи", "kind": "title1", "maxW": 3210 }
+    "row-later": { "x": 0, "y": 7704, "text": "Пізніші фази · ескізи", "kind": "title1", "maxW": 5560 },
+    "row-later-2": { "x": 0, "y": 8904, "text": "Пізніші фази · темна тема й тиждень", "kind": "title1", "maxW": 3160 }
   },
   "designSystems": []
 }
