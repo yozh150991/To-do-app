@@ -198,7 +198,17 @@
     "F8GlobalQuickAdd.dc.html": { "x": 1520, "y": 30852, "w": 1440, "h": 900, "title": "Desktop · глобальне швидке додавання" },
     "F8Tray.dc.html": { "x": 3040, "y": 30852, "w": 1440, "h": 900, "title": "Desktop · меню в треї" },
     "F8Notification.dc.html": { "x": 4560, "y": 30852, "w": 1440, "h": 900, "title": "Desktop · системне сповіщення" },
-    "F8Settings.dc.html": { "x": 6080, "y": 30852, "w": 1440, "h": 900, "title": "Desktop · налаштування ПК і нагадувань" }
+    "F8Settings.dc.html": { "x": 6080, "y": 30852, "w": 1440, "h": 900, "title": "Desktop · налаштування ПК і нагадувань" },
+    "F5SignIn.dc.html": { "x": 0, "y": 32272, "w": 390, "h": 844, "title": "Вхід в акаунт" },
+    "F5ClaimEmpty.dc.html": { "x": 470, "y": 32272, "w": 390, "h": 844, "title": "Перший вхід · порожня хмара" },
+    "F5ClaimChoice.dc.html": { "x": 940, "y": 32272, "w": 390, "h": 844, "title": "Перший вхід · у хмарі вже є дані" },
+    "F5AppendDryRun.dc.html": { "x": 1410, "y": 32272, "w": 390, "h": 844, "title": "Додати з копії · перевірка" },
+    "F5SyncHealth.dc.html": { "x": 1880, "y": 32272, "w": 390, "h": 844, "title": "Стан синхронізації" },
+    "F5CloudDown.dc.html": { "x": 2350, "y": 32272, "w": 390, "h": 844, "title": "Хмара недоступна" },
+    "F5OldVersion.dc.html": { "x": 2820, "y": 32272, "w": 390, "h": 844, "title": "Стара версія · синхронізацію призупинено" },
+    "F51DryRun.dc.html": { "x": 3290, "y": 32272, "w": 390, "h": 844, "title": "Імпорт із Todoist · перевірка" },
+    "F51NeedsReview.dc.html": { "x": 3760, "y": 32272, "w": 390, "h": 844, "title": "Імпорт · повтори для перевірки" },
+    "F51Cutover.dc.html": { "x": 4230, "y": 32272, "w": 390, "h": 844, "title": "Перехід із Todoist · звірка й завершення" }
   },
   "order": [
     "Main.dc.html",
@@ -394,7 +404,17 @@
     "F8GlobalQuickAdd.dc.html",
     "F8Tray.dc.html",
     "F8Notification.dc.html",
-    "F8Settings.dc.html"
+    "F8Settings.dc.html",
+    "F5SignIn.dc.html",
+    "F5ClaimEmpty.dc.html",
+    "F5ClaimChoice.dc.html",
+    "F5AppendDryRun.dc.html",
+    "F5SyncHealth.dc.html",
+    "F5CloudDown.dc.html",
+    "F5OldVersion.dc.html",
+    "F51DryRun.dc.html",
+    "F51NeedsReview.dc.html",
+    "F51Cutover.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -419,7 +439,8 @@
     "row-f6c": { "x": 0, "y": 26444, "text": "Ф1b за ADR-016 і Ф6c · виконані, копії, налаштування, історія, коментарі", "kind": "title1", "maxW": 5090 },
     "row-f6b": { "x": 0, "y": 27808, "text": "Ф6b · дошка й календар", "kind": "title1", "maxW": 4150 },
     "row-f7": { "x": 0, "y": 29172, "text": "Ф7 · Web", "kind": "title1", "maxW": 9480 },
-    "row-f8": { "x": 0, "y": 30592, "text": "Ф8 · Desktop (Windows)", "kind": "title1", "maxW": 7520 }
+    "row-f8": { "x": 0, "y": 30592, "text": "Ф8 · Desktop (Windows)", "kind": "title1", "maxW": 7520 },
+    "row-f5": { "x": 0, "y": 32012, "text": "Ф5a, Ф5b, Ф5.1 · вхід, синхронізація, імпорт із Todoist", "kind": "title1", "maxW": 4620 }
   },
   "designSystems": []
 }
