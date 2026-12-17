@@ -100,9 +100,10 @@ private val DarkColors: ColorScheme = darkColorScheme(
     onSecondary = Color(0xFF20352B),
     secondaryContainer = Color(0xFF26342D),
     onSecondaryContainer = Color(0xFFD0E8DA),
-    tertiary = Color(0xFFC5F04A),
+    // Less saturated lime in the dark theme: #C5F04A vibrates on the dark background (ADR-007).
+    tertiary = Color(0xFFC1DC74),
     onTertiary = Color(0xFF263500),
-    tertiaryContainer = Color(0xFFC5F04A),
+    tertiaryContainer = Color(0xFFC1DC74),
     onTertiaryContainer = Color(0xFF172100),
     background = Color(0xFF0C1310),
     onBackground = Color(0xFFE4EBE6),
@@ -340,6 +341,20 @@ object Dimens {
 
     /** A list should not grow wider than this on a wide screen (UX_SPEC §7). */
     val ListMaxWidth = 720.dp
+
+    /** The list pane next to the task details on an expanded screen. */
+    val ListPaneWidthWithDetail = 544.dp
+
+    /**
+     * Keyboard focus (ADR-007): a 3 dp ring in onSurface with a 2 dp gap in the background colour,
+     * following the shape of the element. A selected row has a 2 dp primary border inside instead.
+     * Hover and pressed: onSurface state layer at 8 % and 10 %.
+     */
+    val FocusRing = 3.dp
+    val FocusRingGap = 2.dp
+
+    /** Smallest text anywhere (Material 3 labelSmall). */
+    val MinTextSize = 11.sp
 }
 
 // ---------------------------------------------------------------------------------------------

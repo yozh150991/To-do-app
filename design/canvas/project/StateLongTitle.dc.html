@@ -140,9 +140,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 <a href="QuickAdd.dc.html" aria-label="Додати задачу" style="position: absolute; right: 16px; bottom: 155px; width: 56px; height: 56px; border-radius: 18px; background: #C5F04A; color: #172100; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 3px rgba(18, 26, 22, 0.2), 0 6px 16px rgba(18, 26, 22, 0.14)">
 <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg>
 </a>
-<div role="status" style="flex: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 12px 8px; min-height: 48px; padding: 0 6px 0 16px; background: #27312C; color: #ECF1EC; border-radius: 14px; font-size: 14px; line-height: 20px">
-<span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Зміну не збережено: бракує місця</span>
-<button style="flex: none; min-height: 44px; padding: 0 12px; font-weight: 700; color: #7FDDB8">Повторити</button>
+<div role="alert" style="flex: none; display: flex; align-items: center; gap: 4px; margin: 0 12px 8px; min-height: 56px; padding: 0 2px 0 14px; background: #27312C; color: #ECF1EC; border-radius: 14px; font-size: 14px; line-height: 20px; border-left: 4px solid #FFB4AB">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFB4AB" stroke-width="2.2" stroke-linecap="round" style="flex: none; margin-right: 6px"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5v5.5M12 16.5v.1"></path></svg>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-weight: 500">Зміну не збережено</span><span style="font-size: 12px; line-height: 16px; color: #C4CEC7">Бракує місця · назва задачі</span></span>
+<button style="flex: none; min-height: 44px; padding: 0 10px; font-weight: 700; color: #7FDDB8">Повторити</button>
+<button aria-label="Закрити повідомлення" style="flex: none; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #ECF1EC"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
 </div>
 <nav aria-label="Основна навігація" style="flex: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; padding: 8px 8px 22px; background: #FFFFFF; border-top: 1px solid #D3D9D2">
 <a href="Inbox.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
