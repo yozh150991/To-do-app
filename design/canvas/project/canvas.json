@@ -35,7 +35,14 @@
     "WebOtherTab.dc.html": { "x": 0, "y": 6808, "w": 1280, "h": 800, "title": "Web · відкрито в іншій вкладці" },
     "WebNoWebGL.dc.html": { "x": 1360, "y": 6808, "w": 1280, "h": 800, "title": "Web · немає WebGL 2" },
     "WebNoStorage.dc.html": { "x": 2720, "y": 6808, "w": 1280, "h": 800, "title": "Web · сховище недоступне" },
-    "WebPersistHint.dc.html": { "x": 4080, "y": 6808, "w": 1280, "h": 800, "title": "Web · підказка про постійне сховище" }
+    "WebPersistHint.dc.html": { "x": 4080, "y": 6808, "w": 1280, "h": 800, "title": "Web · підказка про постійне сховище" },
+    "LaterLabel.dc.html": { "x": 0, "y": 7964, "w": 390, "h": 844, "title": "Мітка (Ф1b)", "is_interactive": true },
+    "LaterSmartView.dc.html": { "x": 470, "y": 7964, "w": 390, "h": 844, "title": "Фільтр «Фокус» (Ф6a)" },
+    "LaterFilterBuilder.dc.html": { "x": 940, "y": 7964, "w": 390, "h": 844, "title": "Конструктор фільтра (Ф6a)", "is_interactive": true },
+    "LaterBoard.dc.html": { "x": 1410, "y": 7964, "w": 390, "h": 844, "title": "Дошка (Ф6b)" },
+    "LaterCalendar.dc.html": { "x": 1880, "y": 7964, "w": 390, "h": 844, "title": "Календар · 3 дні (Ф6b)" },
+    "LaterWidget.dc.html": { "x": 2350, "y": 7964, "w": 390, "h": 844, "title": "Віджети (Ф4)", "is_interactive": true },
+    "LaterWidgetConfig.dc.html": { "x": 2820, "y": 7964, "w": 390, "h": 844, "title": "Налаштування віджета (Ф4)" }
   },
   "order": [
     "Main.dc.html",
@@ -68,7 +75,14 @@
     "WebOtherTab.dc.html",
     "WebNoWebGL.dc.html",
     "WebNoStorage.dc.html",
-    "WebPersistHint.dc.html"
+    "WebPersistHint.dc.html",
+    "LaterLabel.dc.html",
+    "LaterSmartView.dc.html",
+    "LaterFilterBuilder.dc.html",
+    "LaterBoard.dc.html",
+    "LaterCalendar.dc.html",
+    "LaterWidget.dc.html",
+    "LaterWidgetConfig.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 2740 },
@@ -76,7 +90,8 @@
     "row-states": { "x": 0, "y": 2720, "text": "Стани · перша партія", "kind": "title1", "maxW": 1800 },
     "row-states-2": { "x": 0, "y": 3944, "text": "Стани · друга партія", "kind": "title1", "maxW": 5560 },
     "row-wide": { "x": 0, "y": 5168, "text": "Широкий екран", "kind": "title1", "maxW": 2080 },
-    "row-web": { "x": 0, "y": 6548, "text": "Web · стани помилок і сховища", "kind": "title1", "maxW": 5360 }
+    "row-web": { "x": 0, "y": 6548, "text": "Web · стани помилок і сховища", "kind": "title1", "maxW": 5360 },
+    "row-later": { "x": 0, "y": 7704, "text": "Пізніші фази · ескізи", "kind": "title1", "maxW": 3210 }
   },
   "designSystems": []
 }
