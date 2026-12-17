@@ -20,7 +20,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 <div style="display: flex; flex-direction: column; gap: 10px; padding: 0 4px">
 <span style="display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; margin-bottom: 10px; border-radius: 18px; background: #FBDAD5; color: #B3261E"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.8"></ellipse><path d="M5 6v6c0 1.5 3.1 2.8 7 2.8M19 6v4.5M5 12v6c0 1.5 3.1 2.8 7 2.8"></path><path d="M18 14v3.5M18 20.3v.2"></path></svg></span>
 <h1 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 26px; line-height: 32px; font-weight: 600">Базу даних не вдалося відкрити</h1>
-<p style="margin: 0; font-size: 16px; line-height: 24px; color: #4D5B54">Дані не змінено. Оновлення схеми відкотилось, тому застосунок не відкриває базу, поки не вийде зробити це безпечно.</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #4D5B54">Дані не змінено. Оновлення схеми відкотилось через тимчасову помилку запису. Зазвичай допомагає повтор; якщо ні — перезапустіть телефон.</p>
 </div>
 
 <div style="display: flex; flex-direction: column; margin-top: 24px; background: #FFFFFF; border-radius: 20px">
@@ -29,8 +29,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 <span style="color: #4D5B54"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"></path></svg></span>
 </button>
 <pre style="margin: 0 16px 16px; padding: 12px; border-radius: 10px; background: #F1F4EE; font-family: 'Roboto Mono', ui-monospace, monospace; font-size: 12px; line-height: 18px; color: #4D5B54; white-space: pre-wrap">MigrationRolledBack: 7 → 8
-SQLITE_CORRUPT (11) at
-tasks_fts rebuild
+SQLITE_IOERR_WRITE (778)
+disk I/O error at commit
 app 0.4.0 · Android 15</pre>
 </div>
 

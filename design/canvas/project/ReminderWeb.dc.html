@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Нагадування · Web і Desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;family=Roboto+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left}
+</style>
+</helmet>
+<div style="position: relative; width: 1280px; height: 800px; box-sizing: border-box; display: flex; overflow: hidden; background: #F1F4EE; color: #121A16; font-family: Roboto, system-ui, sans-serif">
+<nav aria-label="Основна навігація" style="flex: none; width: 88px; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 24px 0; background: #FFFFFF; border-right: 1px solid #D3D9D2">
+<a href="QuickAdd.dc.html" aria-label="Додати задачу (Q)" style="width: 56px; height: 56px; margin-bottom: 20px; border-radius: 18px; background: #C5F04A; color: #172100; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 3px rgba(18, 26, 22, 0.2), 0 6px 16px rgba(18, 26, 22, 0.14)">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg>
+</a>
+<a href="Inbox.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 64px; justify-content: center; font-size: 12px; line-height: 16px; font-weight: 700; color: #062A1F">
+<span style="width: 56px; height: 32px; border-radius: 10px; background: #CBEBDC; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l2.2-7.1A2 2 0 0 1 8.1 4.5h7.8a2 2 0 0 1 1.9 1.4L20 13v4.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V13z"></path><path d="M4 13h4.5l1 2.5h5l1-2.5H20"></path></svg>
+</span>
+Вхідні
+</a>
+<a href="Main.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 64px; justify-content: center; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 32px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16"></path><rect x="10" y="12.5" width="4" height="4" rx="1" fill="currentColor" stroke="none"></rect></svg>
+</span>
+Сьогодні
+</a>
+<a href="Upcoming.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 64px; justify-content: center; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 32px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16M8 13.5h2.5M13.5 13.5H16M8 16.5h2.5"></path></svg>
+</span>
+Майбутні
+</a>
+<a href="Browse.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 64px; justify-content: center; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 32px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2"></rect><rect x="13" y="4" width="7" height="7" rx="2"></rect><rect x="4" y="13" width="7" height="7" rx="2"></rect><rect x="13" y="13" width="7" height="7" rx="2"></rect></svg>
+</span>
+Огляд
+</a>
+</nav>
+<main style="flex: none; width: 544px; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 40px 12px 0 24px; box-sizing: border-box">
+<header style="display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 0 0 8px 8px">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<h1 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 30px; line-height: 36px; font-weight: 600">Вхідні</h1>
+<div style="font-size: 14px; line-height: 20px; color: #4D5B54">6 задач</div>
+</div>
+<button aria-label="Меню екрана" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #4D5B54">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5.5" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="12" cy="18.5" r="1.7"></circle></svg>
+</button>
+</header>
+<div style="display: flex; flex-direction: column; gap: 3px">
+<div aria-current="true" style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 20px 20px 6px 6px; outline: 2px solid #0B5B45; outline-offset: -2px; background: #E5F4EC">
+<button aria-label="Виконати «Оплатити рахунок за інтернет», пріоритет 1" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 3px solid #B3261E; background: #FBDAD5; border-radius: 7px"></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<div style="font-size: 16px; line-height: 22px">Оплатити рахунок за інтернет</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<span style="display: flex; align-items: center; gap: 4px">
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg>
+пн 10:00
+</span>
+<span style="display: flex; align-items: center; gap: 4px">
+<svg role="img" aria-label="Дедлайн" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10M7 20h10M8.5 4v3.2c0 .9.4 1.7 1.1 2.3L12 12l2.4-2.5c.7-.6 1.1-1.4 1.1-2.3V4M8.5 20v-3.2c0-.9.4-1.7 1.1-2.3L12 12l2.4 2.5c.7.6 1.1 1.4 1.1 2.3V20"></path></svg>
+25 днів
+</span>
+<span style="display: flex; align-items: center">
+<svg role="img" aria-label="Є опис" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14M5 12h14M5 17h8"></path></svg>
+</span>
+</div>
+</div>
+</div>
+<div data-focus="true" style="position: relative; z-index: 1; display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 6px; box-shadow: 0 0 0 2px #F1F4EE, 0 0 0 5px #121A16">
+<button aria-label="Виконати «Подзвонити мамі», пріоритет 2" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #BF7300; background: #FBEACB; border-radius: 7px"></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<div style="font-size: 16px; line-height: 22px">Подзвонити мамі</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<span style="display: flex; align-items: center; gap: 4px; font-weight: 500; color: #0B5B45">
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg>
+Сьогодні 18:00
+</span>
+</div>
+</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 6px">
+<button aria-label="Виконати «Стоматолог», пріоритет 2" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 2px solid #BF7300; background: #FBEACB; border-radius: 7px"></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 13px 0 10px">
+<div style="font-size: 16px; line-height: 22px">Стоматолог</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<span style="display: flex; align-items: center; gap: 4px">
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg>
+ср 15:00
+</span>
+</div>
+</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 6px">
+<button aria-label="Виконати «Записатися до лікаря», пріоритет 4" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span>
+</button>
+<div style="flex: 1; min-width: 0; padding: 13px 0; font-size: 16px; line-height: 22px">Записатися до лікаря</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 28px; background: #FFFFFF; border-radius: 6px">
+<button aria-label="Виконати «Знайти номер поліса», пріоритет 4" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span>
+</button>
+<div style="flex: 1; min-width: 0; padding: 13px 0; font-size: 16px; line-height: 22px">Знайти номер поліса</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: #FFFFFF; border-radius: 6px 6px 20px 20px">
+<button aria-label="Виконати «Купити молоко», пріоритет 4" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 7px"></span>
+</button>
+<div style="flex: 1; min-width: 0; padding: 13px 0; font-size: 16px; line-height: 22px">Купити молоко</div>
+</div>
+</div>
+</main>
+<aside aria-label="Деталі задачі" style="flex: 1; min-width: 0; display: flex; flex-direction: column; margin: 16px 16px 16px 12px; padding: 24px 20px; background: #E6EBE3; border-radius: 28px; overflow: hidden">
+<div style="display: flex; flex-direction: column; gap: 3px">
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 2px 2px 4px; background: #FFFFFF; border-radius: 20px 20px 6px 6px">
+<button aria-label="Виконати «Оплатити рахунок за інтернет», пріоритет 1" style="flex: none; width: 48px; height: 48px; margin-top: 3px; display: flex; align-items: center; justify-content: center">
+<span style="display: block; width: 22px; height: 22px; box-sizing: border-box; border: 3px solid #B3261E; background: #FBDAD5; border-radius: 7px"></span>
+</button>
+<h2 style="flex: 1; min-width: 0; margin: 0; padding: 13px 0 12px; font-size: 22px; line-height: 28px; font-weight: 500">Оплатити рахунок за інтернет</h2>
+<button aria-label="Більше дій" style="flex: none; width: 48px; height: 48px; margin-top: 3px; display: flex; align-items: center; justify-content: center; color: #4D5B54">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5.5" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="12" cy="18.5" r="1.7"></circle></svg>
+</button>
+<a href="Inbox.dc.html" aria-label="Закрити деталі (Esc)" style="flex: none; width: 48px; height: 48px; margin-top: 3px; display: flex; align-items: center; justify-content: center; color: #4D5B54">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</a>
+</div>
+<button aria-label="Опис" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; box-sizing: border-box; padding: 13px 16px 14px 19px; background: #FFFFFF; border-radius: 6px 6px 20px 20px; font-size: 15px; line-height: 22px; color: #4D5B54">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 7h14M5 12h14M5 17h8"></path></svg>
+<span style="flex: 1; min-width: 0">Договір № 12345, оплата до кінця місяця</span>
+</button>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px; margin-top: 14px">
+<button aria-label="Дата й час: понеділок, 7 грудня, 10:00. Змінити" style="display: flex; flex-direction: column; gap: 4px; min-height: 86px; box-sizing: border-box; padding: 12px 10px 12px 14px; background: #FFFFFF; border-radius: 20px 6px 6px 6px">
+<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg>
+<span style="flex: 1">Дата й час</span>
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#77847C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+</span>
+<span style="font-size: 16px; line-height: 22px; font-weight: 500">пн, 7 груд.</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">10:00 · післязавтра</span>
+</button>
+<button aria-label="Дедлайн: 30 грудня, залишилось 25 днів. Змінити" style="display: flex; flex-direction: column; gap: 4px; min-height: 86px; box-sizing: border-box; padding: 12px 10px 12px 14px; background: #FFFFFF; border-radius: 6px 20px 6px 6px">
+<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10M7 20h10M8.5 4v3.2c0 .9.4 1.7 1.1 2.3L12 12l2.4-2.5c.7-.6 1.1-1.4 1.1-2.3V4M8.5 20v-3.2c0-.9.4-1.7 1.1-2.3L12 12l2.4 2.5c.7.6 1.1 1.4 1.1 2.3V20"></path></svg>
+<span style="flex: 1">Дедлайн</span>
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#77847C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+</span>
+<span style="font-size: 16px; line-height: 22px; font-weight: 500">30 груд.</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">залишилось 25 днів</span>
+</button>
+<div aria-label="Нагадування недоступні у браузері" style="display: flex; flex-direction: column; gap: 4px; min-height: 86px; box-sizing: border-box; padding: 12px 10px 12px 14px; background: #F1F4EE; box-shadow: inset 0 0 0 1.5px #D3D9D2; border-radius: 6px"><span style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: #4D5B54"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 16v-5a5.5 5.5 0 0 1 8.2-4.8M17.5 11v5l1.5 2h-14"></path><path d="M10 20.5a2 2 0 0 0 4 0M4 4l16 16"></path></svg><span style="flex: 1">Нагадування</span></span><span style="font-size: 14px; line-height: 20px; font-weight: 500; color: #4D5B54">Недоступні у браузері</span><span style="font-size: 12px; line-height: 16px; color: #4D5B54">10:00 прийде на телефон</span></div>
+<button aria-label="Проєкт: Вхідні. Змінити" style="display: flex; flex-direction: column; gap: 4px; min-height: 86px; box-sizing: border-box; padding: 12px 10px 12px 14px; background: #FFFFFF; border-radius: 6px">
+<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 4l-2 16M16.5 4l-2 16M4.5 9h16M3.5 15h16"></path></svg>
+<span style="flex: 1">Проєкт</span>
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#77847C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+</span>
+<span style="font-size: 16px; line-height: 22px; font-weight: 500">Вхідні</span>
+</button>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 3px; padding: 12px 14px 14px; background: #FFFFFF; border-radius: 6px 6px 20px 20px">
+<span id="priority-label" style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4M6 5h11l-2.5 3.5L17 12H6"></path></svg>
+Пріоритет
+</span>
+<div aria-labelledby="priority-label" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px">
+<button aria-pressed="true" aria-label="Пріоритет 1" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; box-sizing: border-box; border: 1.5px solid #B3261E; background: #FBDAD5; font-weight: 700; border-radius: 12px; font-size: 15px; line-height: 20px">
+<span aria-hidden="true" style="width: 14px; height: 14px; box-sizing: border-box; border: 3px solid #B3261E; border-radius: 5px"></span>
+1
+</button>
+<button aria-pressed="false" aria-label="Пріоритет 2" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; box-sizing: border-box; border: 1.5px solid #D3D9D2; font-weight: 500; border-radius: 12px; font-size: 15px; line-height: 20px">
+<span aria-hidden="true" style="width: 14px; height: 14px; box-sizing: border-box; border: 2px solid #BF7300; background: #FBEACB; border-radius: 5px"></span>
+2
+</button>
+<button aria-pressed="false" aria-label="Пріоритет 3" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; box-sizing: border-box; border: 1.5px solid #D3D9D2; font-weight: 500; border-radius: 12px; font-size: 15px; line-height: 20px">
+<span aria-hidden="true" style="width: 14px; height: 14px; box-sizing: border-box; border: 2px solid #2866C4; border-radius: 5px"></span>
+3
+</button>
+<button aria-pressed="false" aria-label="Пріоритет 4" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; box-sizing: border-box; border: 1.5px solid #D3D9D2; font-weight: 500; border-radius: 12px; font-size: 15px; line-height: 20px">
+<span aria-hidden="true" style="width: 14px; height: 14px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 5px"></span>
+4
+</button>
+</div>
+</div>
+</aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
