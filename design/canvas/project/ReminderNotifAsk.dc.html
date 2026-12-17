@@ -63,7 +63,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; line-height: 18px; color: #4D5B54">
 <span style="display: flex; align-items: center; gap: 4px; font-weight: 500; color: #0B5B45">
 <span class="material-symbols-rounded" aria-hidden="true" style="font-size: 14px">calendar_today</span>
-Сьогодні 18:00
+сьогодні 18:00
 </span>
 </div>
 </div>
@@ -167,44 +167,57 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 </button>
 </div>
 
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px; margin-top: 14px">
+<div style="flex: none; display: flex; flex-direction: column; margin-top: 14px; background: #FFFFFF; border-radius: 16px; overflow: hidden">
 
-<button aria-label="Дата й час: понеділок, 7 грудня, 10:00. Змінити" style="display: flex; flex-direction: column; gap: 4px; min-height: 86px; box-sizing: border-box; padding: 12px 10px 12px 14px; background: #FFFFFF; border-radius: 16px 6px 6px 6px">
-<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: #4D5B54">
-<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">calendar_today</span>
-<span style="flex: 1">Дата й час</span>
-<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px; color: #77847C">chevron_right</span>
-</span>
+<button aria-label="Дата й час: понеділок, 7 грудня, 10:00. Змінити" style="display: flex; align-items: center; gap: 16px; width: 100%; min-height: 64px; box-sizing: border-box; padding: 9px 12px 9px 16px; text-align: left">
+<span class="material-symbols-rounded" aria-hidden="true" style="flex: none; font-size: 20px; color: #4D5B54">calendar_today</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">Дата й час</span>
+<span style="display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px">
 <span style="font-size: 16px; line-height: 22px; font-weight: 500">пн, 7 груд.</span>
 <span style="font-size: 13px; line-height: 18px; color: #4D5B54">10:00 · післязавтра</span>
+</span>
+</span>
+<span class="material-symbols-rounded" aria-hidden="true" style="flex: none; font-size: 20px; color: #77847C">chevron_right</span>
 </button>
 
-<button aria-label="Дедлайн: 30 грудня, залишилось 25 днів. Змінити" style="display: flex; flex-direction: column; gap: 4px; min-height: 86px; box-sizing: border-box; padding: 12px 10px 12px 14px; background: #FFFFFF; border-radius: 6px 16px 6px 6px">
-<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: #4D5B54">
-<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">hourglass_empty</span>
-<span style="flex: 1">Дедлайн</span>
-<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px; color: #77847C">chevron_right</span>
-</span>
+<button aria-label="Дедлайн: 30 грудня, залишилось 25 днів. Змінити" style="display: flex; align-items: center; gap: 16px; width: 100%; min-height: 64px; box-sizing: border-box; padding: 9px 12px 9px 16px; text-align: left; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 52px 0 / calc(100% - 52px) 1px">
+<span class="material-symbols-rounded" aria-hidden="true" style="flex: none; font-size: 20px; color: #4D5B54">hourglass_empty</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">Дедлайн</span>
+<span style="display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px">
 <span style="font-size: 16px; line-height: 22px; font-weight: 500">30 груд.</span>
 <span style="font-size: 13px; line-height: 18px; color: #4D5B54">залишилось 25 днів</span>
-</button>
-
-<button aria-label="Нагадування: о 10:00. Змінити" style="display: flex; flex-direction: column; gap: 4px; min-height: 86px; box-sizing: border-box; padding: 12px 10px 12px 14px; background: #FFFFFF; border-radius: 6px"><span style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: #4D5B54"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">notifications</span><span style="flex: 1">Нагадування</span></span><span style="font-size: 16px; line-height: 22px; font-weight: 500; color: #121A16">10:00</span><span style="font-size: 13px; line-height: 18px; color: #4D5B54">у момент терміну</span></button>
-
-<button aria-label="Проєкт: Вхідні. Змінити" style="display: flex; flex-direction: column; gap: 4px; min-height: 86px; box-sizing: border-box; padding: 12px 10px 12px 14px; background: #FFFFFF; border-radius: 6px">
-<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: #4D5B54">
-<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">tag</span>
-<span style="flex: 1">Проєкт</span>
-<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px; color: #77847C">chevron_right</span>
 </span>
-<span style="font-size: 16px; line-height: 22px; font-weight: 500">Вхідні</span>
+</span>
+<span class="material-symbols-rounded" aria-hidden="true" style="flex: none; font-size: 20px; color: #77847C">chevron_right</span>
 </button>
 
-</div>
+<button aria-label="Нагадування: о 10:00. Змінити" style="display: flex; align-items: center; gap: 16px; width: 100%; min-height: 64px; box-sizing: border-box; padding: 9px 12px 9px 16px; text-align: left; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 52px 0 / calc(100% - 52px) 1px">
+<span class="material-symbols-rounded" aria-hidden="true" style="flex: none; font-size: 20px; color: #4D5B54">notifications</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">Нагадування</span>
+<span style="display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px">
+<span style="font-size: 16px; line-height: 22px; font-weight: 500; color: #121A16">10:00</span>
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">у момент терміну</span>
+</span>
+</span>
+</button>
 
-<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 3px; padding: 12px 14px 14px; background: #FFFFFF; border-radius: 6px 6px 20px 20px">
-<span id="priority-label" style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: #4D5B54">
-<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">flag</span>
+<button aria-label="Проєкт: Вхідні. Змінити" style="display: flex; align-items: center; gap: 16px; width: 100%; min-height: 64px; box-sizing: border-box; padding: 9px 12px 9px 16px; text-align: left; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 52px 0 / calc(100% - 52px) 1px">
+<span class="material-symbols-rounded" aria-hidden="true" style="flex: none; font-size: 20px; color: #4D5B54">tag</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 13px; line-height: 18px; color: #4D5B54">Проєкт</span>
+<span style="display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px">
+<span style="font-size: 16px; line-height: 22px; font-weight: 500">Вхідні</span>
+</span>
+</span>
+<span class="material-symbols-rounded" aria-hidden="true" style="flex: none; font-size: 20px; color: #77847C">chevron_right</span>
+</button>
+
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 12px 16px 14px; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 16px 0 / calc(100% - 16px) 1px">
+<span id="priority-label" style="display: flex; align-items: center; gap: 16px; font-size: 13px; line-height: 18px; color: #4D5B54">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 20px">flag</span>
 Пріоритет
 </span>
 <div aria-labelledby="priority-label" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px">
@@ -224,6 +237,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 <span aria-hidden="true" style="width: 14px; height: 14px; box-sizing: border-box; border: 1.5px solid #77847C; border-radius: 5px"></span>
 4
 </button>
+</div>
 </div>
 </div>
 

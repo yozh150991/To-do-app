@@ -40,6 +40,8 @@ import androidx.compose.ui.unit.sp
  *  - "+" button (FAB) and nothing else .... tertiaryContainer / onTertiaryContainer
  *  - overdue date, errors ................. error (always with an icon or a word, UX_SPEC §6)
  *  - snackbar with Undo ................... inverseSurface / inverseOnSurface, action inversePrimary
+ *  - snackbar "Зміну не збережено" ........ the same, plus an error icon in the dark scheme's error
+ *                                            colour; no coloured stripe (ADR-013)
  *  - selected row on wide screens ......... secondaryContainer
  *  - swipe right (complete) ............... primary / onPrimary
  *  - swipe left (schedule) ................ primaryContainer / onPrimaryContainer
@@ -339,18 +341,26 @@ private val AppShapes = Shapes(
  * have no shape of their own and are separated by a 1 dp `outlineVariant` divider inset to the text
  * start ([ListGroup.TaskDividerInset] for task rows, [ListGroup.DividerInset] for others). A row in
  * keyboard focus draws its 3 dp ring inside the row, because the card would clip an outer ring.
+ *
+ * Task details (ADR-013) are one such card too: a row per field (date and time, deadline, reminder,
+ * project) with a 20 dp leading icon, the field name above the value, a trailing chevron and
+ * [PropertyRowMinHeight]; its divider starts at the text, [TaskDividerInset]. Priority is the last
+ * part of the same card, under a divider inset by [DividerInset]. Subtasks are a list group like
+ * any other, "Додати підзадачу" its last row.
  */
 object ListGroup {
     val Shape: Shape = RoundedCornerShape(16.dp)
     val TaskDividerInset = 52.dp
     val DividerInset = 16.dp
     val DividerThickness = 1.dp
+    val PropertyRowMinHeight = 64.dp
 }
 
 /**
- * Tiles of a grid (the 2 × 2 fields of task details) are stacked with [Dimens.TileGap] between
- * them: the outer corners of the grid are large, the corners between neighbours small. Lists use
- * [ListGroup] instead.
+ * Panels stacked with [Dimens.TileGap] between them, where each panel is a different control: the
+ * date sheet (quick choices, calendar, time) and a warning banner under the title card of task
+ * details. The outer corners of the stack are 16 dp, the corners between neighbours small. Lists,
+ * task details included, use [ListGroup] instead (ADR-013).
  */
 object TileShapes {
     private val Outer = 16.dp
