@@ -208,7 +208,18 @@
     "F5OldVersion.dc.html": { "x": 2820, "y": 32272, "w": 390, "h": 844, "title": "Стара версія · синхронізацію призупинено" },
     "F51DryRun.dc.html": { "x": 3290, "y": 32272, "w": 390, "h": 844, "title": "Імпорт із Todoist · перевірка" },
     "F51NeedsReview.dc.html": { "x": 3760, "y": 32272, "w": 390, "h": 844, "title": "Імпорт · повтори для перевірки" },
-    "F51Cutover.dc.html": { "x": 4230, "y": 32272, "w": 390, "h": 844, "title": "Перехід із Todoist · звірка й завершення" }
+    "F51Cutover.dc.html": { "x": 4230, "y": 32272, "w": 390, "h": 844, "title": "Перехід із Todoist · звірка й завершення" },
+    "F9Merge.dc.html": { "x": 0, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · повне обʼєднання двох наборів" },
+    "F9Conflicts.dc.html": { "x": 470, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · конфлікти поруч" },
+    "F9ReminderInterval.dc.html": { "x": 940, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · розширений повтор нагадування" },
+    "F9UrgentReminder.dc.html": { "x": 1410, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · термінове нагадування на весь екран" },
+    "F9MorningSummary.dc.html": { "x": 1880, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · ранкове зведення" },
+    "F9Voice.dc.html": { "x": 2350, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · голосове додавання" },
+    "F9Attachments.dc.html": { "x": 2820, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · файли в задачі" },
+    "F9Location.dc.html": { "x": 3290, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · нагадування за місцем" },
+    "F9CalendarSync.dc.html": { "x": 3760, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · календар телефона" },
+    "F9Lock.dc.html": { "x": 4230, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · блокування PIN або відбитком" },
+    "F9FilterAutocomplete.dc.html": { "x": 4700, "y": 33636, "w": 390, "h": 844, "title": "Ф9 · автодоповнення мови фільтрів" }
   },
   "order": [
     "Main.dc.html",
@@ -414,7 +425,18 @@
     "F5OldVersion.dc.html",
     "F51DryRun.dc.html",
     "F51NeedsReview.dc.html",
-    "F51Cutover.dc.html"
+    "F51Cutover.dc.html",
+    "F9Merge.dc.html",
+    "F9Conflicts.dc.html",
+    "F9ReminderInterval.dc.html",
+    "F9UrgentReminder.dc.html",
+    "F9MorningSummary.dc.html",
+    "F9Voice.dc.html",
+    "F9Attachments.dc.html",
+    "F9Location.dc.html",
+    "F9CalendarSync.dc.html",
+    "F9Lock.dc.html",
+    "F9FilterAutocomplete.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -440,7 +462,8 @@
     "row-f6b": { "x": 0, "y": 27808, "text": "Ф6b · дошка й календар", "kind": "title1", "maxW": 4150 },
     "row-f7": { "x": 0, "y": 29172, "text": "Ф7 · Web", "kind": "title1", "maxW": 9480 },
     "row-f8": { "x": 0, "y": 30592, "text": "Ф8 · Desktop (Windows)", "kind": "title1", "maxW": 7520 },
-    "row-f5": { "x": 0, "y": 32012, "text": "Ф5a, Ф5b, Ф5.1 · вхід, синхронізація, імпорт із Todoist", "kind": "title1", "maxW": 4620 }
+    "row-f5": { "x": 0, "y": 32012, "text": "Ф5a, Ф5b, Ф5.1 · вхід, синхронізація, імпорт із Todoist", "kind": "title1", "maxW": 4620 },
+    "row-f9": { "x": 0, "y": 33376, "text": "Ф9 · опційне після стабілізації", "kind": "title1", "maxW": 5090 }
   },
   "designSystems": []
 }
