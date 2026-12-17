@@ -127,7 +127,14 @@
     "F2RepeatPicker.dc.html": { "x": 3760, "y": 18520, "w": 390, "h": 844, "title": "Вибір повтору" },
     "F2RecurToday.dc.html": { "x": 4230, "y": 18520, "w": 390, "h": 844, "title": "Повтори на «Сьогодні»" },
     "F2RecurActions.dc.html": { "x": 4700, "y": 18520, "w": 390, "h": 844, "title": "Дії з повтором" },
-    "F2RecurStop.dc.html": { "x": 5170, "y": 18520, "w": 390, "h": 844, "title": "Зупинити повтор" }
+    "F2RecurStop.dc.html": { "x": 5170, "y": 18520, "w": 390, "h": 844, "title": "Зупинити повтор" },
+    "F2QuickAddFullDark.dc.html": { "x": 0, "y": 19884, "w": 390, "h": 844, "title": "Quick Add · усі токени · темна" },
+    "F2QuickAddAmbiguousDark.dc.html": { "x": 470, "y": 19884, "w": 390, "h": 844, "title": "Quick Add · неоднозначне · темна" },
+    "F2RepeatPickerDark.dc.html": { "x": 940, "y": 19884, "w": 390, "h": 844, "title": "Вибір повтору · темна" },
+    "F2RecurTodayDark.dc.html": { "x": 1410, "y": 19884, "w": 390, "h": 844, "title": "Сьогодні з повторами · темна" },
+    "F2ShareMultipleDark.dc.html": { "x": 1880, "y": 19884, "w": 390, "h": 844, "title": "Поділитися кількома · темна" },
+    "F2WideQuickAdd.dc.html": { "x": 2350, "y": 19884, "w": 1280, "h": 800, "title": "Quick Add · широкий екран" },
+    "F2WideRepeat.dc.html": { "x": 3710, "y": 19884, "w": 1280, "h": 800, "title": "Вибір повтору · широкий екран" }
   },
   "order": [
     "Main.dc.html",
@@ -252,7 +259,14 @@
     "F2RepeatPicker.dc.html",
     "F2RecurToday.dc.html",
     "F2RecurActions.dc.html",
-    "F2RecurStop.dc.html"
+    "F2RecurStop.dc.html",
+    "F2QuickAddFullDark.dc.html",
+    "F2QuickAddAmbiguousDark.dc.html",
+    "F2RepeatPickerDark.dc.html",
+    "F2RecurTodayDark.dc.html",
+    "F2ShareMultipleDark.dc.html",
+    "F2WideQuickAdd.dc.html",
+    "F2WideRepeat.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -268,7 +282,8 @@
     "row-todoist": { "x": 0, "y": 13064, "text": "Ф1a · перехід із Todoist (ADR-015)", "kind": "title1", "maxW": 4570 },
     "row-f1b": { "x": 0, "y": 14428, "text": "Ф1b · проєкти, секції, мітки, масові дії, пошук, кошик", "kind": "title1", "maxW": 5560 },
     "row-f1b-2": { "x": 0, "y": 16896, "text": "Ф1b · темна тема й широкий екран", "kind": "title1", "maxW": 5460 },
-    "row-f2": { "x": 0, "y": 18260, "text": "Ф2 · повний Quick Add, «Поділитися», повтори", "kind": "title1", "maxW": 5560 }
+    "row-f2": { "x": 0, "y": 18260, "text": "Ф2 · повний Quick Add, «Поділитися», повтори", "kind": "title1", "maxW": 5560 },
+    "row-f2-2": { "x": 0, "y": 19624, "text": "Ф2 · темна тема й широкий екран", "kind": "title1", "maxW": 4990 }
   },
   "designSystems": []
 }
