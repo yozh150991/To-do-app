@@ -227,7 +227,17 @@
     "TodayDeferred.dc.html": { "x": 0, "y": 35976, "w": 390, "h": 844, "title": "Сьогодні · повтори ще в Todoist (Ф1a–Ф2)" },
     "TodayDeferredDone.dc.html": { "x": 470, "y": 35976, "w": 390, "h": 844, "title": "Сьогодні · усе виконано, повтори ще в Todoist" },
     "F5ReminderOtherPhone.dc.html": { "x": 940, "y": 35976, "w": 860, "h": 920, "title": "Ф5b · нагадування на двох телефонах" },
-    "MetricsScript.dc.html": { "x": 1880, "y": 35976, "w": 1280, "h": 800, "title": "Скрипт тижневих метрик · звіт" }
+    "MetricsScript.dc.html": { "x": 1880, "y": 35976, "w": 1280, "h": 800, "title": "Скрипт тижневих метрик · звіт" },
+    "F81Subs.dc.html": { "x": 0, "y": 37416, "w": 390, "h": 844, "title": "Підписки · список" },
+    "F81SubsCalendar.dc.html": { "x": 470, "y": 37416, "w": 390, "h": 844, "title": "Підписки · календар місяця" },
+    "F81SubsSummary.dc.html": { "x": 940, "y": 37416, "w": 390, "h": 844, "title": "Підписки · підсумки й категорії" },
+    "F81SubDetail.dc.html": { "x": 1410, "y": 37416, "w": 390, "h": 1180, "title": "Підписка · деталі, уся прокрутка" },
+    "F81SubForm.dc.html": { "x": 1880, "y": 37416, "w": 390, "h": 940, "title": "Нова підписка · форма, уся прокрутка" },
+    "F81SubsPaid.dc.html": { "x": 2350, "y": 37416, "w": 390, "h": 844, "title": "Підписки · оплачено, «Відмінити»" },
+    "F81SubsEmpty.dc.html": { "x": 2820, "y": 37416, "w": 390, "h": 844, "title": "Підписки · порожньо" },
+    "F81SubsDark.dc.html": { "x": 3290, "y": 37416, "w": 390, "h": 844, "title": "Підписки · темна" },
+    "F81Pl200.dc.html": { "x": 3760, "y": 37416, "w": 360, "h": 800, "title": "Польська · шрифт 200 % · пʼять вкладок, 360 dp" },
+    "F81SubsWide.dc.html": { "x": 4200, "y": 37416, "w": 1280, "h": 800, "title": "Підписки · широкий екран (expanded)" }
   },
   "order": [
     "Main.dc.html",
@@ -452,7 +462,17 @@
     "TodayDeferred.dc.html",
     "TodayDeferredDone.dc.html",
     "F5ReminderOtherPhone.dc.html",
-    "MetricsScript.dc.html"
+    "MetricsScript.dc.html",
+    "F81Subs.dc.html",
+    "F81SubsCalendar.dc.html",
+    "F81SubsSummary.dc.html",
+    "F81SubDetail.dc.html",
+    "F81SubForm.dc.html",
+    "F81SubsPaid.dc.html",
+    "F81SubsEmpty.dc.html",
+    "F81SubsDark.dc.html",
+    "F81Pl200.dc.html",
+    "F81SubsWide.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -480,7 +500,8 @@
     "row-f5": { "x": 0, "y": 31292, "text": "Ф5a, Ф5b, Ф5.1 · вхід, синхронізація, імпорт із Todoist", "kind": "title1", "maxW": 4620 },
     "row-f9": { "x": 0, "y": 32656, "text": "Ф9 · опційне після стабілізації", "kind": "title1", "maxW": 5090 },
     "row-exit": { "x": 0, "y": 34020, "text": "Вихід із Todoist · прогалини П9, П11–П13, П15 (ADR-021)", "kind": "title1", "maxW": 6560 },
-    "row-validate": { "x": 0, "y": 35716, "text": "Звірка з UX discovery · UV9, UV10, UV13 (ADR-022)", "kind": "title1", "maxW": 3160 }
+    "row-validate": { "x": 0, "y": 35716, "text": "Звірка з UX discovery · UV9, UV10, UV13 (ADR-022)", "kind": "title1", "maxW": 3160 },
+    "row-f81": { "x": 0, "y": 37156, "text": "Ф8.1 · Підписки (ADR-026)", "kind": "title1", "maxW": 5480 }
   },
   "designSystems": []
 }

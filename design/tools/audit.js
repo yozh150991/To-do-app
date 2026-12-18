@@ -24,7 +24,7 @@ const ROLES = new Set([
 // Блоки подій календаря Ф6b (absolute або data-event): висота показує тривалість (README §5 п. 8). Затемнення під листом (data-scrim) — не єдиний спосіб закрити лист. На Web і Desktop — вказівник, 40 dp (ADR-017).
 const POINTER = /^(F7|F8|Web)/;
 // Винятки з ADR-017 п. 1 і системний контекст із README §5 п. 17.
-const SIZE_EXCEPT = /^(StatePl200|ReminderNotifAsk|ReminderNotification|F9UrgentReminder|F9MorningSummary|ImportScript|F2ImportScript|MetricsScript|F4Instances|Tokens|TokensStates|TokensColors|Motion|F8)/;
+const SIZE_EXCEPT = /^(StatePl200|F81Pl200|ReminderNotifAsk|ReminderNotification|F9UrgentReminder|F9MorningSummary|ImportScript|F2ImportScript|MetricsScript|F4Instances|Tokens|TokensStates|TokensColors|Motion|F8)/;
 // Контраст перевіряється й там, де кольори поза палітрою дозволені (віджети на шпалерах, вікно браузера): екран застосунку всередині — наш (ADR-025).
 // Без перевірки контрасту лишаються тільки системні вікна, термінал і аркуші токенів.
 const CONTRAST_EXCEPT = /^(ReminderNotifAsk|ReminderNotification|HomeShortcut|ImportScript|F2ImportScript|MetricsScript|F3Notifications|F5ReminderOtherPhone|F9MorningSummary|Motion|Tokens|F8)/;
