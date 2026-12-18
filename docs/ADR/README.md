@@ -34,6 +34,7 @@
 | [ADR-030](ADR-030-design-critique-excise-ia.md) | Критика дизайну Е1–Е8: звіти перенесення кажуть, що секції й мітки збережено, без внутрішнього лічильника; меню порядку відкрите між кроками; пріоритет «p1»–«p4» скрізь; заголовок артборда не вище краю; пошук Ф1a перевіряється в dogfooding | Accepted | Ф1a (перенесення) | `docs/UX_SPEC.md` §3.3, §4, §5.5, §5.9, §11; доповнює ADR-007 п. 3 і словник ADR-028 |
 | [ADR-031](ADR-031-design-council-seventh-review.md) | Сьомий огляд «Ради дизайнерів»: без проєкту під підзадачами в деталях, «+» у заголовку кожного дня «Майбутніх» | Accepted | Ф1a (перенесення) | `docs/UX_SPEC.md` §3 («Майбутні»); змінює правило плюса лише в порожньому дні (`design/README.md` §5 п. 9) |
 | [ADR-032](ADR-032-line-breaks-typography.md) | Переноси рядків: рівні рядки заголовків (`LineBreak.Heading`), нерозривний пробіл після коротких слів у рядках uk і pl | Accepted | Ф1a (перенесення) | `docs/UX_SPEC.md` §9 (типографіка); `design/README.md` §5 п. 25 |
+| [ADR-033](ADR-033-app-icon-brand-mark.md) | Знак застосунку: чекбокс, лайм на ялиці; адаптивний значок, значок сповіщення, заставка, favicon, значок Desktop | Accepted | Ф1a (перенесення), Ф7, Ф8 | `docs/UX_SPEC.md` §9; `design/README.md` §5 п. 26; `design/handoff/brand/` |
 | [ADR-004](ADR-004-web-storage.md) | Web: Room 3 + SQLite WASM на OPFS (`opfs-sahpool`) у власному worker, без COOP/COEP, одна вкладка | Accepted | Ф0, Ф7 | §3.3.1 (Web-рядки, пункти 1–4 про worker, COOP/COEP і хостинг), §14 «COOP/COEP і headers», ADR-001 п. 3 (FTS5 у WASM) |
 
 ## Правила
