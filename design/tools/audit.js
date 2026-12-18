@@ -3,7 +3,7 @@
 // Потрібні Node і Playwright з Chromium. Рендерить кожен артборд у його розмірі з canvas.json,
 // збирає стилі тексту (розмір, висота рядка, вага, шрифт) проти ролей Theme.kt, кольори поза Theme.kt,
 // контраст тексту (4,5:1) і значків (3:1), цілі дотику менші за 48 dp (Web і Desktop — 40 dp),
-// інтерактивні елементи без назви, кути, emoji і текст за межами (ADR-024).
+// інтерактивні елементи без назви, кути, emoji, текст за межами (ADR-024) і заголовок вище верхнього краю (ADR-030).
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -41,6 +41,7 @@ function summarize(out) {
     const lc = r.lowContrast.filter(x => !x.disabled); if (lc.length && !CONTRAST_EXCEPT.test(n)) issues.push('контраст ' + lc.map(x => x.t + ' ' + x.cr).join('; '));
     if (r.noName.length) issues.push('без назви ' + r.noName.length);
     if (r.emoji.length) issues.push('emoji');
+    if (r.titleAbove && r.titleAbove.length) issues.push('заголовок вище краю: ' + r.titleAbove.join('; ')); // ADR-030
     const apos = r.texts.filter(t => /[а-яіїєґ]['’][а-яіїєґ]/i.test(t)); if (apos.length) issues.push('апостроф не ʼ: ' + apos.map(t => t.slice(0, 30)).join('; ')); // README §5 п. 23
     if (issues.length) console.log(n + ': ' + issues.join(' | '));
   }
@@ -110,6 +111,8 @@ function summarize(out) {
         }
         if (own && (rect.right > W + 1 || rect.bottom > H + 1) && cs.position !== 'fixed') { let hidden = false; for (let e = el.parentElement; e; e = e.parentElement) { const s = getComputedStyle(e); if (s.overflow === 'hidden') { const pr = e.getBoundingClientRect(); if (rect.right > pr.right + 1 || rect.bottom > pr.bottom + 1 || rect.left < pr.left - 1) hidden = true; } } r.outside.push((hidden ? '[cut] ' : '') + own.slice(0, 40)); }
       }
+      // Заголовок екрана вище краю артборда: стовпець із justify-content: flex-end переповнився (ADR-030, Е5).
+      r.titleAbove = [...document.querySelectorAll('h1, h2')].filter(h => { const b = h.getBoundingClientRect(); return b.height > 0 && b.top < -1 && h.textContent.trim(); }).map(h => h.textContent.trim().slice(0, 30));
       return r;
     }, { palette, W: bd.w, H: bd.h });
     out[file].title = bd.title; out[file].w = bd.w; out[file].h = bd.h;
