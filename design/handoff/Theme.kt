@@ -23,6 +23,7 @@ import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.LineBreak
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -252,6 +253,14 @@ private val LocalAppColors = staticCompositionLocalOf { LightAppColors }
  * titles; the design uses Geologica (SIL OFL), pass it from the platform entry point once the font
  * files are in composeResources/font. Letter spacing is 0 everywhere: the Material 3 defaults
  * (0.25–0.5 sp) read too loose in Cyrillic.
+ *
+ * Titles that can take two lines (headlineMedium, headlineSmall, titleLarge, titleMedium) use
+ * [LineBreak.Heading]: balanced lines, so a title never leaves one word alone on its last line
+ * ("Оплатити рахунок / за інтернет", not "Оплатити рахунок за / інтернет"). The balanced strategy
+ * works on Android 10+ (API 29); older versions fall back to the simple strategy (ADR-032).
+ * Body text keeps the default. Short words at a line end are handled in the strings: uk and pl
+ * strings put a no-break space (U+00A0) after one-letter words and after «не», «із», «зі»
+ * (design/README.md §5 п. 25).
  */
 private fun appTypography(display: FontFamily): Typography = Typography(
     // Screen title: "Сьогодні", "Вхідні".
@@ -261,6 +270,7 @@ private fun appTypography(display: FontFamily): Typography = Typography(
         fontSize = 30.sp,
         lineHeight = 36.sp,
         letterSpacing = 0.sp,
+        lineBreak = LineBreak.Heading,
     ),
     // Title of a sheet, a dialog or a pushed screen: "Резервна копія", "Перенести 1 прострочену".
     headlineSmall = TextStyle(
@@ -269,6 +279,7 @@ private fun appTypography(display: FontFamily): Typography = Typography(
         fontSize = 24.sp,
         lineHeight = 30.sp,
         letterSpacing = 0.sp,
+        lineBreak = LineBreak.Heading,
     ),
     // Task title in the details sheet.
     titleLarge = TextStyle(
@@ -276,6 +287,7 @@ private fun appTypography(display: FontFamily): Typography = Typography(
         fontSize = 22.sp,
         lineHeight = 28.sp,
         letterSpacing = 0.sp,
+        lineBreak = LineBreak.Heading,
     ),
     // Day number in the week strip; title of an empty state (there lineHeight 24.sp).
     titleMedium = TextStyle(
@@ -284,6 +296,7 @@ private fun appTypography(display: FontFamily): Typography = Typography(
         fontSize = 18.sp,
         lineHeight = 22.sp,
         letterSpacing = 0.sp,
+        lineBreak = LineBreak.Heading,
     ),
     // Group title: "Прострочені", "пн, 7 груд.".
     titleSmall = TextStyle(

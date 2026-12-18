@@ -3,7 +3,8 @@
 // Потрібні Node і Playwright з Chromium. Рендерить кожен артборд у його розмірі з canvas.json,
 // збирає стилі тексту (розмір, висота рядка, вага, шрифт) проти ролей Theme.kt, кольори поза Theme.kt,
 // контраст тексту (4,5:1) і значків (3:1), цілі дотику менші за 48 dp (Web і Desktop — 40 dp),
-// інтерактивні елементи без назви, кути, emoji, текст за межами (ADR-024) і заголовок вище верхнього краю (ADR-030).
+// інтерактивні елементи без назви, кути, emoji, текст за межами (ADR-024), заголовок вище верхнього краю (ADR-030),
+// коротке слово в кінці рядка й заголовок на два рядки без рівних рядків (ADR-032).
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -28,6 +29,8 @@ const SIZE_EXCEPT = /^(StatePl200|F81Pl200|ReminderNotifAsk|ReminderNotification
 // Контраст перевіряється й там, де кольори поза палітрою дозволені (віджети на шпалерах, вікно браузера): екран застосунку всередині — наш (ADR-025).
 // Без перевірки контрасту лишаються тільки системні вікна, термінал і аркуші токенів.
 const CONTRAST_EXCEPT = /^(ReminderNotifAsk|ReminderNotification|HomeShortcut|ImportScript|F2ImportScript|MetricsScript|F3Notifications|F5ReminderOtherPhone|F9MorningSummary|Motion|Tokens|F8)/;
+// Вивід термінала й системний запит дозволу — не текст застосунку (ADR-032).
+const TYPO_EXCEPT = /^(ImportScript|F2ImportScript|MetricsScript|ReminderNotifAsk)/;
 const COLOR_EXCEPT = /^(ReminderNotifAsk|ReminderNotification|HomeShortcut|F4|F7|F8|Web|ImportScript|F2ImportScript|MetricsScript|F3Notifications|F5ReminderOtherPhone|F9MorningSummary|Motion|Tokens)/;
 function summarize(out) {
   for (const [file, r] of Object.entries(out)) {
@@ -43,6 +46,8 @@ function summarize(out) {
     if (r.emoji.length) issues.push('emoji');
     if (r.titleAbove && r.titleAbove.length) issues.push('заголовок вище краю: ' + r.titleAbove.join('; ')); // ADR-030
     const apos = r.texts.filter(t => /[а-яіїєґ]['’][а-яіїєґ]/i.test(t)); if (apos.length) issues.push('апостроф не ʼ: ' + apos.map(t => t.slice(0, 30)).join('; ')); // README §5 п. 23
+    if (!TYPO_EXCEPT.test(n) && r.hanging && r.hanging.length) issues.push('коротке слово в кінці рядка: ' + r.hanging.join('; ')); // README §5 п. 25
+    if (!TYPO_EXCEPT.test(n) && !SIZE_EXCEPT.test(n) && r.unbalanced && r.unbalanced.length) issues.push('заголовок без рівних рядків: ' + r.unbalanced.join('; ')); // README §5 п. 25
     if (issues.length) console.log(n + ': ' + issues.join(' | '));
   }
 }
@@ -113,6 +118,28 @@ function summarize(out) {
       }
       // Заголовок екрана вище краю артборда: стовпець із justify-content: flex-end переповнився (ADR-030, Е5).
       r.titleAbove = [...document.querySelectorAll('h1, h2')].filter(h => { const b = h.getBoundingClientRect(); return b.height > 0 && b.top < -1 && h.textContent.trim(); }).map(h => h.textContent.trim().slice(0, 30));
+      // Рядки тексту за блоками (ADR-032): однолітерне слово, «не», «із», «зі» не лишаються в кінці рядка;
+      // заголовок від 18 px на кілька рядків має text-wrap: balance (у коді — LineBreak.Heading).
+      const pl = document.documentElement.lang === 'pl';
+      const SHORT = pl ? /(?:^|[\s(«„])(?:[зЗвВуУіІйЙаАоО]|[Нн]е|[Іі]з|[Зз]і|[wWzZiIaAoOuU])$/ : /(?:^|[\s(«„])(?:[зЗвВуУіІйЙаАоО]|[Нн]е|[Іі]з|[Зз]і)$/;
+      const blocks = new Map(); const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); const rg = document.createRange();
+      while (tw.nextNode()) {
+        const t = tw.currentNode; const el = t.parentElement; if (!t.textContent.trim() || !el || el.closest('.material-symbols-rounded,style,script')) continue;
+        let blk = el; while (blk && getComputedStyle(blk).display.startsWith('inline')) blk = blk.parentElement;
+        if (!blk || /mono/i.test(getComputedStyle(blk).fontFamily)) continue;
+        if (!blocks.has(blk)) blocks.set(blk, []);
+        for (let i = 0; i < t.length; i++) { rg.setStart(t, i); rg.setEnd(t, i + 1); const rr = rg.getClientRects()[0]; if (rr && rr.height) blocks.get(blk).push([Math.round(rr.top / 4), t.textContent[i]]); }
+      }
+      r.hanging = []; r.unbalanced = [];
+      for (const [blk, chs] of blocks) {
+        const lines = []; let cur = null, txt = '';
+        for (const [y, c] of chs) { if (cur !== null && y !== cur) { lines.push(txt); txt = ''; } cur = y; txt += c; }
+        lines.push(txt); const ls = lines.map(x => x.replace(/\s+$/, '')).filter(x => x.trim());
+        if (ls.length < 2) continue;
+        ls.slice(0, -1).forEach(l => { if (SHORT.test(l)) r.hanging.push('…' + l.slice(-24)); });
+        const cs = getComputedStyle(blk);
+        if (parseFloat(cs.fontSize) >= 18 && (cs.textWrapStyle || cs.textWrap) !== 'balance' && !/balance/.test(cs.textWrap || '')) r.unbalanced.push(ls.join(' / ').slice(0, 40));
+      }
       return r;
     }, { palette, W: bd.w, H: bd.h });
     out[file].title = bd.title; out[file].w = bd.w; out[file].h = bd.h;
