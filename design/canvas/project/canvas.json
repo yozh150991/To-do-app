@@ -220,11 +220,10 @@
     "F2ImportDone.dc.html": { "x": 2300, "y": 34280, "w": 390, "h": 844, "title": "Ф2 · повтори додано" },
     "F2NeedsReview.dc.html": { "x": 2770, "y": 34280, "w": 390, "h": 844, "title": "Ф2 · потрібно перевірити повтор" },
     "F5FirstRun.dc.html": { "x": 3240, "y": 34280, "w": 390, "h": 844, "title": "Ф5a · перший запуск на новому телефоні" },
-    "F5ReminderDevices.dc.html": { "x": 3710, "y": 34280, "w": 390, "h": 844, "title": "Ф5b · де показувати нагадування" },
-    "F51Browse.dc.html": { "x": 4180, "y": 34280, "w": 390, "h": 1316, "title": "«Огляд» під час переходу (Ф5.1–Ф8) · уся прокрутка" },
-    "F51CutoverConfirm.dc.html": { "x": 4650, "y": 34280, "w": 390, "h": 844, "title": "Перехід · завершити, не все перевірено" },
-    "F51CutoverDone.dc.html": { "x": 5120, "y": 34280, "w": 390, "h": 844, "title": "Перехід завершено · кроки в Todoist" },
-    "F8FirstRun.dc.html": { "x": 5590, "y": 34280, "w": 1440, "h": 900, "title": "Desktop · перший запуск і вхід" }
+    "F51Browse.dc.html": { "x": 3710, "y": 34280, "w": 390, "h": 1316, "title": "«Огляд» під час переходу (Ф5.1–Ф8) · уся прокрутка" },
+    "F51CutoverConfirm.dc.html": { "x": 4180, "y": 34280, "w": 390, "h": 844, "title": "Перехід · завершити, не все перевірено" },
+    "F51CutoverDone.dc.html": { "x": 4650, "y": 34280, "w": 390, "h": 844, "title": "Перехід завершено · кроки в Todoist" },
+    "F8FirstRun.dc.html": { "x": 5120, "y": 34280, "w": 1440, "h": 900, "title": "Desktop · перший запуск і вхід" }
   },
   "order": [
     "Main.dc.html",
@@ -442,7 +441,6 @@
     "F2ImportDone.dc.html",
     "F2NeedsReview.dc.html",
     "F5FirstRun.dc.html",
-    "F5ReminderDevices.dc.html",
     "F51Browse.dc.html",
     "F51CutoverConfirm.dc.html",
     "F51CutoverDone.dc.html",
@@ -473,7 +471,7 @@
     "row-f8": { "x": 0, "y": 29872, "text": "Ф8 · Desktop (Windows)", "kind": "title1", "maxW": 7520 },
     "row-f5": { "x": 0, "y": 31292, "text": "Ф5a, Ф5b, Ф5.1 · вхід, синхронізація, імпорт із Todoist", "kind": "title1", "maxW": 4620 },
     "row-f9": { "x": 0, "y": 32656, "text": "Ф9 · опційне після стабілізації", "kind": "title1", "maxW": 5090 },
-    "row-exit": { "x": 0, "y": 34020, "text": "Вихід із Todoist · прогалини П9, П11–П15 (ADR-021)", "kind": "title1", "maxW": 7030 }
+    "row-exit": { "x": 0, "y": 34020, "text": "Вихід із Todoist · прогалини П9, П11–П13, П15 (ADR-021)", "kind": "title1", "maxW": 6560 }
   },
   "designSystems": []
 }
