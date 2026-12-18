@@ -14,8 +14,8 @@ const only = process.argv[2] ? new RegExp(process.argv[2]) : null;
 
 const SCALE = ['30px', '24px', '22px', '18px', '16px', '14px', '13px', '12px', '11px'];
 // Винятки з ADR-017 п. 1 і системний контекст із README §5 п. 17.
-const SIZE_EXCEPT = /^(StatePl200|ReminderNotifAsk|ReminderNotification|F9UrgentReminder|F9MorningSummary|ImportScript|F2ImportScript|F4Instances|Tokens|TokensStates|TokensColors|Motion|F8)/;
-const COLOR_EXCEPT = /^(ReminderNotifAsk|ReminderNotification|HomeShortcut|F4|F7|F8|Web|ImportScript|F2ImportScript|F3Notifications|F9MorningSummary|Motion|Tokens)/;
+const SIZE_EXCEPT = /^(StatePl200|ReminderNotifAsk|ReminderNotification|F9UrgentReminder|F9MorningSummary|ImportScript|F2ImportScript|MetricsScript|F4Instances|Tokens|TokensStates|TokensColors|Motion|F8)/;
+const COLOR_EXCEPT = /^(ReminderNotifAsk|ReminderNotification|HomeShortcut|F4|F7|F8|Web|ImportScript|F2ImportScript|MetricsScript|F3Notifications|F5ReminderOtherPhone|F9MorningSummary|Motion|Tokens)/;
 function summarize(out) {
   for (const [file, r] of Object.entries(out)) {
     const n = file.replace('.dc.html', '');

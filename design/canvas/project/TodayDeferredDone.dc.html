@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Сьогодні · усе виконано, повтори ще в Todoist</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;family=Roboto+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&amp;icon_names=add,calendar_month,check,chevron_right,grid_view,inbox,more_vert,repeat,today&amp;display=block" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #F1F4EE; color: #121A16; font-family: Roboto, system-ui, sans-serif">
+<main style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 52px 12px 0">
+<header style="display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 0 0 8px 8px">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<h1 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 30px; line-height: 36px; font-weight: 600">Сьогодні</h1>
+<div style="font-size: 14px; line-height: 20px; color: #4D5B54">сб, 5 грудня · виконано 5</div>
+</div>
+<button aria-label="Меню екрана" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; color: #4D5B54">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">more_vert</span>
+</button>
+</header>
+<div style="flex: none; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 4px 24px 8px; text-align: center">
+<svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" fill="none" style="margin-bottom: 8px"><circle cx="32" cy="34" r="8" stroke="#0B5B45" stroke-width="3"></circle><path d="M32 18v4M32 46v4M16 34h4M44 34h4M20.7 22.7l2.8 2.8M40.5 42.5l2.8 2.8M20.7 45.3l2.8-2.8M40.5 25.5l2.8-2.8" stroke="#0B5B45" stroke-width="3" stroke-linecap="round"></path></svg>
+<h2 style="margin: 0; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 18px; line-height: 24px; font-weight: 600">На сьогодні все</h2>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #4D5B54">Наступна задача — завтра: «Купити подарунок»</p>
+<a href="Upcoming.dc.html" style="display: flex; align-items: center; gap: 6px; min-height: 48px; margin-top: 4px; padding: 0 18px; border-radius: 14px; border: 1px solid #77847C; font-size: 14px; line-height: 20px; font-weight: 500; color: #0B5B45">Відкрити «Майбутні»<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 18px">chevron_right</span></a>
+</div>
+<a href="FlowTodoistDeferred.dc.html" style="flex: none; display: flex; align-items: center; gap: 12px; min-height: 48px; box-sizing: border-box; padding: 0 12px 0 16px; background: #FFFFFF; border-radius: 16px; color: #4D5B54; font-size: 14px; line-height: 20px">
+<span class="material-symbols-rounded" aria-hidden="true" style="flex: none; font-size: 20px">repeat</span>
+<span style="flex: 1; min-width: 0">Повтори поки в Todoist · 23</span>
+<span class="material-symbols-rounded" aria-hidden="true" style="flex: none; font-size: 18px; color: #77847C">chevron_right</span>
+</a>
+<section aria-labelledby="done-today" style="flex: none; display: flex; flex-direction: column">
+<div style="display: flex; align-items: center; min-height: 40px; padding: 0 8px">
+<h2 id="done-today" style="margin: 0; display: flex; align-items: baseline; gap: 6px; font-family: Geologica, Roboto, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600">Виконано сьогодні <span style="font-family: Roboto, system-ui, sans-serif; font-size: 13px; font-weight: 400; color: #4D5B54">5</span></h2>
+</div>
+<div style="display: flex; flex-direction: column; background: #FFFFFF; border-radius: 16px; overflow: hidden">
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: transparent">
+<button aria-label="Повернути «Сплатити комуналку» у невиконані" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; box-sizing: border-box; background: #0B5B45; color: #FFFFFF; border-radius: 7px"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">check</span></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 13px 0; font-size: 16px; line-height: 22px">
+<span style="min-width: 0; color: #4D5B54; text-decoration: line-through">Сплатити комуналку</span>
+<span style="flex: none; font-size: 13px; line-height: 18px; color: #4D5B54">08:15</span>
+</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 52px 0 / calc(100% - 52px) 1px">
+<button aria-label="Повернути «Зустріч із бухгалтером» у невиконані" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; box-sizing: border-box; background: #0B5B45; color: #FFFFFF; border-radius: 7px"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">check</span></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 13px 0; font-size: 16px; line-height: 22px">
+<span style="min-width: 0; color: #4D5B54; text-decoration: line-through">Зустріч із бухгалтером</span>
+<span style="flex: none; font-size: 13px; line-height: 18px; color: #4D5B54">10:02</span>
+</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 52px 0 / calc(100% - 52px) 1px">
+<button aria-label="Повернути «Подзвонити мамі» у невиконані" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; box-sizing: border-box; background: #0B5B45; color: #FFFFFF; border-radius: 7px"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">check</span></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 13px 0; font-size: 16px; line-height: 22px">
+<span style="min-width: 0; color: #4D5B54; text-decoration: line-through">Подзвонити мамі</span>
+<span style="flex: none; font-size: 13px; line-height: 18px; color: #4D5B54">18:20</span>
+</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 52px 0 / calc(100% - 52px) 1px">
+<button aria-label="Повернути «Полити квіти» у невиконані" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; box-sizing: border-box; background: #0B5B45; color: #FFFFFF; border-radius: 7px"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">check</span></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 13px 0; font-size: 16px; line-height: 22px">
+<span style="min-width: 0; color: #4D5B54; text-decoration: line-through">Полити квіти</span>
+<span style="flex: none; font-size: 13px; line-height: 18px; color: #4D5B54">19:05</span>
+</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 4px; padding: 2px 14px 2px 4px; background: linear-gradient(#D3D9D2,#D3D9D2) no-repeat 52px 0 / calc(100% - 52px) 1px">
+<button aria-label="Повернути «Здати звіт» у невиконані" style="flex: none; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center">
+<span style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; box-sizing: border-box; background: #0B5B45; color: #FFFFFF; border-radius: 7px"><span class="material-symbols-rounded" aria-hidden="true" style="font-size: 16px">check</span></span>
+</button>
+<div style="flex: 1; min-width: 0; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 13px 0; font-size: 16px; line-height: 22px">
+<span style="min-width: 0; color: #4D5B54; text-decoration: line-through">Здати звіт</span>
+<span style="flex: none; font-size: 13px; line-height: 18px; color: #4D5B54">21:40</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<a href="QuickAdd.dc.html" aria-label="Додати задачу" style="position: absolute; right: 16px; bottom: 103px; width: 56px; height: 56px; border-radius: 16px; background: #C5F04A; color: #172100; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 2px rgba(18, 26, 22, 0.3), 0 2px 6px 2px rgba(18, 26, 22, 0.15)">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 26px">add</span>
+</a>
+<nav aria-label="Основна навігація" style="flex: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; padding: 8px 8px 22px; background: #FFFFFF; border-top: 1px solid #D3D9D2">
+<a href="Inbox.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">inbox</span>
+</span>
+Вхідні
+</a>
+<a href="Main.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 700; color: #062A1F">
+<span style="width: 56px; height: 30px; border-radius: 10px; background: #CBEBDC; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">today</span>
+</span>
+Сьогодні
+</a>
+<a href="Upcoming.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">calendar_month</span>
+</span>
+Майбутні
+</a>
+<a href="Browse.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; font-size: 12px; line-height: 16px; font-weight: 500; color: #4D5B54">
+<span style="width: 56px; height: 30px; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<span class="material-symbols-rounded" aria-hidden="true" style="font-size: 24px">grid_view</span>
+</span>
+Огляд
+</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
