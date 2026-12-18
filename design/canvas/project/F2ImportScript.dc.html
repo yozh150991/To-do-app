@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Ф2 · скрипт у режимі повторів · звіт</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&amp;icon_names=add&amp;display=block" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left}
+</style>
+</helmet>
+<div style="position: relative; width: 1280px; height: 800px; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: #0C1310; color: #E4EBE6; font-family: Roboto, system-ui, sans-serif">
+<div style="flex: none; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; background: #1C2822; color: #A5B3AB; font-size: 13px">
+<span style="width: 12px; height: 12px; border-radius: 6px; background: #4D5B54"></span><span style="width: 12px; height: 12px; border-radius: 6px; background: #4D5B54"></span><span style="width: 12px; height: 12px; border-radius: 6px; background: #4D5B54"></span>
+<span style="flex: 1; text-align: center">Термінал — комп’ютер власника</span>
+</div>
+<div style="flex: 1; padding: 24px 32px; background: #0C1310; font-family: 'Roboto Mono', ui-monospace, monospace; font-size: 15px; line-height: 24px">
+<div style="color: #A5B3AB; font-weight: 400; white-space: pre">$ npx tsx tools/todoist-oneshot/import.ts --recurring-only</div><div style="color: #A5B3AB; font-weight: 400; white-space: pre">Токен Todoist (не відображається й не зберігається): </div><div style="color: #E4EBE6; font-weight: 400; white-space: pre"> </div><div style="color: #E4EBE6; font-weight: 500; white-space: pre">Todoist → To-do · доімпорт повторів</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">Читаю Todoist: повна вибірка, потім зміни за час читання      <span style="color: #7FDDB8">✓</span></div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">Звіряю з першим перенесенням: 189 уже в застосунку, дублів не буде <span style="color: #7FDDB8">✓</span></div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">Перевіряю піддерева: 0 циклів, 0 задач без батька             <span style="color: #7FDDB8">✓</span></div><div style="color: #E4EBE6; font-weight: 400; white-space: pre"> </div><div style="color: #E4EBE6; font-weight: 500; white-space: pre">Додано у файл</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">  Повторювані задачі    23   підзадач під ними: 0</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">  Правило розпізнано    19</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">  Перевірити правило     4   задачі стануть на дату наступної появи</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">  Пропущено піддерев     0</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">Разом відкладених після першого перенесення: 23 = 19 + 4             <span style="color: #7FDDB8">✓ збігається</span></div><div style="color: #E4EBE6; font-weight: 400; white-space: pre"> </div><div style="color: #E4EBE6; font-weight: 500; white-space: pre">Помічено в Todoist після першого перенесення</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">  Нові одноразові задачі  2   у файл не входять — перепишіть їх вручну (список у звіті)</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre"> </div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">Файл   ~/Downloads/todoist-recurring-2026-12-05.json  (38 КБ, sha256 9b0e…47d2)</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">Звіт   ~/Downloads/todoist-recurring-2026-12-05.report.txt</div><div style="color: #A5B3AB; font-weight: 400; white-space: pre">Токен не збережено.</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre"> </div><div style="color: #E4EBE6; font-weight: 500; white-space: pre">Далі</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">  1. Перенесіть файл на телефон кабелем:</div><div style="color: #7FDDB8; font-weight: 400; white-space: pre">     adb push ~/Downloads/todoist-recurring-2026-12-05.json /sdcard/Download/</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">  2. Застосунок: «Огляд» → «Лишилися в Todoist» → «Додати повтори з файлу…».</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre">  3. Підтвердьте 4 правила: задачі з позначкою «перевірити повтор».</div><div style="color: #E4EBE6; font-weight: 400; white-space: pre"> </div><div style="color: #A5B3AB; font-weight: 400; white-space: pre">$ <span style="display: inline-block; width: 9px; height: 18px; vertical-align: -3px; background: #E4EBE6"></span></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
