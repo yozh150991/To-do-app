@@ -38,6 +38,7 @@ function summarize(out) {
     const lc = r.lowContrast.filter(x => !x.disabled); if (lc.length && !COLOR_EXCEPT.test(n)) issues.push('контраст ' + lc.map(x => x.t + ' ' + x.cr).join('; '));
     if (r.noName.length) issues.push('без назви ' + r.noName.length);
     if (r.emoji.length) issues.push('emoji');
+    const apos = r.texts.filter(t => /[а-яіїєґ]['’][а-яіїєґ]/i.test(t)); if (apos.length) issues.push('апостроф не ʼ: ' + apos.map(t => t.slice(0, 30)).join('; ')); // README §5 п. 23
     if (issues.length) console.log(n + ': ' + issues.join(' | '));
   }
 }
