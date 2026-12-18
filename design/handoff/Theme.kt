@@ -15,6 +15,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
@@ -292,8 +293,8 @@ private fun appTypography(display: FontFamily): Typography = Typography(
         lineHeight = 20.sp,
         letterSpacing = 0.sp,
     ),
-    // Task title in a list; the Quick Add field; value of a field in the details sheet (there with
-    // FontWeight.Medium).
+    // Task title in a list. The Quick Add field and the value of a field in the details sheet have
+    // their own variants in [AppTextStyles].
     bodyLarge = TextStyle(
         fontWeight = FontWeight.Normal,
         fontSize = 16.sp,
@@ -321,7 +322,7 @@ private fun appTypography(display: FontFamily): Typography = Typography(
         lineHeight = 20.sp,
         letterSpacing = 0.sp,
     ),
-    // Tab labels (FontWeight.Bold on the selected tab); weekday in the week strip, in lower case.
+    // Tab labels (the selected tab: [AppTextStyles.tabSelected]); weekday in the week strip, in lower case.
     labelMedium = TextStyle(
         fontWeight = FontWeight.Medium,
         fontSize = 12.sp,
@@ -336,6 +337,45 @@ private fun appTypography(display: FontFamily): Typography = Typography(
         letterSpacing = 0.sp,
     ),
 )
+
+/**
+ * Variants of the type scale used on the design boards (ADR-024). Each is one role of [Typography]
+ * with one property changed; use these instead of `copy(...)` at the call site, so that every text
+ * on screen is a named style. `node design/tools/audit.js` checks every text on the boards against
+ * [Typography] and this list.
+ *
+ * The names do not reuse Material 3 Expressive's `*Emphasized` styles: material3 1.9.0 of this
+ * project has no such members, and when a later version adds them, a member with the same name
+ * would silently win over ours with other values.
+ */
+@Immutable
+class AppTextStyles(t: Typography) {
+    /** Value of a field in task details: [Typography.bodyLarge], Medium. */
+    val fieldValue: TextStyle = t.bodyLarge.copy(fontWeight = FontWeight.Medium)
+
+    /** "сьогодні" and the overdue date in a task's meta line: [Typography.bodySmall], Medium (README §5 п. 4). */
+    val metaStrong: TextStyle = t.bodySmall.copy(fontWeight = FontWeight.Medium)
+
+    /** Selected segment and the snackbar action: [Typography.labelLarge], Bold. */
+    val labelStrong: TextStyle = t.labelLarge.copy(fontWeight = FontWeight.Bold)
+
+    /** Label of the selected tab: [Typography.labelMedium], Bold. */
+    val tabSelected: TextStyle = t.labelMedium.copy(fontWeight = FontWeight.Bold)
+
+    /** Title of an empty state: [Typography.titleMedium] with 24 sp lines. */
+    val emptyStateTitle: TextStyle = t.titleMedium.copy(lineHeight = 24.sp)
+
+    /** The Quick Add field: [Typography.bodyLarge] with 30 sp lines, so token chips do not touch the next line. */
+    val quickAddField: TextStyle = t.bodyLarge.copy(lineHeight = 30.sp)
+
+    /** Inline code, URL schemes, error codes: [Typography.bodySmall] in a monospace face. */
+    val code: TextStyle = t.bodySmall.copy(fontFamily = FontFamily.Monospace)
+
+    /** The filter query field: [Typography.bodyMedium] in a monospace face. */
+    val codeField: TextStyle = t.bodyMedium.copy(fontFamily = FontFamily.Monospace)
+}
+
+private val LocalAppTextStyles = staticCompositionLocalOf { AppTextStyles(Typography()) }
 
 // ---------------------------------------------------------------------------------------------
 // Shapes and sizes
@@ -360,6 +400,10 @@ private val AppShapes = Shapes(
  * [PropertyRowMinHeight]; its divider starts at the text, [TaskDividerInset]. Priority is the last
  * part of the same card, under a divider inset by [DividerInset]. Subtasks are a list group like
  * any other, "Додати підзадачу" its last row.
+ *
+ * The priority segments 1–4 are drawn by the app, not by `SegmentedButton`: an unselected segment
+ * has a 1.5 dp `outlineVariant` border on `tile` and labelLarge text, the selected one the
+ * priority's container, a 1.5 dp border in the priority colour and [AppTextStyles.labelStrong] (ADR-018 п. 1, ADR-024). Set these colours explicitly.
  */
 object ListGroup {
     val Shape: Shape = RoundedCornerShape(16.dp)
@@ -529,12 +573,17 @@ object AppMotion {
 // Theme
 // ---------------------------------------------------------------------------------------------
 
-/** Access to the colours outside Material 3: `AppTheme.colors.tile`. */
+/** Access to the colours outside Material 3 (`AppTheme.colors.tile`) and to [AppTextStyles] (`AppTheme.textStyles.fieldValue`). */
 object AppTheme {
     val colors: AppColors
         @Composable
         @ReadOnlyComposable
         get() = LocalAppColors.current
+
+    val textStyles: AppTextStyles
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAppTextStyles.current
 }
 
 /**
@@ -554,10 +603,12 @@ fun AppTheme(
 ) {
     val ownScheme = if (darkTheme) DarkColors else LightColors
     val appColors = if (darkTheme) DarkAppColors else LightAppColors
-    CompositionLocalProvider(LocalAppColors provides appColors) {
+    val typography = remember(displayFont) { appTypography(displayFont) }
+    val textStyles = remember(typography) { AppTextStyles(typography) }
+    CompositionLocalProvider(LocalAppColors provides appColors, LocalAppTextStyles provides textStyles) {
         MaterialTheme(
             colorScheme = dynamicColorScheme ?: ownScheme,
-            typography = appTypography(displayFont),
+            typography = typography,
             shapes = AppShapes,
             content = content,
         )
