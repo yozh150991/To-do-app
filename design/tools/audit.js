@@ -25,6 +25,9 @@ const ROLES = new Set([
 const POINTER = /^(F7|F8|Web)/;
 // Винятки з ADR-017 п. 1 і системний контекст із README §5 п. 17.
 const SIZE_EXCEPT = /^(StatePl200|ReminderNotifAsk|ReminderNotification|F9UrgentReminder|F9MorningSummary|ImportScript|F2ImportScript|MetricsScript|F4Instances|Tokens|TokensStates|TokensColors|Motion|F8)/;
+// Контраст перевіряється й там, де кольори поза палітрою дозволені (віджети на шпалерах, вікно браузера): екран застосунку всередині — наш (ADR-025).
+// Без перевірки контрасту лишаються тільки системні вікна, термінал і аркуші токенів.
+const CONTRAST_EXCEPT = /^(ReminderNotifAsk|ReminderNotification|HomeShortcut|ImportScript|F2ImportScript|MetricsScript|F3Notifications|F5ReminderOtherPhone|F9MorningSummary|Motion|Tokens|F8)/;
 const COLOR_EXCEPT = /^(ReminderNotifAsk|ReminderNotification|HomeShortcut|F4|F7|F8|Web|ImportScript|F2ImportScript|MetricsScript|F3Notifications|F5ReminderOtherPhone|F9MorningSummary|Motion|Tokens)/;
 function summarize(out) {
   for (const [file, r] of Object.entries(out)) {
@@ -35,7 +38,7 @@ function summarize(out) {
     if (!SIZE_EXCEPT.test(n) && !COLOR_EXCEPT.test(n)) { const bad = Object.keys(r.styles).filter(k => !ROLES.has(k)); if (bad.length) issues.push('стиль поза ролями ' + bad.map(k => k + ' «' + r.styles[k] + '»').join(', ')); }
     if (!COLOR_EXCEPT.test(n)) { const min = POINTER.test(n) ? 39.5 : 47.5; const st = r.smallTargets.filter(t => !(t.abs && /^F6b/.test(n)) && !t.inline && !t.scrim && (t.w < min || t.h < min)); if (st.length) issues.push('ціль менша за ' + Math.round(min) + ' ' + st.map(t => t.d).join('; ')); }
     if (!COLOR_EXCEPT.test(n)) { const c = Object.keys(r.offPalette).filter(k => !/^#(DDE3DD|1F2924|C3CBC4|E8EEF6|1B2636)$/.test(k)); if (c.length) issues.push('кольори ' + c.join(' ')); }
-    const lc = r.lowContrast.filter(x => !x.disabled); if (lc.length && !COLOR_EXCEPT.test(n)) issues.push('контраст ' + lc.map(x => x.t + ' ' + x.cr).join('; '));
+    const lc = r.lowContrast.filter(x => !x.disabled); if (lc.length && !CONTRAST_EXCEPT.test(n)) issues.push('контраст ' + lc.map(x => x.t + ' ' + x.cr).join('; '));
     if (r.noName.length) issues.push('без назви ' + r.noName.length);
     if (r.emoji.length) issues.push('emoji');
     const apos = r.texts.filter(t => /[а-яіїєґ]['’][а-яіїєґ]/i.test(t)); if (apos.length) issues.push('апостроф не ʼ: ' + apos.map(t => t.slice(0, 30)).join('; ')); // README §5 п. 23
