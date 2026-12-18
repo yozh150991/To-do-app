@@ -212,6 +212,9 @@ Payload (`field_patch`) — JSON-об'єкт із назвами колонок 
 | `TaskOccurrence` | `id`, `task_id`, `scheduled_for`, `state`, `effective_due`, `override`; не більше однієї `active` на задачу (частковий унікальний індекс), завершені й пропущені лишаються як історія | sync |
 | `TaskCompletion` | `id`, `task_id`, `occurrence_id?`, `scheduled_for`, `completed_at`, `undone_at`, `device_id`, `operation_id`, `completion_zone_id` (IANA для completion-based) | sync |
 | `TaskActivity` | `id`, `task_id`, `event_type`, `field_changes`, `created_at`, `device_id`, `operation_id` | sync (обмежити retention окремо) |
+| `Subscription` | Ф8.1, ADR-026: `name`, `category` (фіксований перелік), `amount_minor?` (ціле ≥ 0), `currency?` (ISO 4217; NULL разом із сумою), `interval_unit` (`week`/`month`/`year`/`once`), `interval_count` (1–10), `anchor_date`, `next_due_date` (дата без часу; k-та дата = `anchor_date` + k × інтервал з обрізанням до кінця місяця), `auto_renew`, `reminder_offsets_days`, `note`, `archived_at`, `deleted_at`; мутації — через `SubscriptionRepository` (сутність + `SubscriptionActivity` + `OutboxOperation` в одній транзакції) | sync |
+| `SubscriptionPayment` | Ф8.1: `id`, `subscription_id`, `due_date`, `amount_minor?`, `currency?`, `paid_at`, `kind` (`manual`/`auto`), `undone_at`, `device_id`, `operation_id`; унікально `(subscription_id, due_date)` серед не скасованих — авто-продовження з двох пристроїв не дублює платіж | sync |
+| `SubscriptionActivity` | Ф8.1: як `TaskActivity`, для `subscription_id` | sync (retention як у `TaskActivity`) |
 | `TaskTemplate` | `name`, `description`, snapshot полів, дочірні шаблони, relative date rules | sync |
 | `Comment` | `task_id`, `content`, `created_at` | sync |
 | `Filter` | `name`, `color`, `item_order`, `definition` (версійний JSON `{groups: [{name, ast}], dedup_policy}`; для одногрупового фільтра groups має 1 елемент), `is_favorite` | sync |
