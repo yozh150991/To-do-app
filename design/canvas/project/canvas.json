@@ -239,7 +239,12 @@
     "F81Pl200.dc.html": { "x": 3760, "y": 37416, "w": 360, "h": 800, "title": "Польська · шрифт 200 % · пʼять вкладок, короткі підписи 16 sp, 360 dp" },
     "F81SubsWide.dc.html": { "x": 4200, "y": 37416, "w": 1280, "h": 800, "title": "Підписки · широкий екран (expanded)" },
     "F81SubsSettings.dc.html": { "x": 5560, "y": 37416, "w": 390, "h": 720, "title": "Налаштування · Підписки: вкладка, валюта, нагадування" },
-    "F81SubsNoRate.dc.html": { "x": 6030, "y": 37416, "w": 390, "h": 400, "title": "Підписки · курсу ще немає (верх екрана)" }
+    "F81SubsNoRate.dc.html": { "x": 6030, "y": 37416, "w": 390, "h": 400, "title": "Підписки · курсу ще немає (верх екрана)" },
+    "StateUndoMerged.dc.html": { "x": 0, "y": 39116, "w": 390, "h": 844, "title": "Сьогодні · три виконання підряд, одне «Відмінити»" },
+    "StateRescheduled.dc.html": { "x": 470, "y": 39116, "w": 390, "h": 844, "title": "Майбутні · задачу перенесено на інший день" },
+    "ReminderNotificationActed.dc.html": { "x": 940, "y": 39116, "w": 390, "h": 844, "title": "Нагадування · сповіщення після дії" },
+    "FlowRestoreBusy.dc.html": { "x": 1410, "y": 39116, "w": 390, "h": 844, "title": "Відновлення триває" },
+    "WideCompleted.dc.html": { "x": 1880, "y": 39116, "w": 1280, "h": 800, "title": "Широкий екран · виконано задачу з панелі" }
   },
   "order": [
     "Main.dc.html",
@@ -476,7 +481,12 @@
     "F81Pl200.dc.html",
     "F81SubsWide.dc.html",
     "F81SubsSettings.dc.html",
-    "F81SubsNoRate.dc.html"
+    "F81SubsNoRate.dc.html",
+    "StateUndoMerged.dc.html",
+    "StateRescheduled.dc.html",
+    "ReminderNotificationActed.dc.html",
+    "FlowRestoreBusy.dc.html",
+    "WideCompleted.dc.html"
   ],
   "notes": {
     "row-light": { "x": 0, "y": -260, "text": "Ф1a · телефон · світла тема", "kind": "title1", "maxW": 3210 },
@@ -505,7 +515,8 @@
     "row-f9": { "x": 0, "y": 32656, "text": "Ф9 · опційне після стабілізації", "kind": "title1", "maxW": 5090 },
     "row-exit": { "x": 0, "y": 34020, "text": "Вихід із Todoist · прогалини П9, П11–П13, П15 (ADR-021)", "kind": "title1", "maxW": 6560 },
     "row-validate": { "x": 0, "y": 35716, "text": "Звірка з UX discovery · UV9, UV10, UV13 (ADR-022)", "kind": "title1", "maxW": 3160 },
-    "row-f81": { "x": 0, "y": 37156, "text": "Ф8.1 · Підписки (ADR-026, ADR-027)", "kind": "title1", "maxW": 6420 }
+    "row-f81": { "x": 0, "y": 37156, "text": "Ф8.1 · Підписки (ADR-026, ADR-027)", "kind": "title1", "maxW": 6420 },
+    "row-behaviour": { "x": 0, "y": 38856, "text": "Поведінка · Б1–Б9 (ADR-029)", "kind": "title1", "maxW": 3160 }
   },
   "designSystems": []
 }
