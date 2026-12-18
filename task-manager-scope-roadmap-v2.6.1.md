@@ -66,6 +66,8 @@
 
 Особистий менеджер задач за зразком функціональності Todoist: **Android спочатку**, пізніше **Web та Desktop**. Один користувач, офлайн-перший підхід, локальна база як робоче джерело даних, синхронізація між власними пристроями через Supabase. Встановлення Android через підписаний власним ключем APK без Google Play. Основні мови інтерфейсу: **українська, англійська, польська**.
 
+**Мета переходу (ADR-016):** власник скасовує підписку Todoist Pro, не втрачаючи жодної Pro-функції, якою користувався, і не отримує нової обов'язкової платної підписки чи вендора, без якого дані недоступні. Персональна точка виходу — межа «Cross-platform Personal Replacement» (§11).
+
 ### 1.1. Функціональна мета
 
 - Зберігати всі задачі, проєкти, секції, мітки, дедлайни та історію без втрати даних.
@@ -199,6 +201,7 @@
 
 ### 10.2. Ф6c: розширення
 
+- **Ф1b (ADR-016):** локальна автоматична копія раз на добу в тому самому форматі, що §10.1, 7 останніх копій, папка за вибором користувача або папка застосунку; час останньої успішної копії в налаштуваннях. Ф6c розширює її пунктами нижче.
 - Версіоновані автоматичні backups із налаштованим retention; шифрування паролем/ключем за вибором користувача; тест відновлення.
 - Зовнішнє місце зберігання (через системний Android file picker / локальну папку); не потребує обов'язкової інтеграції зі стороннім сервісом.
 - Відображати час останнього успішного backup, а не лише факт запуску.
@@ -258,7 +261,7 @@
 
 ### Ф1b — Повне офлайн-ядро
 
-**Роботи:** секції, мітки, підзадачі, вкладені проєкти; Project/Label list; duration, reorder, moves, bulk actions, Undo; Trash/Restore базово; базова accessibility; клікабельні безпечні http/https URLs у назві/описі з `source_url`; вимірювання й фіксація перф-бюджету.
+**Роботи:** секції, мітки, підзадачі, вкладені проєкти; Project/Label list; duration, reorder, moves, bulk actions, Undo; Trash/Restore базово; **локальна автоматична копія й екран «Виконані» (ADR-016)**; базова accessibility; клікабельні безпечні http/https URLs у назві/описі з `source_url`; вимірювання й фіксація перф-бюджету.
 
 **Приймання:**
 - [ ] Тиждень реального користування в airplane mode без втрати задач.
@@ -311,9 +314,9 @@
 - **Dogfood — після Ф1a:** щоденне використання на основному телефоні **паралельно** з Todoist, з локальним backup і реальними імпортованими задачами; основним інструментом лишається Todoist.
 - **Personal Daily Driver — після Ф4:** стабільна щоденна робота на одному Android із локальним backup, Quick Add, повтореннями, нагадуваннями й віджетами; **не** обіцянка повної паритетності Todoist (фільтри, календар, хмара ще попереду).
 - **Migration Ready — після Ф5.1:** захищена синхронізація між пристроями, звірений імпорт Todoist і контрольований cutover, але деякі зручні функції Todoist ще можуть бракувати.
-- **Full Android Replacement — після Ф6c:** фільтри, шаблони, дошка, календар, історія, настройки та backup готові; рішення припинити Todoist ґрунтується на checklist власних сценаріїв і тестах, а не лише на номері фази.
+- **Full Android Replacement — після Ф6c і Ф6b (ADR-016: Ф6b тепер остання з Ф6):** фільтри, шаблони, дошка, календар, історія, настройки та backup готові; рішення припинити Todoist ґрунтується на checklist власних сценаріїв і тестах, а не лише на номері фази.
 - **Web + Android — після Ф7:** однакові core-функції і стан між Android та браузером; browser persistence/offline limitations задокументовані.
-- **Cross-platform Personal Replacement — після Ф8:** Android + Web + підтримуваний Desktop installer, наскрізна синхронізація та порівняльний checklist власних Todoist-сценаріїв; це повна ціль для всіх погоджених платформ, не обов’язкова умова перестати використовувати Todoist на Android.
+- **Cross-platform Personal Replacement — після Ф8:** Android + Web + підтримуваний Desktop installer, наскрізна синхронізація та порівняльний checklist власних Todoist-сценаріїв; це повна ціль для всіх погоджених платформ, не обов’язкова умова перестати використовувати Todoist на Android. **Для власника це точка скасування Todoist Pro (ADR-016)**: він користується кількома телефонами й комп'ютером (браузер і Desktop).
 
 ### Ф5a — Хмара для одного пристрою
 
@@ -372,6 +375,8 @@
 
 ### Ф6b — Дошка й календар
 
+**Порядок (ADR-016):** виконується після Ф6c (Ф6a → Ф6c → Ф6b → Ф7 → Ф8); вміст і приймання не змінюються.
+
 **Роботи:** board; calendar day/3-day/week/month + time blocking, virtual recurrence projections, unscheduled tray і drag-to-schedule, overnight time blocks; long-press/tap у вільному часовому слоті → Quick Add з prefilled due/time/duration і Cancel/Undo; перенесення drag-and-drop.
 
 **Приймання:**
@@ -382,7 +387,7 @@
 
 ### Ф6c — Історія, backup, налаштування, переклади
 
-**Роботи:** full UI TaskActivity/Comments і безпечний Markdown у description/comments; розширений Trash; шифровані автоматичні backup; settings; UI translations en/pl; privacy options.
+**Роботи:** full UI TaskActivity/Comments і безпечний Markdown у description/comments; розширений Trash; шифрування, retention і керування акаунтом для автоматичних backup (сама автоматична копія — Ф1b, ADR-016); settings; UI translations en/pl; privacy options.
 
 **Приймання:**
 - [ ] Всі основні екрани й помилки локалізовані трьома мовами; немає обрізаних кнопок (screenshot-тести).
@@ -530,6 +535,7 @@
 - [ ] Ф5.1: фактично доступні Todoist Sync API поля, limit/rate/permissions, completed history та scope exclusions.
 - [ ] Ф5.1: які конструкції фільтрів Todoist не мають відповідника в AST (звіт dry-run).
 - [ ] Ф6c: retention/history/backup storage volume і шифрування архівів.
+- [ ] Перед Ф5a (ADR-016): ліміти безкоштовного рівня Supabase для одного користувача з кількома пристроями, правила паузи й план дій, якщо їх забракне, без втрати локальних даних.
 - [ ] Ф8: які саме Desktop OS підтримує перший installer (план — Windows спершу).
 
 ---
@@ -580,7 +586,7 @@
 | TR-08 | Raw Todoist filter → activated Smart View | Ф6a | AST equivalence, unsupported remains `needs_review` |
 | TR-09 | Calendar create from slot with Undo and accessibility | Ф6b | Compose UI + TalkBack alt-flow |
 | TR-10 | Safe Markdown in description/comments | Ф6c | Renderer sanitization/round-trip tests |
-| TR-11 | Full Android Replacement checklist | Ф6c | Personal scenarios, no unresolved P0/P1 |
+| TR-11 | Full Android Replacement checklist | Ф6c і Ф6b (ADR-016) | Personal scenarios, no unresolved P0/P1 |
 | TR-12 | Cross-platform Personal Replacement | Ф8 | Android/Web/Desktop e2e + restore |
 | TR-13 | Time/recurrence policy: DTSTART, gap/overlap, floating/fixed, COUNT/UNTIL і completion zone | Ф1a/Ф2 | Чисті golden fixtures + commonTest на Android/JVM/Web |
 | TR-14 | Cross-platform compatibility matrix + offline Web fallback | Ф0/Ф7 | `docs/TECH_COMPATIBILITY.md`, CI logs, runtime restart/upgrade + ADR |
