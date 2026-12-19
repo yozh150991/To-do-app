@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Згенеровано design/tools/strings_xml.py з design/handoff/strings/strings.tsv. -->
+<resources>
+    <string name="app_name">To-do</string>
+    <string name="notification_text">%1$s · %2$s</string>
+    <string name="notification_snooze_hour">Odłóż o 1 godz.</string>
+    <string name="notification_tomorrow">Jutro</string>
+    <string name="notification_completed">Ukończono: %1$s</string>
+    <string name="notification_snoozed">Odłożono do %1$s: %2$s</string>
+    <string name="notification_rescheduled">Przeniesiono na jutro: %1$s</string>
+    <string name="notification_channel_reminders">Przypomnienia</string>
+    <string name="shortcut_new_task_short">Nowe zadanie</string>
+    <string name="shortcut_new_task_long">Nowe zadanie</string>
+</resources>
