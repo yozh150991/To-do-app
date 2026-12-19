@@ -1,0 +1,409 @@
+key	status	uk	en	pl	where	boards	source
+# Навігація й загальне
+app_name	змінено	To-do	To-do	To-do	android	HomeShortcut	ADR-028; androidApp/src/main/res, усі мови однаково
+tab_today	є	Сьогодні	Today	Dziś	common	Main	main
+tab_inbox	є	Вхідні	Inbox	Skrzynka	common	Inbox	main
+tab_upcoming	є	Майбутні	Upcoming	Nadchodzące	common	Upcoming	main
+tab_browse	є	Огляд	Browse	Przegląd	common	Browse	main
+nav_main_a11y	нове	Основна навігація	Main navigation	Nawigacja główna	common	Main, StatePl200	дошка; pl з StatePl200
+screen_menu_a11y	нове	Меню екрана	Screen menu	Menu ekranu	common	Main, Inbox	дошка; pl з StatePl200
+more_options	змінено	Більше дій	More options	Więcej opcji	common	TaskDetail	ADR-028
+add_task_fab	є	Додати задачу	Add task	Dodaj zadanie	common	Main	main
+new_task_action	нове	Нова задача	New task	Nowe zadanie	common	WideLarge, WideXL	ADR-014; розгорнута FAB на large/XL
+with_shortcut	нове	%1$s (%2$s)	%1$s (%2$s)	%1$s (%2$s)	common	WideExpanded, ReminderWeb	підказка з клавішею: «Додати задачу (Q)», «Закрити деталі (Esc)»
+back	є	Назад	Back	Wstecz	common	FlowBackup	main
+close	є	Закрити	Close	Zamknij	common	FlowProjectNew	main
+cancel	є	Скасувати	Cancel	Anuluj	common	FlowClearData	main; лише Cancel, не Undo (ADR-008)
+done	нове	Готово	Done	Gotowe	common	StateDatePicker	ADR-028: ключ `ok` → `done`
+create	нове	Створити	Create	Utwórz	common	FlowProjectNew	дошка
+later	нове	Пізніше	Later	Później	common	StateBackupDue	ADR-015
+retry	нове	Спробувати ще раз	Try again	Spróbuj ponownie	common	StateDbError, StateLowSpace	дошка
+copy	нове	Скопіювати	Copy	Kopiuj	common	StateDbCorrupt	дошка
+open_settings	нове	Відкрити налаштування	Open settings	Otwórz ustawienia	common	FlowBackup, ReminderNotifDenied, SettingsXiaomi	ADR-014
+none_value	нове	Немає	None	Brak	common	StateDetailEmpty	дошка
+field_change_a11y	нове	%1$s: %2$s. Змінити	%1$s: %2$s. Change	%1$s: %2$s. Zmień	common	TaskDetail, QuickAdd, FlowProjectNew	назва рядка властивості й чипа для TalkBack
+current_value_a11y	нове	%1$s, поточне значення	%1$s, current value	%1$s, bieżąca wartość	common	StateDatePicker	дошка
+close_snackbar_a11y	нове	Закрити повідомлення	Dismiss message	Zamknij powiadomienie	common	Inbox, StateLongTitle	ADR-007: snackbar з «×»
+# Дати (рядок мети, заголовки днів; власні масиви, як у main)
+relative_today	нове	сьогодні	today	dziś	common	Inbox, TaskDetail	ADR-013: у рядку мети з малої
+relative_tomorrow	нове	завтра	tomorrow	jutro	common	Inbox	ADR-013
+relative_yesterday	нове	учора	yesterday	wczoraj	common	StateCompleted	ADR-013
+relative_day_after_tomorrow	нове	післязавтра	the day after tomorrow	pojutrze	common	TaskDetail	дошка
+date_time	нове	%1$s %2$s	%1$s %2$s	%1$s %2$s	common	Inbox	«сьогодні 18:00», «ср 15:00»
+time_at	нове	о %1$s	at %1$s	o %1$s	common	TaskDetail	«о 10:00» у нагадуванні
+completed_today_at	нове	сьогодні о %1$s	today at %1$s	dziś o %1$s	common	StateCompleted	коли виконано, у групі «Виконані»
+weekday_full_1	нове	Понеділок	Monday	Poniedziałek	common	Upcoming	заголовок дня «Понеділок, 7 грудня»
+weekday_full_2	нове	Вівторок	Tuesday	Wtorek	common	Upcoming	
+weekday_full_3	нове	Середа	Wednesday	Środa	common	Upcoming	
+weekday_full_4	нове	Четвер	Thursday	Czwartek	common	Upcoming	
+weekday_full_5	нове	Пʼятниця	Friday	Piątek	common	Upcoming	
+weekday_full_6	нове	Субота	Saturday	Sobota	common	Upcoming	
+weekday_full_7	нове	Неділя	Sunday	Niedziela	common	Upcoming	
+weekday_acc_1	нове	понеділок	Monday	poniedziałek	common	Upcoming	знахідний відмінок: «Додати задачу на понеділок, 7 грудня»
+weekday_acc_2	нове	вівторок	Tuesday	wtorek	common	Upcoming	
+weekday_acc_3	нове	середу	Wednesday	środę	common	Upcoming	
+weekday_acc_4	нове	четвер	Thursday	czwartek	common	Upcoming	
+weekday_acc_5	нове	пʼятницю	Friday	piątek	common	Upcoming	
+weekday_acc_6	нове	суботу	Saturday	sobotę	common	Upcoming	
+weekday_acc_7	нове	неділю	Sunday	niedzielę	common	Upcoming	
+month_gen_1	нове	січня	January	stycznia	common	UpcomingShifted	родовий: «7 січня»; en — назва місяця
+month_gen_2	нове	лютого	February	lutego	common		
+month_gen_3	нове	березня	March	marca	common		
+month_gen_4	нове	квітня	April	kwietnia	common		
+month_gen_5	нове	травня	May	maja	common		
+month_gen_6	нове	червня	June	czerwca	common		
+month_gen_7	нове	липня	July	lipca	common		
+month_gen_8	нове	серпня	August	sierpnia	common		
+month_gen_9	нове	вересня	September	września	common		
+month_gen_10	нове	жовтня	October	października	common		
+month_gen_11	нове	листопада	November	listopada	common		
+month_gen_12	нове	грудня	December	grudnia	common	Upcoming	
+month_title_1	нове	Січень	January	Styczeń	common	UpcomingShifted	назва місяця над смугою: «Січень 2027»
+month_title_2	нове	Лютий	February	Luty	common		
+month_title_3	нове	Березень	March	Marzec	common		
+month_title_4	нове	Квітень	April	Kwiecień	common		
+month_title_5	нове	Травень	May	Maj	common		
+month_title_6	нове	Червень	June	Czerwiec	common		
+month_title_7	нове	Липень	July	Lipiec	common		
+month_title_8	нове	Серпень	August	Sierpień	common		
+month_title_9	нове	Вересень	September	Wrzesień	common		
+month_title_10	нове	Жовтень	October	Październik	common		
+month_title_11	нове	Листопад	November	Listopad	common		
+month_title_12	нове	Грудень	December	Grudzień	common	Upcoming	
+date_full	нове	%1$s, %2$d %3$s	%1$s, %3$s %2$d	%1$s, %2$d %3$s	common	Upcoming	«Вівторок, 8 грудня»; %1$s — weekday_full_*, %3$s — month_gen_*
+date_weekday_short	нове	%1$s, %2$s	%1$s, %2$s	%1$s, %2$s	common	Upcoming, StateRescheduled	«пт, 11 груд.»: weekday_* + date_day_month
+month_year	нове	%1$s %2$d	%1$s %2$d	%1$s %2$d	common	Upcoming	«Грудень 2026»
+# Рядок задачі й списки
+complete_task	є	Виконати «%1$s»	Complete “%1$s”	Ukończ „%1$s”	common	FlowSubtasks	main; підзадача в деталях
+complete_task_priority	нове	Виконати «%1$s», пріоритет %2$d	Complete “%1$s”, priority %2$d	Ukończ „%1$s”, priorytet %2$d	common	Main, Inbox, StatePl200	TalkBack чекбокса в списку; pl з StatePl200
+complete_subtask_priority	нове	Виконати підзадачу «%1$s», пріоритет %2$d	Complete subtask “%1$s”, priority %2$d	Ukończ podzadanie „%1$s”, priorytet %2$d	common	Inbox, TaskDetail	дошка
+uncomplete_task	змінено	Повернути «%1$s» у невиконані	Reopen “%1$s”	Przywróć „%1$s” do nieukończonych	common	StateCompleted, StateTodayDone	ADR-028 (на FlowSubtasks ще коротко — див. README handoff)
+has_description	є	Є опис	Has a description	Ma opis	common	Inbox	main
+priority_short	нове	p%1$d	p%1$d	p%1$d	common	TaskDetail, QuickAdd	ADR-030
+priority_a11y	нове	Пріоритет %1$d	Priority %1$d	Priorytet %1$d	common	TaskDetail	ADR-030
+deadline_left	нове	one: ще %1$d день || few: ще %1$d дні || many: ще %1$d днів || other: ще %1$d дня	one: %1$d day left || other: %1$d days left	one: za %1$d dzień || few: za %1$d dni || many: za %1$d dni || other: za %1$d dnia	common	Main, TaskDetail, StatePl200	plurals; ADR-009, ADR-014 п. 8; pl «za 3 dni» з StatePl200
+deadline_today	є	сьогодні	today	dziś	common	Main	main
+deadline_days	прибрати						main; замінено deadline_left
+group_overdue	є	Прострочені	Overdue	Zaległe	common	Main	main
+group_today	змінено	Заплановані	Scheduled	Zaplanowane	common	Main	ADR-006 відхилення 5; pl з StatePl200
+group_deadline_today	змінено	Дедлайн сьогодні	Deadline today	Termin ostateczny dziś	common	Main	main; pl змінено за словником ADR-028
+inbox_count	нове	one: %1$d задача || few: %1$d задачі || many: %1$d задач || other: %1$d задачі	one: %1$d task || other: %1$d tasks	one: %1$d zadanie || few: %1$d zadania || many: %1$d zadań || other: %1$d zadania	common	Inbox, Main, StatePl200	plurals; ADR-028 (замість pending_sync); той самий лічильник у підзаголовку «Сьогодні»
+pending_sync	прибрати						ADR-028: з «Вхідних» до Ф5a
+screen_subtitle	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	Main	«сб, 5 грудня · 5 задач»
+done_count	нове	one: виконано %1$d || few: виконано %1$d || many: виконано %1$d || other: виконано %1$d	one: %1$d done || other: %1$d done	one: ukończono %1$d || few: ukończono %1$d || many: ukończono %1$d || other: ukończono %1$d	common	StateTodayDone, StateUndoMerged	plurals; «сб, 5 грудня · 2 задачі · виконано 3»
+completed_count	нове	one: %1$d виконана || few: %1$d виконані || many: %1$d виконаних || other: %1$d виконаної	one: %1$d completed || other: %1$d completed	one: %1$d ukończone || few: %1$d ukończone || many: %1$d ukończonych || other: %1$d ukończonego	common	StateCompleted	plurals; «6 задач · 2 виконані»
+move_all	нове	Перенести всі	Reschedule all	Przenieś wszystkie	common	Main	ADR-006 відхилення 6; pl з StatePl200
+show_completed	є	Показати виконані	Show completed	Pokaż ukończone	common	StateCompleted	main
+completed_header	є	Виконані	Completed	Ukończone	common	StateCompleted	main
+hide_completed	нове	Сховати	Hide	Ukryj	common	StateCompleted	ADR-006
+loading_tasks_a11y	нове	Завантаження задач	Loading tasks	Ładowanie zadań	common	StateSkeleton	дошка
+# «Сьогодні»: порожньо, усе виконано, повтори з Todoist
+empty_today	є	На сьогодні все	All done for today	Na dziś wszystko	common	StateTodayDone	main
+today_done_header	нове	Виконано сьогодні	Completed today	Ukończone dziś	common	StateTodayDone	ADR-014
+next_task	нове	Наступна задача — %1$s: «%2$s»	Next task %1$s: “%2$s”	Następne zadanie %1$s: „%2$s”	common	StateTodayDone	%1$s — relative_tomorrow або дата
+open_upcoming	нове	Відкрити «Майбутні»	Open Upcoming	Otwórz Nadchodzące	common	StateTodayDone	дошка
+open_today	нове	Відкрити «Сьогодні»	Open Today	Otwórz Dziś	common	FlowImportDone, FlowRestoreDone	дошка
+deferred_todoist	нове	one: Ще в Todoist: %1$d повторювана задача || few: Ще в Todoist: %1$d повторювані задачі || many: Ще в Todoist: %1$d повторюваних задач || other: Ще в Todoist: %1$d повторюваної задачі	one: Still in Todoist: %1$d recurring task || other: Still in Todoist: %1$d recurring tasks	one: Nadal w Todoist: %1$d zadanie cykliczne || few: Nadal w Todoist: %1$d zadania cykliczne || many: Nadal w Todoist: %1$d zadań cyklicznych || other: Nadal w Todoist: %1$d zadania cyklicznego	common	TodayDeferred, TodayDeferredDone	plurals; ADR-022, назва за ADR-028
+# Свайпи й snackbar
+action_complete	є	Виконати	Complete	Ukończ	common	StateSwipe, ReminderNotification	main
+action_schedule	є	Запланувати	Schedule	Zaplanuj	common	StateSwipe	main
+snackbar_undo	змінено	Відмінити	Undo	Cofnij	common	Inbox	ADR-008, ADR-028
+snackbar_completed	є	Виконано: %1$s	Completed: %1$s	Ukończono: %1$s	common	StateSwipe	main
+snackbar_completed_many	нове	one: Виконано %1$d задачу || few: Виконано %1$d задачі || many: Виконано %1$d задач || other: Виконано %1$d задачі	one: Completed %1$d task || other: Completed %1$d tasks	one: Ukończono %1$d zadanie || few: Ukończono %1$d zadania || many: Ukończono %1$d zadań || other: Ukończono %1$d zadania	common	StateUndoMerged	plurals; ADR-029
+snackbar_deleted	нове	Видалено: %1$s	Deleted: %1$s	Usunięto: %1$s	common	FlowSubtaskMenu	ADR-028: ключ snackbar_binned → snackbar_deleted
+snackbar_binned	прибрати						ADR-028
+ok	прибрати						ADR-028: замінено done
+snackbar_deleted_many	нове	one: Видалено %1$d задачу || few: Видалено %1$d задачі || many: Видалено %1$d задач || other: Видалено %1$d задачі	one: Deleted %1$d task || other: Deleted %1$d tasks	one: Usunięto %1$d zadanie || few: Usunięto %1$d zadania || many: Usunięto %1$d zadań || other: Usunięto %1$d zadania	common	FlowDeleteParent	plurals; ADR-014, ADR-029
+snackbar_rescheduled	нове	Перенесено на %1$s: %2$s	Moved to %1$s: %2$s	Przeniesiono na %1$s: %2$s	common	StateRescheduled	ADR-029 (замість snackbar_scheduled)
+snackbar_scheduled	прибрати						ADR-029
+snackbar_rescheduled_many	нове	one: Перенесено %1$d задачу на %2$s || few: Перенесено %1$d задачі на %2$s || many: Перенесено %1$d задач на %2$s || other: Перенесено %1$d задачі на %2$s	one: Moved %1$d task to %2$s || other: Moved %1$d tasks to %2$s	one: Przeniesiono %1$d zadanie na %2$s || few: Przeniesiono %1$d zadania na %2$s || many: Przeniesiono %1$d zadań na %2$s || other: Przeniesiono %1$d zadania na %2$s	common	FlowMoveAll	plurals; ADR-029
+snackbar_updated	прибрати						ADR-029: у деталях без snackbar
+snackbar_undo_failed	змінено	Не вдалося відмінити. %1$s	Couldn't undo. %1$s	Nie udało się cofnąć. %1$s	common		словник ADR-028: Undo — «Відмінити»
+error_not_saved	змінено	Зміну не збережено. %1$s	Couldn't save the change. %1$s	Nie zapisano zmiany. %1$s	common		ADR-028
+error_title_not_saved	нове	Назву не збережено	Name not saved	Nie zapisano nazwy	common	StateLongTitle	дошка: заголовок snackbar помилки
+error_reason_no_space	нове	На телефоні бракує місця	Not enough storage on this device	Za mało miejsca w telefonie	common	StateLongTitle	ADR-028
+error_reason_locked	нове	Базу зайнято іншим процесом. Спробуйте ще раз.	The database is busy. Try again.	Baza jest zajęta. Spróbuj ponownie.	common		ADR-028
+free_up_space	нове	Звільнити місце	Free up space	Zwolnij miejsce	common	StateLongTitle, StateLowSpace	ADR-014 п. 4
+# Quick Add
+add_task	є	Додати	Add	Dodaj	common	QuickAdd	main
+new_task_hint	є	Нова задача	New task	Nowe zadanie	common	QuickAddEmpty	main
+quick_add_title	нове	Швидке додавання	Quick Add	Szybkie dodawanie	common		ADR-018: назва функції в UI
+close_quick_add	нове	Закрити швидке додавання	Close Quick Add	Zamknij szybkie dodawanie	common	QuickAdd	на дошці «Закрити Quick Add» — виправлено за ADR-018
+quick_add_properties_a11y	нове	Властивості задачі	Task properties	Właściwości zadania	common	QuickAdd	дошка
+quick_add_added	є	Додано: %1$s	Added: %1$s	Dodano: %1$s	common	QuickAdd	main
+quick_add_added_open_a11y	нове	Додано: %1$s. Відкрити задачу	Added: %1$s. Open task	Dodano: %1$s. Otwórz zadanie	common	QuickAdd	ADR-006 відхилення 3
+quick_add_undo_a11y	нове	Відмінити додавання задачі «%1$s»	Undo adding “%1$s”	Cofnij dodanie „%1$s”	common	QuickAdd	ADR-025
+quick_add_open	прибрати						ADR-006 відхилення 3: відкриває дотик до рядка «Додано: …»
+quick_add_for_today	є	На сьогодні	For today	Na dziś	common	FlowImportDone	main
+quick_add_for_date	є	На %1$s	For %1$s	Na %1$s	common		main
+quick_add_new_task_a11y	нове	Нова задача: «%1$s»	New task: “%1$s”	Nowe zadanie: „%1$s”	common	QuickAddEmpty	назва поля з текстом для TalkBack
+chip_date	нове	Дата	Date	Data	common	QuickAddEmpty	словник ADR-028
+chip_project	нове	Проєкт	Project	Projekt	common	QuickAddEmpty	
+chip_priority	нове	Пріоритет	Priority	Priorytet	common	QuickAddEmpty	
+add_reminder	нове	Додати нагадування	Add reminder	Dodaj przypomnienie	common	QuickAdd	
+# Порожні «Вхідні» й перший запуск
+empty_inbox	змінено	Задач поки немає. Дату, проєкт і пріоритет можна писати просто в назві — торкніться прикладу, щоб спробувати:	No tasks yet. You can type the date, project and priority right in the name. Tap an example to try:	Nie ma jeszcze zadań. Datę, projekt i priorytet możesz wpisać w nazwie. Dotknij przykładu, aby spróbować:	common	StateEmpty	ADR-012, ADR-028
+empty_inbox_hint	прибрати						ADR-028
+empty_example_1	нове	Подзвонити мамі завтра о 18	Call mom tomorrow at 6pm	Zadzwonić do mamy jutro o 18	common	StateEmpty	ADR-012; кожен приклад має проходити golden-таблицю Quick Add
+empty_example_2	нове	Купити фарбу #Дім	Buy paint #Home	Kupić farbę #Dom	common	StateEmpty	
+empty_example_3	нове	Оплатити рахунок p1	Pay the bill p1	Zapłacić rachunek p1	common	StateEmpty	
+try_example_a11y	нове	Спробувати: %1$s	Try: %1$s	Wypróbuj: %1$s	common	StateEmpty	
+first_run_title	нове	Спершу перенесіть старі задачі	Bring your old tasks over first	Najpierw przenieś stare zadania	common	StateFirstRun	ADR-023
+first_run_body	нове	Файл відновлюється лише в порожнє сховище, тож зробіть це до першої задачі.	A file can only be restored into empty storage, so do it before your first task.	Plik można przywrócić tylko do pustego magazynu, więc zrób to przed pierwszym zadaniem.	common	StateFirstRun	ADR-023
+first_run_file_hint	нове	Підходить резервна копія цього застосунку або файл, який створює скрипт перенесення з Todoist.	A backup from this app or the file made by the Todoist import script will work.	Pasuje kopia zapasowa tej aplikacji albo plik utworzony przez skrypt przenoszenia z Todoist.	common	StateFirstRun	ADR-015
+first_run_scratch_hint	нове	Переносити нічого? Тоді почніть з нуля: дату, проєкт і пріоритет можна писати просто в назві.	Nothing to bring over? Start from scratch: you can type the date, project and priority right in the title.	Nie masz czego przenosić? Zacznij od zera: datę, projekt i priorytet możesz wpisać od razu w nazwie.	common	StateFirstRun	ADR-025
+first_run_scratch	нове	Почати з нуля	Start from scratch	Zacznij od zera	common	StateFirstRun	ADR-025
+restore_from_file	нове	Відновити з файлу…	Restore from file…	Przywróć z pliku…	common	StateFirstRun, FlowBackup	ADR-015
+today_placeholder	прибрати						екран «Сьогодні» має справжні стани
+upcoming_placeholder	прибрати						екран «Майбутні» має справжні стани
+# «Майбутні»
+week_strip_a11y	нове	Тиждень	Week	Tydzień	common	Upcoming	дошка
+previous_week	нове	Попередній тиждень	Previous week	Poprzedni tydzień	common	Upcoming	
+next_week	нове	Наступний тиждень	Next week	Następny tydzień	common	Upcoming	
+month_pick_date_a11y	нове	%1$s. Вибрати дату	%1$s. Pick a date	%1$s. Wybierz datę	common	Upcoming	на назві місяця
+upcoming_back_to_next_days	нове	Повернутися до найближчих днів	Back to the next days	Wróć do najbliższych dni	common	UpcomingShifted	ADR-020
+day_has_tasks_a11y	нове	%1$s, є задачі	%1$s, has tasks	%1$s, są zadania	common	Upcoming	день у смузі з крапкою
+upcoming_add_task_on_day	нове	Додати задачу на %1$s	Add task for %1$s	Dodaj zadanie na %1$s	common	Upcoming	ADR-031; дата в знахідному: «на завтра, неділю, 6 грудня»
+upcoming_add_for_day	прибрати						замінено upcoming_add_task_on_day (ADR-031)
+date_acc_with_relative	нове	%1$s, %2$s	%1$s, %2$s	%1$s, %2$s	common	Upcoming	«завтра, неділю, 6 грудня»
+empty_upcoming	є	Нічого не заплановано	Nothing planned	Nic nie zaplanowano	common	StateUpcomingEmpty	main
+upcoming_empty_hint	нове	Задачі з датою зʼявляться тут	Tasks with a date will show up here	Zadania z datą pojawią się tutaj	common	StateUpcomingEmpty	дошка
+# Деталі задачі
+task_details_title	нове	Деталі задачі	Task details	Szczegóły zadania	common	WideExpanded	заголовок панелі (TalkBack) на широкому екрані
+close_details	нове	Закрити деталі	Close details	Zamknij szczegóły	common	TaskDetail, WideExpanded	
+select_task_for_details	нове	Виберіть задачу, щоб побачити деталі	Select a task to see its details	Wybierz zadanie, aby zobaczyć szczegóły	common	WebPersistHint	порожня панель деталей
+task_title_hint	є	Назва задачі	Task name	Nazwa zadania	common	StateInvalidInput	main
+task_description_hint	є	Опис	Description	Opis	common	TaskDetail	main
+field_date_time	нове	Дата й час	Date and time	Data i godzina	common	TaskDetail	ADR-013: назва над значенням
+field_deadline	нове	Дедлайн	Deadline	Termin ostateczny	common	TaskDetail	словник ADR-028
+field_reminder	нове	Нагадування	Reminder	Przypomnienie	common	TaskDetail	
+field_project	нове	Проєкт	Project	Projekt	common	TaskDetail	
+field_priority	нове	Пріоритет	Priority	Priorytet	common	TaskDetail	
+field_time	нове	Час	Time	Godzina	common	StateDatePicker	
+task_project	прибрати						ADR-013: рядки «назва над значенням» замість «Поле: значення»
+task_due	прибрати						ADR-013
+task_priority	прибрати						ADR-013; TalkBack — priority_a11y
+task_deadline	змінено	Дедлайн: %1$s	Deadline: %1$s	Termin ostateczny: %1$s	common		ADR-028
+deadline_label	змінено	Дедлайн: %1$s	Deadline: %1$s	Termin ostateczny: %1$s	common		ADR-028
+add_date_time	нове	Додати дату й час	Add date and time	Dodaj datę i godzinę	common	StateDetailEmpty	
+task_add_deadline	змінено	Додати дедлайн	Add deadline	Dodaj termin ostateczny	common	StateDetailEmpty	ADR-028
+task_remove_deadline	змінено	Прибрати дедлайн	Remove deadline	Usuń termin ostateczny	common		ADR-028
+add_description	нове	Додати опис	Add description	Dodaj opis	common	StateDetailEmpty, WideNotesEmpty	ADR-010
+reminder_at_due	нове	у момент терміну	at the due time	w momencie terminu	common	TaskDetail	
+reminder_needs_time	нове	спершу задайте час	set a time first	najpierw ustaw godzinę	common	StateDetailEmpty	
+reminder_may_be_late	нове	може запізнитися	may be late	może się spóźnić	common	ReminderNoExact	
+reminder_wont_arrive	нове	не прийде	won't arrive	nie dotrze	common	ReminderNotifDenied	
+add_subtask	нове	Додати підзадачу	Add subtask	Dodaj podzadanie	common	TaskDetail, FlowSubtasks	ADR-019
+subtasks_header	нове	Підзадачі	Subtasks	Podzadania	common	FlowSubtasks	
+collapse_subtasks	нове	Згорнути підзадачі	Collapse subtasks	Zwiń podzadania	common	FlowSubtasks	
+expand_subtasks	нове	Розгорнути підзадачі	Expand subtasks	Rozwiń podzadania	common		пара до collapse_subtasks
+subtask_position	нове	Підзадача %1$d з %2$d	Subtask %1$d of %2$d	Podzadanie %1$d z %2$d	common	FlowSubtaskMenu	
+make_subtask	нове	Зробити підзадачею…	Make a subtask of…	Uczyń podzadaniem…	common	FlowSubtaskMenu	ADR-019
+outdent	нове	Підняти рівень	Move up a level	Przenieś poziom wyżej	common	FlowSubtaskMenu	
+move_up	нове	Перемістити вгору	Move up	Przenieś w górę	common	StateMoveMenu	ADR-007
+move_down	нове	Перемістити вниз	Move down	Przenieś w dół	common	StateMoveMenu	ADR-007
+reorder_position	нове	Порядок у «%1$s» · %2$d з %3$d	Order in %1$s · %2$d of %3$d	Kolejność w „%1$s” · %2$d z %3$d	common	StateMoveMenu	ADR-030: меню лишається відкритим
+task_delete	є	Видалити	Delete	Usuń	common	FlowSubtaskMenu	main
+task_completed_at	нове	Виконано %1$s о %2$s	Completed %1$s at %2$s	Ukończono %1$s o %2$s	common	WideCompleted	ADR-029
+error_blank_content	змінено	Задачі потрібна назва. Попередню назву «%1$s» буде повернено.	A task needs a name. “%1$s” will be restored.	Zadanie musi mieć nazwę. Przywrócimy „%1$s”.	common	StateInvalidInput	ADR-028
+task_time_gap	змінено	Такого часу цього дня немає: о %1$s годинник переводять на %2$s. Час не збережено. Виберіть інший:	This time doesn't exist that day: clocks go from %1$s to %2$s. Time not saved. Choose another:	Tej godziny tego dnia nie ma: o %1$s zegary przestawia się na %2$s. Godziny nie zapisano. Wybierz inną:	common	StateInvalidInput	ADR-028
+# Шторка дати й вибір проєкту
+schedule_title	є	Запланувати «%1$s»	Schedule “%1$s”	Zaplanuj „%1$s”	common	StateDatePicker	main
+schedule_today	змінено	Сьогодні	Today	Dziś	common	StateDatePicker	ADR-028 (pl)
+schedule_tomorrow	є	Завтра	Tomorrow	Jutro	common	StateDatePicker	main
+schedule_next_week	є	Наступного тижня	Next week	W przyszłym tygodniu	common	StateDatePicker	main
+schedule_no_date	є	Без дати	No date	Bez daty	common	StateDatePicker	main
+schedule_pick	є	Вибрати дату…	Pick a date…	Wybierz datę…	common	FlowMoveAll	main
+no_time	нове	Без часу	No time	Bez godziny	common	StateDatePicker	
+previous_month	нове	Попередній місяць	Previous month	Poprzedni miesiąc	common	StateDatePicker	
+next_month	нове	Наступний місяць	Next month	Następny miesiąc	common	StateDatePicker	
+day_today_a11y	нове	%1$s, сьогодні	%1$s, today	%1$s, dziś	common	StateDatePicker	клітинка календаря
+close_date_picker	нове	Закрити вибір дати	Close date picker	Zamknij wybór daty	common	StateDatePicker	
+move_to_project	нове	Перемістити до проєкту	Move to project	Przenieś do projektu	common	StateProjectPicker	
+find_project	нове	Знайти проєкт	Find project	Znajdź projekt	common	StateProjectPicker	
+close_project_picker	нове	Закрити вибір проєкту	Close project picker	Zamknij wybór projektu	common	StateProjectPicker	
+move_overdue_title	нове	Перенести прострочені	Reschedule overdue	Przenieś zaległe	common	FlowMoveAll	
+move_overdue_count	нове	one: Перенести %1$d прострочену || few: Перенести %1$d прострочені || many: Перенести %1$d прострочених || other: Перенести %1$d простроченої	one: Reschedule %1$d overdue task || other: Reschedule %1$d overdue tasks	one: Przenieś %1$d zaległe zadanie || few: Przenieś %1$d zaległe zadania || many: Przenieś %1$d zaległych zadań || other: Przenieś %1$d zaległego zadania	common	FlowMoveAll	plurals
+move_all_keeps_time	нове	Час кожної задачі не зміниться	Each task keeps its time	Godzina każdego zadania się nie zmieni	common	FlowMoveAll	
+# «Огляд», проєкти
+projects_header	є	Проєкти	Projects	Projekty	common	Browse	main
+no_projects	є	Проєктів поки немає	No projects yet	Brak projektów	common		main
+add_project	нове	Додати проєкт	Add project	Dodaj projekt	common	Browse	
+new_project	нове	Новий проєкт	New project	Nowy projekt	common	FlowProjectNew, StateProjectPicker	
+browse_group_app	нове	Застосунок	App	Aplikacja	common	Browse	ADR-014
+settings	нове	Налаштування	Settings	Ustawienia	common	Browse, Settings	ADR-014
+settings_summary	нове	Нагадування, дані, версія	Reminders, data, version	Przypomnienia, dane, wersja	common	Browse	
+backup	нове	Резервна копія	Backup	Kopia zapasowa	common	Browse, FlowBackup	
+backup_summary	нове	Експорт і відновлення з файлу JSON	Export and restore from a JSON file	Eksport i przywracanie z pliku JSON	common	FlowProjectNew	підпис рядка в «Огляді»
+last_backup	нове	Остання копія: %1$s	Last backup: %1$s	Ostatnia kopia: %1$s	common	Browse, Settings	ADR-015
+deferred_title	нове	Ще в Todoist	Still in Todoist	Nadal w Todoist	common	Browse, FlowTodoistDeferred	словник ADR-028
+deferred_count	нове	one: %1$d повторювана задача || few: %1$d повторювані задачі || many: %1$d повторюваних задач || other: %1$d повторюваної задачі	one: %1$d recurring task || other: %1$d recurring tasks	one: %1$d zadanie cykliczne || few: %1$d zadania cykliczne || many: %1$d zadań cyklicznych || other: %1$d zadania cyklicznego	common	Browse, FlowTodoistDeferred	plurals
+empty_project	є	У проєкті немає задач	No tasks in this project	Brak zadań w projekcie	common		main
+project_name	нове	Назва	Name	Nazwa	common	FlowProjectNew	
+project_color	нове	Колір	Color	Kolor	common	FlowProjectNew	
+project_color_purple	нове	Фіолетовий	Purple	Fioletowy	common	FlowProjectNew	ProjectColor.Purple
+project_color_teal	нове	Бірюзовий	Teal	Turkusowy	common	FlowProjectNew	ProjectColor.Teal
+project_color_olive	нове	Оливковий	Olive	Oliwkowy	common	FlowProjectNew	ProjectColor.Olive
+project_color_blue	нове	Синій	Blue	Niebieski	common	FlowProjectNew	ProjectColor.Blue
+project_color_orange	нове	Помаранчевий	Orange	Pomarańczowy	common	FlowProjectNew	ProjectColor.Orange
+project_color_brick	нове	Цегляний	Brick	Ceglasty	common	FlowProjectNew	ProjectColor.Brick
+project_color_grey	нове	Сірий	Gray	Szary	common	FlowProjectNew	ProjectColor.Grey
+project_parent	нове	Усередині проєкту	Inside project	Wewnątrz projektu	common	FlowProjectNew	
+project_parent_a11y	нове	Батьківський проєкт	Parent project	Projekt nadrzędny	common	FlowProjectNew	назва для field_change_a11y
+project_parent_none	нове	Немає (верхній рівень)	None (top level)	Brak (najwyższy poziom)	common	FlowProjectNew	
+project_favorite	нове	В обраному	In favorites	W ulubionych	common	FlowProjectNew	
+project_delete_title	нове	Видалити проєкт «%1$s»?	Delete project “%1$s”?	Usunąć projekt „%1$s”?	common	FlowProjectDelete	
+project_delete_body	нове	У проєкті %1$s й %2$s. Що зробити із задачами?	The project has %1$s and %2$s. What should happen to the tasks?	W projekcie jest %1$s i %2$s. Co zrobić z zadaniami?	common	FlowProjectDelete	%1$s — inbox_count, %2$s — section_count
+section_count	нове	one: %1$d секція || few: %1$d секції || many: %1$d секцій || other: %1$d секції	one: %1$d section || other: %1$d sections	one: %1$d sekcja || few: %1$d sekcje || many: %1$d sekcji || other: %1$d sekcji	common	FlowProjectDelete	plurals; секції з імпорту (ADR-030)
+project_delete_move_inbox	нове	Перенести у «Вхідні»	Move to Inbox	Przenieś do Skrzynki	common	FlowProjectDelete	
+project_delete_move_summary	нове	one: %1$d задача лишиться, секції зникнуть || few: %1$d задачі лишаться, секції зникнуть || many: %1$d задач лишаться, секції зникнуть || other: %1$d задачі лишаться, секції зникнуть	one: %1$d task stays, sections are removed || other: %1$d tasks stay, sections are removed	one: %1$d zadanie zostanie, sekcje znikną || few: %1$d zadania zostaną, sekcje znikną || many: %1$d zadań zostanie, sekcje znikną || other: %1$d zadania zostanie, sekcje znikną	common	FlowProjectDelete	plurals
+project_delete_with_tasks	нове	Видалити разом із проєктом	Delete with the project	Usuń razem z projektem	common	FlowProjectDelete	
+project_delete_with_tasks_summary	нове	Задачі перейдуть у кошик	Tasks go to the trash	Zadania trafią do kosza	common	FlowProjectDelete	див. README handoff: кошик — Ф1b
+project_archive_instead	нове	Архівувати замість видалення	Archive instead	Zarchiwizuj zamiast usuwać	common	FlowProjectDelete	
+project_delete_confirm	нове	Видалити проєкт	Delete project	Usuń projekt	common	FlowProjectDelete	
+# Налаштування
+settings_group_reminders	нове	Нагадування	Reminders	Przypomnienia	common	Settings	ADR-014
+settings_reminders_switch	нове	Нагадувати про задачі з часом	Remind me about tasks with a time	Przypominaj o zadaniach z godziną	common	Settings	
+settings_reminders_summary	нове	Одне сповіщення на задачу	One notification per task	Jedno powiadomienie na zadanie	common	Settings	
+settings_reminder_when	нове	Коли нагадувати	When to remind	Kiedy przypominać	common	Settings	
+settings_reminder_at_time	нове	У час задачі	At the task's time	O godzinie zadania	common	Settings	
+settings_group_data	нове	Дані	Data	Dane	common	Settings	
+settings_delete_all	нове	Видалити всі дані…	Delete all data…	Usuń wszystkie dane…	common	Settings	
+settings_data_counts	нове	%1$s і %2$s на цьому пристрої	%1$s and %2$s on this device	%1$s i %2$s na tym urządzeniu	common	Settings	%1$s — inbox_count, %2$s — project_count
+project_count	нове	one: %1$d проєкт || few: %1$d проєкти || many: %1$d проєктів || other: %1$d проєкту	one: %1$d project || other: %1$d projects	one: %1$d projekt || few: %1$d projekty || many: %1$d projektów || other: %1$d projektu	common	Settings	plurals
+settings_db_ok	нове	База даних у порядку	Database is OK	Baza danych jest w porządku	common	Settings	
+about	є	Про застосунок	About	O aplikacji	common	Settings	main
+settings_version	нове	Версія %1$s	Version %1$s	Wersja %1$s	common	Settings	ADR-014
+xiaomi_title	нове	На Xiaomi нагадування можуть не прийти	Reminders may not arrive on Xiaomi	Na Xiaomi przypomnienia mogą nie dotrzeć	common	SettingsXiaomi	ADR-015
+xiaomi_body	нове	Після перезавантаження система не запускає застосунок у фоні, доки ви не дозволите автозапуск і не знімете обмеження батареї.	After a restart, the system won't run the app in the background until you allow autostart and remove the battery restrictions.	Po ponownym uruchomieniu system nie uruchamia aplikacji w tle, dopóki nie zezwolisz na autostart i nie zdejmiesz ograniczeń baterii.	common	SettingsXiaomi	
+clear_data_title	нове	Видалити всі дані?	Delete all data?	Usunąć wszystkie dane?	common	FlowClearData	ADR-014
+clear_data_body	нове	%1$s і %2$s зникнуть із цього пристрою. Це не можна відмінити, тому спершу застосунок збереже копію у файл JSON.	%1$s and %2$s will be removed from this device. This can't be undone, so the app will first save a copy to a JSON file.	%1$s i %2$s znikną z tego urządzenia. Tego nie można cofnąć, więc aplikacja najpierw zapisze kopię w pliku JSON.	common	FlowClearData	%1$s — inbox_count, %2$s — project_count
+clear_data_confirm	нове	Зберегти й видалити	Save and delete	Zapisz i usuń	common	FlowClearData	
+# Резервна копія, відновлення, перенесення з Todoist
+backup_export_header	нове	Експорт	Export	Eksport	common	FlowBackup	
+backup_export_summary	нове	Файл JSON на пристрої	JSON file on this device	Plik JSON na urządzeniu	common	FlowBackup	
+export_backup	нове	Експортувати копію	Export backup	Eksportuj kopię	common	FlowBackup, StateBackupDue	ADR-028
+backup_last_header	нове	Остання копія	Last backup	Ostatnia kopia	common	FlowBackup	
+stat_tasks	нове	Задач	Tasks	Zadań	common	FlowBackup	підпис під числом
+stat_projects	нове	Проєктів	Projects	Projektów	common	FlowBackup	підпис під числом
+backup_restore_header	нове	Відновлення	Restore	Przywracanie	common	FlowBackup	
+backup_restore_needs_empty	нове	Відновлення можливе лише в порожнє сховище, а зараз у застосунку %1$s. Спершу видаліть поточні дані в налаштуваннях: застосунок перед цим збереже їх копію.	You can only restore into empty storage, and the app has %1$s now. First delete the current data in settings: the app will save a copy of it before that.	Przywracanie jest możliwe tylko do pustego magazynu, a teraz w aplikacji jest %1$s. Najpierw usuń bieżące dane w ustawieniach: aplikacja wcześniej zapisze ich kopię.	common	FlowBackup	%1$s — inbox_count; ADR-014
+backup_due_title	нове	one: Остання копія — %1$d день тому || few: Остання копія — %1$d дні тому || many: Остання копія — %1$d днів тому || other: Остання копія — %1$d дня тому	one: Last backup %1$d day ago || other: Last backup %1$d days ago	one: Ostatnia kopia %1$d dzień temu || few: Ostatnia kopia %1$d dni temu || many: Ostatnia kopia %1$d dni temu || other: Ostatnia kopia %1$d dnia temu	common	StateBackupDue	plurals; ADR-015
+backup_due_body	нове	Якщо база пошкодиться, зміни після %1$s не відновляться.	If the database gets damaged, changes after %1$s can't be recovered.	Jeśli baza się uszkodzi, zmian po %1$s nie da się odzyskać.	common	StateBackupDue	%1$s — дата в родовому: «26 листопада»
+restore_preview_title	нове	Перевірка копії	Checking backup	Sprawdzanie kopii	common	FlowRestorePreview	
+restore_preview_ok	нове	Файл цілий. Формат v%1$d, контрольна сума збігається, посилання між записами коректні.	The file is intact. Format v%1$d, checksum matches, links between records are valid.	Plik jest cały. Format v%1$d, suma kontrolna się zgadza, powiązania między wpisami są poprawne.	common	FlowRestorePreview	
+row_tasks	нове	Задачі	Tasks	Zadania	common	FlowRestorePreview, FlowImportPreview	рядок таблиці перевірки
+row_tasks_completed	нове	з них виконані	of them completed	w tym ukończone	common	FlowRestorePreview	
+row_projects	нове	Проєкти	Projects	Projekty	common	FlowRestorePreview, FlowImportPreview	
+row_sections	нове	Секції	Sections	Sekcje	common	FlowRestorePreview, FlowImportPreview	
+row_labels	нове	Мітки	Labels	Etykiety	common	FlowRestorePreview, FlowImportPreview	
+row_reminders	нове	Нагадування	Reminders	Przypomnienia	common	FlowRestorePreview	
+restore_preview_empty_store	нове	Сховище порожнє, тож нічого не перезапишеться. Звʼязок кожного запису з Todoist збережеться.	Storage is empty, so nothing will be overwritten. Each item's link to Todoist will be kept.	Magazyn jest pusty, więc nic nie zostanie nadpisane. Powiązanie każdego wpisu z Todoist zostanie zachowane.	common	FlowRestorePreview	ADR-030
+import_sections_labels_kept	нове	Секції й мітки збережено. У списках вони зʼявляться з наступним оновленням застосунку.	Sections and labels are saved. They will show up in lists in the next app update.	Sekcje i etykiety zostały zapisane. Pojawią się na listach w następnej aktualizacji aplikacji.	common	FlowRestorePreview, FlowImportPreview	ADR-030
+restore_confirm	нове	one: Відновити %1$d задачу || few: Відновити %1$d задачі || many: Відновити %1$d задач || other: Відновити %1$d задачі	one: Restore %1$d task || other: Restore %1$d tasks	one: Przywróć %1$d zadanie || few: Przywróć %1$d zadania || many: Przywróć %1$d zadań || other: Przywróć %1$d zadania	common	FlowRestorePreview	plurals
+restore_busy_title	нове	Відновлення копії	Restoring backup	Przywracanie kopii	common	FlowRestoreBusy	ADR-029
+restore_in_progress	нове	Відновлюю…	Restoring…	Przywracanie…	common	FlowRestoreBusy	ADR-029
+restore_progress	нове	Відновлено %1$d з %2$d задач	Restored %1$d of %2$d tasks	Przywrócono %1$d z %2$d zadań	common	FlowRestoreBusy	ADR-029
+restore_cancel_note	нове	Усе відновлюється однією дією: «Скасувати» лишає сховище порожнім, як до початку.	It all restores in one step: Cancel leaves the storage empty, as before.	Wszystko przywraca się w jednym kroku: „Anuluj” zostawia puste miejsce, jak na początku.	common	FlowRestoreBusy	ADR-029
+import_in_progress	нове	Переношу…	Importing…	Przenoszenie…	common		ADR-029
+import_progress	нове	Перенесено %1$d з %2$d задач	Imported %1$d of %2$d tasks	Przeniesiono %1$d z %2$d zadań	common		ADR-029
+restore_done_title	нове	Відновлено	Restored	Przywrócono	common	FlowRestoreDone	
+restore_done_summary	нове	%1$s у %2$s, %3$s знову заплановано.	%1$s in %2$s, %3$s scheduled again.	%1$s w %2$s, %3$s zaplanowano ponownie.	common	FlowRestoreDone	%1$s — inbox_count, %2$s — project_count_in, %3$s — reminder_count
+project_count_in	нове	one: %1$d проєкті || few: %1$d проєктах || many: %1$d проєктах || other: %1$d проєкту	one: %1$d project || other: %1$d projects	one: %1$d projekcie || few: %1$d projektach || many: %1$d projektach || other: %1$d projektu	common	FlowRestoreDone, FlowImportDone	plurals; місцевий відмінок «у 6 проєктах»
+reminder_count	нове	one: %1$d нагадування || few: %1$d нагадування || many: %1$d нагадувань || other: %1$d нагадування	one: %1$d reminder || other: %1$d reminders	one: %1$d przypomnienie || few: %1$d przypomnienia || many: %1$d przypomnień || other: %1$d przypomnienia	common	FlowRestoreDone	plurals
+restore_done_source	нове	Копія від %1$s	Backup from %1$s	Kopia z %1$s	common	FlowRestoreDone	на дошці «28 листоп.» — брати month_* («лист.»)
+restore_failed_title	нове	Відновлення не вдалося	Restore failed	Przywracanie nie powiodło się	common	StateImportReport	
+restore_failed_body	нове	Поточні задачі не змінено. Файл не пройшов перевірку, тому нічого з нього не імпортовано.	Your current tasks weren't changed. The file failed the check, so nothing was imported from it.	Bieżące zadania się nie zmieniły. Plik nie przeszedł kontroli, więc nic z niego nie zaimportowano.	common	StateImportReport	
+file_label	нове	Файл	File	Plik	common	StateImportReport	
+whats_wrong	нове	Що не так	What's wrong	Co jest nie tak	common	StateImportReport	
+file_size_kb	нове	%1$s · %2$d КБ	%1$s · %2$d KB	%1$s · %2$d KB	common	StateImportReport	імʼя файлу й розмір
+size_mb	нове	%1$d МБ	%1$d MB	%1$d MB	common	StateLowSpace	
+error_checksum	нове	Контрольна сума не збігається	Checksum doesn't match	Suma kontrolna się nie zgadza	common	StateImportReport	
+error_checksum_hint	нове	Файл міг пошкодитись під час копіювання.	The file may have been damaged while copying.	Plik mógł zostać uszkodzony podczas kopiowania.	common	StateImportReport	
+error_newer_version	нове	Файл з новішої версії застосунку	File from a newer app version	Plik z nowszej wersji aplikacji	common	StateImportReport	
+error_newer_version_hint	нове	Оновіть застосунок і спробуйте знову.	Update the app and try again.	Zaktualizuj aplikację i spróbuj ponownie.	common	StateImportReport	
+error_missing_project	нове	one: %1$d задача посилається на неіснуючий проєкт || few: %1$d задачі посилаються на неіснуючий проєкт || many: %1$d задач посилаються на неіснуючий проєкт || other: %1$d задачі посилаються на неіснуючий проєкт	one: %1$d task refers to a project that doesn't exist || other: %1$d tasks refer to a project that doesn't exist	one: %1$d zadanie odwołuje się do nieistniejącego projektu || few: %1$d zadania odwołują się do nieistniejącego projektu || many: %1$d zadań odwołuje się do nieistniejącego projektu || other: %1$d zadania odwołuje się do nieistniejącego projektu	common	StateImportReport	plurals
+error_rows	нове	Рядки %1$s, %2$s	Rows %1$s, %2$s	Wiersze %1$s, %2$s	common	StateImportReport	%2$s — поле й значення як у файлі: «project_id 4f1c…»
+save_report	нове	Зберегти звіт	Save report	Zapisz raport	common	StateImportReport	
+import_preview_title	нове	Перевірка файлу	Checking file	Sprawdzanie pliku	common	FlowImportPreview	ADR-015
+import_preview_ok	нове	Файл цілий. Перенесення з Todoist, формат v%1$d, контрольна сума збігається.	The file is intact. Todoist import, format v%1$d, checksum matches.	Plik jest cały. Przeniesienie z Todoist, format v%1$d, suma kontrolna się zgadza.	common	FlowImportPreview	ADR-015
+import_stays_header	нове	Лишаються в Todoist	Staying in Todoist	Zostają w Todoist	common	FlowImportPreview, FlowImportDone	заголовок групи до перенесення
+import_recurring_note	нове	Повторювані задачі. Застосунок ще не вміє повторів, тож їх перенесе окремий імпорт, без дублів. До того часу ведіть їх у Todoist.	Recurring tasks. The app can't repeat tasks yet, so a separate import will bring them over later, without duplicates. Until then, keep them in Todoist.	Zadania cykliczne. Aplikacja nie obsługuje jeszcze powtórzeń, więc przeniesie je osobny import, bez duplikatów. Do tego czasu prowadź je w Todoist.	common	FlowImportPreview	
+import_confirm	нове	one: Перенести %1$d задачу || few: Перенести %1$d задачі || many: Перенести %1$d задач || other: Перенести %1$d задачі	one: Import %1$d task || other: Import %1$d tasks	one: Przenieś %1$d zadanie || few: Przenieś %1$d zadania || many: Przenieś %1$d zadań || other: Przenieś %1$d zadania	common	FlowImportPreview	plurals
+import_done_title	нове	Задачі перенесено	Tasks imported	Zadania przeniesione	common	FlowImportDone	
+import_done_summary	нове	%1$s у %2$s. %3$s лишаються в Todoist.	%1$s in %2$s. %3$s stay in Todoist.	%1$s w %2$s. %3$s zostaje w Todoist.	common	FlowImportDone	%1$s — inbox_count, %2$s — project_count_in, %3$s — deferred_count
+import_done_source	нове	З Todoist, %1$s	From Todoist, %1$s	Z Todoist, %1$s	common	FlowImportDone	
+import_done_new_here	нове	Нові задачі відтепер записуйте тут	From now on, add new tasks here	Od teraz dodawaj nowe zadania tutaj	common	FlowImportDone	
+import_done_once_note	нове	Перенести з Todoist ще раз можна лише в порожнє сховище, тож задачі, додані туди після сьогодні, доведеться переписати вручну.	You can import from Todoist again only into empty storage, so tasks added there after today will have to be re-entered by hand.	Ponowne przeniesienie z Todoist jest możliwe tylko do pustego magazynu, więc zadania dodane tam po dzisiejszym dniu trzeba będzie przepisać ręcznie.	common	FlowImportDone	
+import_done_whats_left	нове	Що лишилося в Todoist	What's left in Todoist	Co zostało w Todoist	common	FlowImportDone	
+deferred_body	нове	Застосунок ще не вміє повторів, тому ці задачі не переносилися. Окремий імпорт додасть їх пізніше, без дублів, з тим самим звʼязком із Todoist. До того часу відмічайте їх у Todoist.	The app can't repeat tasks yet, so these tasks weren't brought over. A separate import will add them later, without duplicates and with the same link to Todoist. Until then, check them off in Todoist.	Aplikacja nie obsługuje jeszcze powtórzeń, więc tych zadań nie przeniesiono. Osobny import doda je później, bez duplikatów, z tym samym powiązaniem z Todoist. Do tego czasu odznaczaj je w Todoist.	common	FlowTodoistDeferred	ADR-015, ADR-022
+deferred_by_project	нове	За проєктами	By project	Według projektów	common	FlowTodoistDeferred	
+deferred_names_note	нове	Назви задач — у Todoist. Рядок «Ще в Todoist» зникне з «Огляду», коли всі повтори буде перенесено.	Task names are in Todoist. The “Still in Todoist” row will disappear from Browse once all recurring tasks are brought over.	Nazwy zadań są w Todoist. Wiersz „Nadal w Todoist” zniknie z Przeglądu, gdy wszystkie zadania cykliczne zostaną przeniesione.	common	FlowTodoistDeferred	
+# Помилки бази й місця
+db_error_eyebrow	нове	Задачі не відкриваються	Tasks won't open	Zadania się nie otwierają	common	StateDbError, StateDbCorrupt	
+database_unavailable	змінено	Базу даних не вдалося відкрити. Ваші задачі не змінено.	Couldn't open the database. Your tasks weren't changed.	Nie udało się otworzyć bazy. Twoje zadania się nie zmieniły.	common		ADR-028
+db_error_title	нове	Базу даних не вдалося відкрити	Couldn't open the database	Nie udało się otworzyć bazy danych	common	StateDbError	
+db_error_migration_body	нове	Оновлення бази перервала помилка запису, тож дані лишилися як були. Зазвичай допомагає ще одна спроба; якщо ні — перезапустіть телефон.	A write error interrupted the database update, so the data stayed as it was. Another try usually helps; if not, restart the phone.	Aktualizację bazy przerwał błąd zapisu, więc dane zostały bez zmian. Zwykle pomaga kolejna próba; jeśli nie — uruchom telefon ponownie.	common	StateDbError	
+technical_details	нове	Технічні деталі	Technical details	Szczegóły techniczne	common	StateDbError, StateDbCorrupt	ADR-028: сирий текст винятку лише тут
+copy_details	нове	Скопіювати деталі	Copy details	Kopiuj szczegóły	common	StateDbError	
+db_corrupt_title	нове	База даних пошкоджена	The database is damaged	Baza danych jest uszkodzona	common	StateDbCorrupt	ADR-008 C11
+db_corrupt_body	нове	Повтор не допоможе. Застосунок нічого в файлі не змінював, тож дані ще можна врятувати.	Trying again won't help. The app hasn't changed anything in the file, so the data can still be rescued.	Ponowna próba nie pomoże. Aplikacja niczego w pliku nie zmieniała, więc dane można jeszcze uratować.	common	StateDbCorrupt	
+db_corrupt_step_save	нове	Збережіть пошкоджений файл	Save the damaged file	Zapisz uszkodzony plik	common	StateDbCorrupt	ADR-012: кнопка під кожним кроком
+db_corrupt_step_save_body	нове	З цієї копії потім можна дістати задачі.	Tasks can be recovered from this copy later.	Z tej kopii można później odzyskać zadania.	common	StateDbCorrupt	
+save_file	нове	Зберегти файл	Save file	Zapisz plik	common	StateDbCorrupt	
+db_corrupt_step_restore	нове	Відновіть з резервної копії	Restore from a backup	Przywróć z kopii zapasowej	common	StateDbCorrupt	
+db_corrupt_step_restore_body	нове	У нову, чисту базу. Остання копія: %1$s, %2$s.	Into a new, clean database. Last backup: %1$s, %2$s.	Do nowej, czystej bazy. Ostatnia kopia: %1$s, %2$s.	common	StateDbCorrupt	%1$s — дата, %2$s — inbox_count
+restore_ellipsis	нове	Відновити…	Restore…	Przywróć…	common	StateDbCorrupt	
+low_space_eyebrow	нове	Оновлення бази зупинено	Database update paused	Aktualizacja bazy wstrzymana	common	StateLowSpace	
+low_space_title	нове	Бракує місця для оновлення бази	Not enough space to update the database	Za mało miejsca na aktualizację bazy	common	StateLowSpace	
+low_space_body	нове	Потрібно ще %1$s вільного місця, щоб безпечно оновити базу. Дані не змінено.	%1$s more free space is needed to update the database safely. Your data wasn't changed.	Potrzeba jeszcze %1$s wolnego miejsca, aby bezpiecznie zaktualizować bazę. Dane nie zostały zmienione.	common	StateLowSpace	%1$s — size_mb
+low_space_meter_a11y	нове	Вільно %1$s із потрібних %2$s	%1$s free of %2$s needed	Wolne %1$s z potrzebnych %2$s	common	StateLowSpace	
+low_space_free_now	нове	Вільно зараз	Free now	Wolne teraz	common	StateLowSpace	
+low_space_needed	нове	Потрібно для оновлення	Needed for the update	Potrzebne do aktualizacji	common	StateLowSpace	
+low_space_hint	нове	Звільніть місце в системних налаштуваннях і поверніться сюди.	Free up space in system settings and come back here.	Zwolnij miejsce w ustawieniach systemu i wróć tutaj.	common	StateLowSpace	
+# Нагадування (PR 7)
+exact_alarm_title	нове	Нагадування можуть запізнюватися	Reminders may be late	Przypomnienia mogą się spóźniać	common	ReminderNoExact	
+exact_alarm_hint	нове	Без доступу «Будильники й нагадування» Android може надсилати нагадування із запізненням до 10 хвилин.	Without “Alarms & reminders” access, Android may deliver reminders up to 10 minutes late.	Bez dostępu „Alarmy i przypomnienia” Android może wysyłać przypomnienia nawet 10 minut później.	common	ReminderNoExact	ADR-028
+exact_alarm_grant	нове	Надати доступ	Grant access	Przyznaj dostęp	common	ReminderNoExact	ADR-028
+notifications_off_title	нове	Сповіщення вимкнено	Notifications are off	Powiadomienia są wyłączone	common	ReminderNotifDenied	
+notifications_off_body	нове	Нагадування збережено, але телефон його не покаже. Увімкніть сповіщення для To-do в налаштуваннях системи.	The reminder is saved, but the phone won't show it. Turn on notifications for To-do in system settings.	Przypomnienie zapisano, ale telefon go nie pokaże. Włącz powiadomienia dla To-do w ustawieniach systemu.	common	ReminderNotifDenied	
+reminders_unavailable_web	нове	Нагадування недоступні у браузері	Reminders aren't available in the browser	Przypomnienia nie są dostępne w przeglądarce	common	ReminderWeb	§13.2
+reminder_unavailable_short	нове	Недоступні у браузері	Not available in the browser	Niedostępne w przeglądarce	common	ReminderWeb	
+reminder_on_phone	нове	%1$s прийде на телефон	%1$s will arrive on your phone	%1$s przyjdzie na telefon	common	ReminderWeb	
+notification_text	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	android	ReminderNotification	«Сьогодні 10:00 · Вхідні»
+notification_snooze_hour	нове	Відкласти на 1 год	Snooze 1 hour	Odłóż o 1 godz.	android	ReminderNotification	
+notification_tomorrow	нове	Завтра	Tomorrow	Jutro	android	ReminderNotification	переносить задачу
+notification_completed	нове	Виконано: %1$s	Completed: %1$s	Ukończono: %1$s	android	ReminderNotificationActed	ADR-029
+notification_snoozed	нове	Відкладено до %1$s: %2$s	Snoozed until %1$s: %2$s	Odłożono do %1$s: %2$s	android	ReminderNotificationActed	ADR-029
+notification_rescheduled	нове	Перенесено на завтра: %1$s	Moved to tomorrow: %1$s	Przeniesiono na jutro: %1$s	android	ReminderNotificationActed	ADR-029
+notification_channel_reminders	нове	Нагадування	Reminders	Przypomnienia	android		назва каналу сповіщень (системні налаштування)
+shortcut_new_task_short	нове	Нова задача	New task	Nowe zadanie	android	HomeShortcut	ADR-015: shortcuts.xml і віджет
+shortcut_new_task_long	нове	Нова задача	New task	Nowe zadanie	android	HomeShortcut	ADR-015
+# Web (PR 1; станів до старту Compose — у index.html)
+web_other_tab_eyebrow	нове	Одна вкладка за раз	One tab at a time	Jedna karta naraz	common	WebOtherTab	ADR-004
+web_other_tab_title	нове	Застосунок уже відкрито в іншій вкладці	The app is already open in another tab	Aplikacja jest już otwarta w innej karcie	common	WebOtherTab	
+web_other_tab_body	нове	Щоб зміни не розійшлися, працювати з задачами можна лише в одній вкладці браузера. Тут нічого не змінено.	To keep changes consistent, tasks can be edited in only one browser tab. Nothing was changed here.	Aby zmiany się nie rozjechały, z zadaniami można pracować tylko w jednej karcie przeglądarki. Tutaj nic nie zmieniono.	common	WebOtherTab	
+web_use_here	нове	Використати тут	Use here	Użyj tutaj	common	WebOtherTab	
+web_other_tab_hint	нове	Або закрийте цю вкладку й поверніться до тієї, де застосунок уже працює.	Or close this tab and go back to the one where the app is already running.	Albo zamknij tę kartę i wróć do tej, w której aplikacja już działa.	common	WebOtherTab	
+web_no_storage_eyebrow	нове	Приватне вікно	Private window	Okno prywatne	common	WebNoStorage	
+web_no_storage_title	нове	Сховище браузера недоступне в цьому режимі	Browser storage isn't available in this mode	Pamięć przeglądarki nie jest dostępna w tym trybie	common	WebNoStorage	
+web_no_storage_body	нове	Приватне вікно або налаштування браузера не дозволяють зберігати дані. Нічого не втрачено: у цьому вікні їх ще не було.	A private window or the browser settings don't allow saving data. Nothing is lost: there was no data in this window yet.	Okno prywatne lub ustawienia przeglądarki nie pozwalają zapisywać danych. Nic nie zginęło: w tym oknie jeszcze ich nie było.	common	WebNoStorage	
+web_no_storage_hint	нове	Відкрийте застосунок у звичайному вікні, щоб задачі зберігались між сеансами.	Open the app in a regular window so tasks are kept between sessions.	Otwórz aplikację w zwykłym oknie, aby zadania zostawały między sesjami.	common	WebNoStorage	
+web_no_storage_how	нове	Як відкрити у звичайному вікні	How to open in a regular window	Jak otworzyć w zwykłym oknie	common	WebNoStorage	
+web_persist_hint_title	нове	Браузер може очистити задачі, коли бракує місця	The browser may clear tasks when space runs low	Przeglądarka może usunąć zadania, gdy zabraknie miejsca	common	WebPersistHint	
+web_persist_hint_body	нове	Дозвольте зберігати постійно — і браузер не видалятиме їх сам.	Allow persistent storage and the browser won't delete them on its own.	Zezwól na trwałe przechowywanie, a przeglądarka nie usunie ich sama.	common	WebPersistHint	
+web_persist_allow	нове	Дозволити	Allow	Zezwól	common	WebPersistHint	
+web_not_now	нове	Не зараз	Not now	Nie teraz	common	WebPersistHint	
+web_persist_granted	нове	Збереження закріплено: браузер не видалятиме задачі	Storage is persistent: the browser won't delete tasks	Przechowywanie utrwalone: przeglądarka nie usunie zadań	common	WebPersistGranted	
+web_persist_denied_title	нове	Браузер не дозволив зберігати постійно	The browser didn't allow persistent storage	Przeglądarka nie zezwoliła na trwałe przechowywanie	common	WebPersistDenied	
+web_persist_denied_body	нове	Встановіть застосунок або регулярно робіть резервну копію. Більше не питатимемо.	Install the app or make a backup regularly. We won't ask again.	Zainstaluj aplikację albo regularnie rób kopię zapasową. Nie zapytamy ponownie.	common	WebPersistDenied	
+web_no_webgl_eyebrow	нове	Застосунок не запуститься	The app won't start	Aplikacja się nie uruchomi	web-html	WebNoWebGL	без WebGL 2 Compose не стартує — текст живе в index.html
+web_no_webgl_title	нове	Браузер не дає WebGL 2	The browser doesn't provide WebGL 2	Przeglądarka nie udostępnia WebGL 2	web-html	WebNoWebGL	
+web_no_webgl_body	нове	Застосунку потрібен WebGL 2, а цей браузер його зараз не дає. Увімкніть апаратне прискорення (або WebGL) у налаштуваннях браузера й перезавантажте сторінку.	The app needs WebGL 2, and this browser isn't providing it right now. Turn on hardware acceleration (or WebGL) in the browser settings and reload the page.	Aplikacja potrzebuje WebGL 2, a ta przeglądarka teraz go nie udostępnia. Włącz akcelerację sprzętową (lub WebGL) w ustawieniach przeglądarki i odśwież stronę.	web-html	WebNoWebGL	
+web_no_webgl_browser	нове	Ваш браузер: %1$s	Your browser: %1$s	Twoja przeglądarka: %1$s	web-html	WebNoWebGL	
+web_no_webgl_step1	нове	Відкрийте налаштування браузера → «Система»	Open the browser settings → “System”	Otwórz ustawienia przeglądarki → „System”	web-html	WebNoWebGL	назви пунктів — як у Chrome відповідної мови
+web_no_webgl_step2	нове	Увімкніть «Використовувати апаратне прискорення»	Turn on “Use graphics acceleration when available”	Włącz „Używaj akceleracji grafiki, gdy jest dostępna”	web-html	WebNoWebGL	перевірити підпис у Chrome uk/pl
+web_no_webgl_step3	нове	Перезапустіть браузер і відкрийте застосунок знову	Restart the browser and open the app again	Uruchom ponownie przeglądarkę i otwórz aplikację	web-html	WebNoWebGL	
+web_no_webgl_firefox	нове	Firefox: Налаштування → Загальні → Продуктивність, зніміть «Використовувати рекомендовані налаштування». Інші браузери — довідка браузера.	Firefox: Settings → General → Performance, clear “Use recommended performance settings”. Other browsers: see the browser's help.	Firefox: Ustawienia → Ogólne → Wydajność, odznacz „Używaj zalecanych ustawień wydajności”. Inne przeglądarki — pomoc przeglądarki.	web-html	WebNoWebGL	
+web_reload	нове	Перезавантажити сторінку	Reload page	Odśwież stronę	web-html	WebNoWebGL	
+web_title	змінено	To-do	To-do	To-do	web-html		ADR-028: <title> замість «Задачі»

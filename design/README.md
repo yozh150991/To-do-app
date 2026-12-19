@@ -13,6 +13,10 @@
 | `design/canvas/project/canvas.json` | Індекс канваса: розкладка артбордів і підписи рядів |
 | `design/canvas/project/*.dc.html` | 241 артборд, по одному файлу на екран |
 | `design/handoff/Theme.kt` | Палітра двох тем, шкала шрифтів, форми й розміри для Compose. У збірку не входить |
+| `design/handoff/README.md` | Handoff для коду: що з дизайну йде в кожен PR плану Ф1a, звідки брати значення, розбіжності, знайдені під час збирання. Починати перенесення звідси |
+| `design/handoff/BOARDS.md`, `design/handoff/screens/` | Усі артборди по PR плану Ф1a й еталонні PNG 76 артбордів Ф1a |
+| `design/handoff/icons/`, `design/handoff/fonts/` | XML-вектори Material Symbols (60 для Ф1a, 103 пізніші) і Geologica 600 для `composeResources` |
+| `design/handoff/strings/` | Каталог рядків en/uk/pl і згенеровані `strings.xml` (`design/tools/strings_xml.py`) |
 | `design/handoff/brand/` | Знак To-do для коду: шари адаптивного значка Android, значок сповіщення, favicon, SVG для Web і Desktop; таблиця «файл — куди» в `README.md` (ADR-033). У збірку не входить |
 | `design/README.md` | Цей файл |
 
@@ -802,6 +806,8 @@
 5. ~~Екрани пізніших фаз~~ Ескізи намальовано 17 грудня (розділ 3). Це напрям, а не готовий дизайн: перед кожною фазою їх треба перевірити проти тодішньої специфікації. Того ж дня домальовано календар дня, тижня й місяця, розгорнуту панель «Без дати», темну тему пізніших екранів, кошик і налаштування. Для міток у темній темі додано світлі відтінки (`#FFB68A`, `#C9B2FF`, `#6FD3DC`, `#B7CC6A`); з ADR-011 вони в `Theme.kt` як `ProjectColor`.
 
 Перенесення в код (окрема задача через `/task`, не в цій гілці):
+
+Зведено по PR плану Ф1a в [`design/handoff/README.md`](handoff/README.md) (19 грудня 2026 року); список нижче — та сама інформація за ADR.
 
 1. Покласти `Theme.kt` у `ui/src/commonMain/kotlin/io/github/yozh150991/todo/ui/` і видалити з `App.kt` `LightColors`, `DarkColors` і `AppTheme`.
 2. Перевести кольори пріоритету в `TaskRow.kt` і свайпів у `Swipe.kt` на `AppTheme.colors` та ролі теми (відповідність — у коментарі на початку `Theme.kt`).

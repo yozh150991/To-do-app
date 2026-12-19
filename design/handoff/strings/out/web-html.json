@@ -1,0 +1,52 @@
+{
+ "web_no_webgl_eyebrow": {
+  "en": "The app won't start",
+  "uk": "Застосунок не запуститься",
+  "pl": "Aplikacja się nie uruchomi"
+ },
+ "web_no_webgl_title": {
+  "en": "The browser doesn't provide WebGL 2",
+  "uk": "Браузер не дає WebGL 2",
+  "pl": "Przeglądarka nie udostępnia WebGL 2"
+ },
+ "web_no_webgl_body": {
+  "en": "The app needs WebGL 2, and this browser isn't providing it right now. Turn on hardware acceleration (or WebGL) in the browser settings and reload the page.",
+  "uk": "Застосунку потрібен WebGL 2, а цей браузер його зараз не дає. Увімкніть апаратне прискорення (або WebGL) у налаштуваннях браузера й перезавантажте сторінку.",
+  "pl": "Aplikacja potrzebuje WebGL 2, a ta przeglądarka teraz go nie udostępnia. Włącz akcelerację sprzętową (lub WebGL) w ustawieniach przeglądarki i odśwież stronę."
+ },
+ "web_no_webgl_browser": {
+  "en": "Your browser: %1$s",
+  "uk": "Ваш браузер: %1$s",
+  "pl": "Twoja przeglądarka: %1$s"
+ },
+ "web_no_webgl_step1": {
+  "en": "Open the browser settings → “System”",
+  "uk": "Відкрийте налаштування браузера → «Система»",
+  "pl": "Otwórz ustawienia przeglądarki → „System”"
+ },
+ "web_no_webgl_step2": {
+  "en": "Turn on “Use graphics acceleration when available”",
+  "uk": "Увімкніть «Використовувати апаратне прискорення»",
+  "pl": "Włącz „Używaj akceleracji grafiki, gdy jest dostępna”"
+ },
+ "web_no_webgl_step3": {
+  "en": "Restart the browser and open the app again",
+  "uk": "Перезапустіть браузер і відкрийте застосунок знову",
+  "pl": "Uruchom ponownie przeglądarkę i otwórz aplikację"
+ },
+ "web_no_webgl_firefox": {
+  "en": "Firefox: Settings → General → Performance, clear “Use recommended performance settings”. Other browsers: see the browser's help.",
+  "uk": "Firefox: Налаштування → Загальні → Продуктивність, зніміть «Використовувати рекомендовані налаштування». Інші браузери — довідка браузера.",
+  "pl": "Firefox: Ustawienia → Ogólne → Wydajność, odznacz „Używaj zalecanych ustawień wydajności”. Inne przeglądarki — pomoc przeglądarki."
+ },
+ "web_reload": {
+  "en": "Reload page",
+  "uk": "Перезавантажити сторінку",
+  "pl": "Odśwież stronę"
+ },
+ "web_title": {
+  "en": "To-do",
+  "uk": "To-do",
+  "pl": "To-do"
+ }
+}
