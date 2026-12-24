@@ -1,0 +1,83 @@
+key	status	uk	en	pl	where	boards	source
+# Ф6c · налаштування, приватність, історія, коментарі
+settings_group_general	нове	Загальне	General	Ogólne	common	F6cSettings	
+settings_language	нове	Мова	Language	Język	common	F6cSettings	
+settings_as_system	нове	Як у системі	System default	Jak w systemie	common	F6cSettings	
+settings_theme	нове	Тема	Theme	Motyw	common	F6cSettings	
+settings_start_screen	нове	Стартовий екран	Start screen	Ekran startowy	common	F6cSettings	
+settings_first_day_of_week	нове	Перший день тижня	First day of the week	Pierwszy dzień tygodnia	common	F6cSettings	
+settings_time_format	нове	Формат часу	Time format	Format godziny	common	F6cSettings	
+time_format_24h	нове	24 год	24-hour	24-godzinny	common	F6cSettings	
+time_format_12h	нове	12 год	12-hour	12-godzinny	common	F6cSettings	на дошці не показано, потрібне для вибору
+settings_upcoming_row	нове	«%1$s»	“%1$s”	„%1$s”	common	F6cSettings	назва вкладки в лапках (tab_upcoming)
+settings_upcoming_days	нове	показувати %1$d днів	show %1$d days	pokazuj %1$d dni	common	F6cSettings	значення 7/14/28 — усі в «many»/«other», тож без plurals
+settings_quick_add_summary	нове	розпізнавання, кнопки, проєкт	recognition, buttons, project	rozpoznawanie, przyciski, projekt	common	F6cSettings	
+settings_reminders_summary_full	нове	%1$s · дедлайн о %2$s	%1$s · deadline at %2$s	%1$s · termin ostateczny o %2$s	common	F6cSettings	
+settings_group_data_privacy	нове	Дані й приватність	Data and privacy	Dane i prywatność	common	F6cSettings	
+settings_privacy	нове	Приватність	Privacy	Prywatność	common	F6cSettings	
+settings_privacy_summary	нове	сповіщення й віджети на заблокованому екрані	notifications and widgets on the lock screen	powiadomienia i widżety na ekranie blokady	common	F6cSettings	
+backups_daily_encrypted	нове	щодня · шифрування увімкнено	daily · encryption on	codziennie · szyfrowanie włączone	common	F6cSettings	
+app_language_title	нове	Мова застосунку	App language	Język aplikacji	common	F6cLanguage	
+app_language_current	нове	зараз %1$s	currently %1$s	obecnie %1$s	common	F6cLanguage	назва мови з малої, у мові інтерфейсу
+language_name_uk	нове	українська	Ukrainian	ukraiński	common	F6cLanguage	назва мови в мові інтерфейсу; власна назва — «Українська» без перекладу
+language_name_en	нове	англійська	English	angielski	common	F6cLanguage	
+language_name_pl	нове	польська	Polish	polski	common	F6cLanguage	
+app_language_note	нове	Дати, дні тижня й слова у швидкому додаванні теж міняються. Задачі не перекладаються.	Dates, weekdays and Quick Add words change too. Tasks aren't translated.	Daty, dni tygodnia i słowa w szybkim dodawaniu też się zmieniają. Zadania nie są tłumaczone.	common	F6cLanguage	
+lock_notifications_title	нове	Сповіщення на заблокованому екрані	Notifications on the lock screen	Powiadomienia na ekranie blokady	android	F6cPrivacy	
+lock_show_task_name	нове	Показувати назву задачі	Show the task name	Pokazuj nazwę zadania	android	F6cPrivacy	
+lock_as_now	нове	як зараз	as now	jak teraz	android	F6cPrivacy	
+lock_only_generic	нове	Лише «Нагадування To-do»	Only “To-do reminder”	Tylko „Przypomnienie To-do”	android	F6cPrivacy	
+lock_only_generic_hint	нове	назва — після розблокування	the name after unlocking	nazwa — po odblokowaniu	android	F6cPrivacy	
+lock_hide	нове	Не показувати	Don't show	Nie pokazuj	android	F6cPrivacy	
+lock_hide_hint	нове	лише звук і значок	sound and icon only	tylko dźwięk i ikona	android	F6cPrivacy	
+notification_generic_title	нове	Нагадування To-do	To-do reminder	Przypomnienie To-do	android	F6cPrivacy	публічна версія сповіщення (VISIBILITY_PRIVATE)
+privacy_widgets	нове	Віджети	Widgets	Widżety	android	F6cPrivacy	
+privacy_hide_in_widgets	нове	Ховати задачі у віджетах	Hide tasks in widgets	Ukrywaj zadania w widżetach	android	F6cPrivacy	
+privacy_when_locked	нове	коли телефон заблоковано	when the phone is locked	gdy telefon jest zablokowany	android	F6cPrivacy	
+privacy_hide_recents	нове	Ховати вміст у списку програм	Hide content in recent apps	Ukrywaj treść na liście aplikacji	android	F6cPrivacy	
+privacy_hide_recents_hint	нове	порожній екран у перемиканні застосунків	blank screen in the app switcher	pusty ekran w przełączniku aplikacji	android	F6cPrivacy	
+privacy_pin_later	нове	PIN і біометрія — пізніше (Ф9).	PIN and biometrics: later (phase 9).	PIN i biometria — później (faza 9).	common	F6cPrivacy	прибрати, коли вийде Ф9
+backup_encryption_title	нове	Шифрування копій	Backup encryption	Szyfrowanie kopii	common	F6cBackupEncrypt	
+backup_encryption_body	нове	Нові копії шифруються паролем. Без нього копію не відкриє ніхто, і ви теж.	New backups are encrypted with a password. Without it nobody can open a backup, including you.	Nowe kopie są szyfrowane hasłem. Bez niego nikt nie otworzy kopii, także Ty.	common	F6cBackupEncrypt	
+password	нове	Пароль	Password	Hasło	common	F6cBackupEncrypt	
+password_min_length	нове	щонайменше %1$d символів	at least %1$d characters	co najmniej %1$d znaków	common	F6cBackupEncrypt	10 — завжди «many»/«other»
+password_repeat	нове	Ще раз	Again	Powtórz	common	F6cBackupEncrypt	
+backups_keep_count	нове	Скільки копій зберігати	How many backups to keep	Ile kopii przechowywać	common	F6cBackupEncrypt	
+password_hint_label	нове	Підказка до пароля	Password hint	Podpowiedź do hasła	common	F6cBackupEncrypt	
+password_hint_note	нове	необовʼязково, зберігається без шифрування	optional, stored unencrypted	opcjonalnie, przechowywana bez szyfrowania	common	F6cBackupEncrypt	
+password_not_stored	нове	Застосунок пароль не зберігає і не відновить. Запишіть його в менеджер паролів.	The app doesn't store the password and can't recover it. Save it in a password manager.	Aplikacja nie przechowuje hasła i go nie odzyska. Zapisz je w menedżerze haseł.	common	F6cBackupEncrypt	
+turn_on	нове	Увімкнути	Turn on	Włącz	common	F6cBackupEncrypt	
+show_password_a11y	нове	Показати пароль	Show password	Pokaż hasło	common	F6cBackupEncrypt	
+encrypted_backup_meta	нове	зашифрована копія · %1$s · %2$s	encrypted backup · %1$s · %2$s	zaszyfrowana kopia · %1$s · %2$s	common	F6cRestorePassword	розмір (Formatter) · дата
+backup_password	нове	Пароль копії	Backup password	Hasło kopii	common	F6cRestorePassword	
+wrong_password	нове	Пароль не підійшов. Дані на пристрої не змінено.	Wrong password. The data on the device hasn't changed.	Hasło nie pasuje. Dane na urządzeniu nie zostały zmienione.	common	F6cRestorePassword	
+password_hint_shown	нове	Підказка: «%1$s»	Hint: “%1$s”	Podpowiedź: „%1$s”	common	F6cRestorePassword	
+password_attempts_note	нове	Спроб не обмежено. Файл лише читається: неправильний пароль його не псує.	Attempts aren't limited. The file is only read, so a wrong password can't damage it.	Liczba prób nie jest ograniczona. Plik jest tylko odczytywany: błędne hasło go nie uszkodzi.	common	F6cRestorePassword	
+history	нове	Історія	History	Historia	common	F6cHistory	
+history_sync_overwrote	нове	Синхронізація перезаписала %1$s	Sync overwrote the %1$s	Synchronizacja nadpisała %1$s	common	F6cHistory	%1$s — поле в знахідному («дату»); на дошці «дату»
+history_was_became	нове	було %1$s → стало %2$s	was %1$s → now %2$s	było %1$s → jest %2$s	common	F6cHistory	
+keep	нове	Лишити	Keep	Zostaw	common	F6cHistory	
+history_priority_changed	нове	Пріоритет %1$s → %2$s	Priority %1$s → %2$s	Priorytet %1$s → %2$s	common	F6cHistory	
+history_on_this_phone	нове	на цьому телефоні	on this phone	na tym telefonie	common	F6cHistory	
+history_completion_undone	нове	Виконання відмінено	Completion undone	Cofnięto ukończenie	common	F6cHistory	
+history_completed	нове	Виконано	Completed	Ukończono	common	F6cHistory	
+history_renamed	нове	Перейменовано	Renamed	Zmieniono nazwę	common	F6cHistory	
+history_rename_detail	нове	«%1$s» → «%2$s»	“%1$s” → “%2$s”	„%1$s” → „%2$s”	common	F6cHistory	
+history_created	нове	Створено	Created	Utworzono	common	F6cHistory	
+history_created_in	нове	у «%1$s» · %2$s	in “%1$s” · %2$s	w „%1$s” · %2$s	common	F6cHistory	%2$s — джерело (history_source_quick_add)
+history_source_quick_add	нове	швидке додавання	Quick Add	szybkie dodawanie	common	F6cHistory	
+history_filter_a11y	нове	Показати лише…	Show only…	Pokaż tylko…	common	F6cHistory	
+comments_count	нове	Коментарі · %1$d	Comments · %1$d	Komentarze · %1$d	common	F6cComments	
+link_needs_confirm	нове	відкриється з підтвердженням	opens after confirmation	otworzy się po potwierdzeniu	common	F6cComments	на дошці — частина зразкового коментаря; у коді — підказка до посилання
+markdown_toolbar_hint	нове	**жирний** · _курсив_ · `код` · - список	**bold** · _italic_ · `code` · - list	**pogrubienie** · _kursywa_ · `kod` · - lista	common	F6cComments	
+send_comment_a11y	нове	Надіслати коментар	Send comment	Wyślij komentarz	common	F6cComments	
+description_tab_text	нове	Текст	Text	Tekst	common	F6cDescriptionEdit	
+description_tab_preview	нове	Перегляд	Preview	Podgląd	common	F6cDescriptionEdit	вкладка режиму; «Превʼю» (preview_a11y) — інше: попередній результат Швидкого додавання
+todoist_markup_note	нове	Із Todoist: «%1$s» — кольоровий текст, у нас його немає. Рядок лишиться як є, нічого не загубиться.	From Todoist: “%1$s” is coloured text, which the app doesn't have. The line stays as it is, nothing is lost.	Z Todoist: „%1$s” to kolorowy tekst, którego u nas nie ma. Wiersz zostanie bez zmian, nic nie zginie.	common	F6cDescriptionEdit	
+raw_text_note	нове	Редагується сирий текст: символи з імпорту не змінюються. «Перегляд» показує лише підтримане: жирний, курсив, списки, посилання, код.	You edit the raw text: imported characters don't change. “Preview” shows only what's supported: bold, italic, lists, links, code.	Edytujesz surowy tekst: znaki z importu się nie zmieniają. „Podgląd” pokazuje tylko obsługiwane elementy: pogrubienie, kursywę, listy, linki, kod.	common	F6cDescriptionEdit	
+item_count	нове	one: %1$d елемент || few: %1$d елементи || many: %1$d елементів || other: %1$d елемента	one: %1$d item || other: %1$d items	one: %1$d element || few: %1$d elementy || many: %1$d elementów || other: %1$d elementu	common	F6cTrashPreview	
+project_named	нове	Проєкт «%1$s»	Project “%1$s”	Projekt „%1$s”	common	F6cTrashPreview	
+deleted_when_contents	нове	видалено %1$s · %2$s	deleted %1$s · %2$s	usunięto %1$s · %2$s	common	F6cTrashPreview	
+trash_restore_whole	нове	Відновиться цілим: секції, задачі, мітки й нагадування. Остаточно кошик очищується, лише коли всі пристрої синхронізувались.	It's restored whole: sections, tasks, labels and reminders. The trash is emptied for good only after all devices have synced.	Zostanie przywrócony w całości: sekcje, zadania, etykiety i przypomnienia. Kosz jest ostatecznie opróżniany dopiero, gdy wszystkie urządzenia się zsynchronizują.	common	F6cTrashPreview	
+delete_forever_ellipsis	нове	Видалити назавжди…	Delete forever…	Usuń na zawsze…	common	F6cTrashPreview	
+project_contents_a11y	нове	Вміст проєкту	Project contents	Zawartość projektu	common	F6cTrashPreview	

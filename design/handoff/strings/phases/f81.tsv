@@ -1,0 +1,104 @@
+key	status	uk	en	pl	where	boards	source
+# Ф8.1 · підписки
+tab_subscriptions	нове	Підписки	Subscriptions	Subskrypcje	common	F81Subs	і заголовок екрана
+tab_subscriptions_short	нове	Підписки	Payments	Płatności	common	F81Pl200	ADR-027 п. 8: підпис, коли вкладок пʼять; на F81Pl200 «Skrzynka»/«Dziś» узгоджено з ADR-025
+tab_upcoming_short	нове	Майбутні	Upcoming	Wkrótce	common	F81Pl200	ADR-027 п. 8
+subs_active_count	нове	one: %1$d активна || few: %1$d активні || many: %1$d активних || other: %1$d активної	one: %1$d active || other: %1$d active	one: %1$d aktywna || few: %1$d aktywne || many: %1$d aktywnych || other: %1$d aktywnej	common	F81Subs	
+subs_due_in_month	нове	%1$s до сплати	Due in %1$s	Do zapłaty w %1$s	common	F81Subs	%1$s — місяць (uk «Грудень», називний; en/pl — місяць у потрібній формі)
+approx_amount	нове	≈ %1$s	≈ %1$s	≈ %1$s	common	F81Subs, F81SubsSummary	сума — NumberFormat валюти в локалі
+subs_currencies_rate	нове	one: %1$d валюта · курс НБП на %2$s || few: %1$d валюти · курс НБП на %2$s || many: %1$d валют · курс НБП на %2$s || other: %1$d валюти · курс НБП на %2$s	one: %1$d currency · NBP rate for %2$s || other: %1$d currencies · NBP rate for %2$s	one: %1$d waluta · kurs NBP z %2$s || few: %1$d waluty · kurs NBP z %2$s || many: %1$d walut · kurs NBP z %2$s || other: %1$d waluty · kurs NBP z %2$s	common	F81Subs	
+subs_average	нове	У середньому ≈ %1$s/міс · ≈ %2$s/рік	On average ≈ %1$s/mo · ≈ %2$s/yr	Średnio ≈ %1$s/mies. · ≈ %2$s/rok	common	F81Subs	
+subs_filter_all	нове	Усі	All	Wszystkie	common	F81Subs	
+sub_category_subscription	нове	Підписка	Subscription	Subskrypcja	common	F81SubForm	категорії: чіпи списку у множині (sub_category_*_plural)
+sub_category_insurance	нове	Страховка	Insurance	Ubezpieczenie	common	F81SubForm	
+sub_category_document	нове	Документ	Document	Dokument	common	F81SubForm	
+sub_category_finance	нове	Фінанси	Finance	Finanse	common	F81SubForm	
+sub_category_health	нове	Здоровʼя	Health	Zdrowie	common	F81SubForm	
+sub_category_pets	нове	Тварини	Pets	Zwierzęta	common	F81SubForm	
+sub_category_other	нове	Інше	Other	Inne	common	F81SubForm	
+sub_category_home	нове	Дім	Home	Dom	common	F81Subs	
+sub_category_car	нове	Авто	Car	Auto	common	F81Subs	
+sub_category_insurance_plural	нове	Страховки	Insurance	Ubezpieczenia	common	F81Subs	
+sub_category_document_plural	нове	Документи	Documents	Dokumenty	common	F81Subs	
+sub_category_subscription_plural	нове	Підписки	Subscriptions	Subskrypcje	common	F81SubsSummary	
+sub_due_relative	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	F81Subs	дата · відносно («завтра», «через 4 дні», «2 дні тому»)
+in_days	нове	one: через %1$d день || few: через %1$d дні || many: через %1$d днів || other: через %1$d дня	one: in %1$d day || other: in %1$d days	one: za %1$d dzień || few: za %1$d dni || many: za %1$d dni || other: za %1$d dnia	common	F81Subs	
+in_years	нове	one: через %1$d рік || few: через %1$d роки || many: через %1$d років || other: через %1$d року	one: in %1$d year || other: in %1$d years	one: za %1$d rok || few: za %1$d lata || many: za %1$d lat || other: za %1$d roku	common	F81Subs	
+days_ago	нове	one: %1$d день тому || few: %1$d дні тому || many: %1$d днів тому || other: %1$d дня тому	one: %1$d day ago || other: %1$d days ago	one: %1$d dzień temu || few: %1$d dni temu || many: %1$d dni temu || other: %1$d dnia temu	common	F81Subs	
+tomorrow_lower	нове	завтра	tomorrow	jutro	common	F81Subs	
+sub_repeat_yearly	нове	щороку	yearly	rocznie	common	F81Subs	
+sub_repeat_monthly	нове	щомісяця	monthly	miesięcznie	common	F81Subs	на F81Pl200 «49,00 zł miesięcznie»
+sub_repeat_once	нове	разово	one-off	jednorazowo	common	F81Subs	
+subs_next_7_days	нове	Найближчі 7 днів	Next 7 days	Najbliższe 7 dni	common	F81Subs	
+show_calendar_a11y	нове	Показати календар	Show calendar	Pokaż kalendarz	common	F81Subs	
+show_list_a11y	нове	Показати списком	Show as list	Pokaż jako listę	common	F81SubsCalendar	
+archive_a11y	нове	Архів	Archive	Archiwum	common	F81Subs	
+subs_total_a11y	нове	Підсумки за %1$s: приблизно %2$s у %3$s за курсом НБП. Відкрити розбивку за валютами	Totals for %1$s: about %2$s in %3$s at the NBP rate. Open the breakdown by currency	Podsumowanie za %1$s: około %2$s w %3$s według kursu NBP. Otwórz podział na waluty	common	F81Subs	%3$s — «чотирьох валютах»: currency_count_in
+currency_count_in	нове	one: %1$d валюті || few: %1$d валютах || many: %1$d валютах || other: %1$d валюти	one: %1$d currency || other: %1$d currencies	one: %1$d walucie || few: %1$d walutach || many: %1$d walutach || other: %1$d waluty	common	F81Subs	дошка пише словом («чотирьох») — у коді цифрою
+category_a11y	нове	Категорія	Category	Kategoria	common	F81Subs	
+sub_row_a11y	нове	%1$s, %2$s, %3$s, %4$s %5$s	%1$s, %2$s, %3$s, %4$s %5$s	%1$s, %2$s, %3$s, %4$s %5$s	common	F81Subs	назва, дата, відносно, сума, повтор
+overdue_a11y	нове	Прострочено	Overdue	Zaległa płatność	common	F81Subs	
+autopay_a11y	нове	Списується автоматично	Charged automatically	Pobierane automatycznie	common	F81Subs	
+add_subscription_a11y	нове	Додати підписку	Add subscription	Dodaj subskrypcję	common	F81Subs, F81Pl200	
+day_has_payments_a11y	нове	%1$s, є платежі	%1$s, has payments	%1$s, są płatności	common	F81SubsCalendar	
+subs_summary_title	нове	Підсумки	Totals	Podsumowanie	common	F81SubsSummary	
+subs_due_in_month_full	нове	До сплати в %1$s	Due in %1$s	Do zapłaty w %1$s	common	F81SubsSummary	%1$s — місяць у місцевому відмінку (uk «грудні»; pl «grudniu»)
+fx_rate	нове	1 %1$s = %2$s	1 %1$s = %2$s	1 %1$s = %2$s	common	F81SubsSummary	
+subs_avg_month	нове	У середньому на місяць	Average per month	Średnio miesięcznie	common	F81SubsSummary	
+subs_per_year	нове	На рік	Per year	Rocznie	common	F81SubsSummary	
+subs_by_category	нове	На місяць за категоріями	Per month by category	Miesięcznie według kategorii	common	F81SubsSummary	
+subs_own_currency_note	нове	Самі платежі зберігаються у своїй валюті.	The payments themselves are stored in their own currency.	Same płatności są przechowywane we własnej walucie.	common	F81SubsSummary	
+category_share_a11y	нове	one: %1$s: %2$d відсоток || few: %1$s: %2$d відсотки || many: %1$s: %2$d відсотків || other: %1$s: %2$d відсотка	one: %1$s: %2$d percent || other: %1$s: %2$d percent	one: %1$s: %2$d procent || few: %1$s: %2$d procent || many: %1$s: %2$d procent || other: %1$s: %2$d procenta	common	F81SubsSummary	
+sub_detail_meta	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	F81SubDetail	категорія · спосіб оплати
+sub_paid_manually	нове	сплачується вручну	paid manually	płatne ręcznie	common	F81SubDetail	
+sub_next_payment	нове	Наступний платіж	Next payment	Następna płatność	common	F81SubDetail	
+sub_mark_paid	нове	Оплачено	Paid	Zapłacono	common	F81SubDetail	кнопка
+sub_cost	нове	Вартість	Cost	Koszt	common	F81SubDetail	
+sub_per_month	нове	На місяць	Per month	Miesięcznie	common	F81SubDetail	
+sub_schedule	нове	Розклад	Schedule	Harmonogram	common	F81SubDetail	
+sub_monthly_on_day	нове	Щомісяця, %1$d числа	Monthly, on day %1$d	Co miesiąc, %1$d. dnia	common	F81SubDetail	
+sub_first_payment_on	нове	перший платіж %1$s	first payment %1$s	pierwsza płatność %1$s	common	F81SubDetail	
+next_label	нове	Далі	Next	Dalej	common	F81SubDetail	підпис рядка дат; кнопка «Далі» — next (Ф5a)
+sub_reminders_summary	нове	за 7 днів, за 1 день і в день платежу	7 days before, 1 day before and on the payment day	7 dni przed, 1 dzień przed i w dniu płatności	common	F81SubDetail, F81SubForm	на деталях додається « · 9:00»
+sub_autopay_mark	нове	позначати оплаченим без мене	mark as paid without me	oznaczaj jako zapłacone beze mnie	common	F81SubDetail	
+sub_payment_history	нове	Історія платежів	Payment history	Historia płatności	common	F81SubDetail	
+sub_price_rose	нове	ціна зросла з %1$s	price went up from %1$s	cena wzrosła z %1$s	common	F81SubDetail	
+sub_paid_by_hand	нове	оплачено вручну	paid manually	zapłacono ręcznie	common	F81SubDetail	
+note	нове	Нотатка	Note	Notatka	common	F81SubDetail	
+sub_menu_a11y	нове	Меню: в архів, видалити	Menu: archive, delete	Menu: archiwizuj, usuń	common	F81SubDetail	
+sub_new_title	нове	Нова підписка	New subscription	Nowa subskrypcja	common	F81SubForm	
+sub_amount_per_payment	нове	Сума за платіж	Amount per payment	Kwota za płatność	common	F81SubForm	
+sub_repeats	нове	Повторюється	Repeats	Powtarza się	common	F81SubForm	
+unit_month	нове	Місяць	Month	Miesiąc	common	F81SubForm	
+unit_year	нове	Рік	Year	Rok	common	F81SubForm	
+sub_one_off	нове	Разово	One-off	Jednorazowo	common	F81SubForm	
+sub_interval	нове	Інтервал	Interval	Interwał	common	F81SubForm	
+sub_every_month	нове	кожен місяць	every month	co miesiąc	common	F81SubForm	
+sub_first_payment	нове	Перший платіж	First payment	Pierwsza płatność	common	F81SubForm	
+close_without_saving_a11y	нове	Закрити без збереження	Close without saving	Zamknij bez zapisywania	common	F81SubForm	
+currency_a11y	нове	Валюта: %1$s	Currency: %1$s	Waluta: %1$s	common	F81SubForm	назва валюти — Currency.getDisplayName
+sub_paid_snackbar	нове	Оплачено: %1$s	Paid: %1$s	Zapłacono: %1$s	common	F81SubsPaid	
+subs_empty_badge	нове	поки порожньо	empty for now	na razie pusto	common	F81SubsEmpty	
+subs_empty_title	нове	Усе, що списується регулярно	Everything that's charged regularly	Wszystko, co pobierane jest regularnie	common	F81SubsEmpty	
+subs_empty_body	нове	Додайте платіж або термін, і тут буде видно, скільки це на місяць і на рік. Нагадування прийде за 7 днів, за день і в день платежу.	Add a payment or an expiry date and you'll see what it costs per month and per year. A reminder arrives 7 days before, a day before and on the payment day.	Dodaj płatność lub termin ważności, a zobaczysz tu, ile to kosztuje miesięcznie i rocznie. Przypomnienie przyjdzie 7 dni wcześniej, dzień wcześniej i w dniu płatności.	common	F81SubsEmpty	
+subs_empty_examples	нове	Що сюди додають	What goes here	Co się tu dodaje	common	F81SubsEmpty	
+subs_example_subscriptions_hint	нове	Netflix, Spotify, хмара	Netflix, Spotify, cloud storage	Netflix, Spotify, chmura	common	F81SubsEmpty	
+subs_example_insurance_hint	нове	OC, житло, подорожі	car, home, travel	OC, mieszkanie, podróże	common	F81SubsEmpty	
+subs_example_documents	нове	Документи з терміном	Documents that expire	Dokumenty z terminem ważności	common	F81SubsEmpty	
+subs_example_documents_hint	нове	паспорт, посвідчення водія	passport, driving licence	paszport, prawo jazdy	common	F81SubsEmpty	
+subs_example_bills	нове	Рахунки	Bills	Rachunki	common	F81SubsEmpty	
+subs_example_bills_hint	нове	інтернет, телефон	internet, phone	internet, telefon	common	F81SubsEmpty	
+settings_tab	нове	Вкладка	Tab	Karta	common	F81SubsSettings	
+settings_subs_tab	нове	Вкладка «%1$s» внизу	“%1$s” tab at the bottom	Karta „%1$s” na dole	common	F81SubsSettings	
+settings_subs_tab_off_hint	нове	Вимкнена: чотири вкладки, а підписки в «%1$s». Нагадування приходять так само	Off: four tabs, and subscriptions are in “%1$s”. Reminders arrive the same way	Wyłączona: cztery karty, a subskrypcje w „%1$s”. Przypomnienia przychodzą tak samo	common	F81SubsSettings	%1$s — tab_browse
+settings_currency	нове	Валюта	Currency	Waluta	common	F81SubsSettings	
+settings_main_currency	нове	Основна валюта	Main currency	Waluta główna	common	F81SubsSettings	
+settings_main_currency_value	нове	%1$s (%2$s): у ній рахуються підсумки	%1$s (%2$s): totals are calculated in it	%1$s (%2$s): w niej liczone są podsumowania	common	F81SubsSettings	
+settings_rate	нове	Курс	Exchange rate	Kurs	common	F81SubsSettings	
+settings_rate_value	нове	НБП, таблиця A, на %1$s. Оновлено %2$s	NBP, table A, for %1$s. Updated %2$s	NBP, tabela A, z %1$s. Zaktualizowano %2$s	common	F81SubsSettings	
+settings_reminder_time	нове	Час нагадувань	Reminder time	Godzina przypomnień	common	F81SubsSettings	
+settings_reminder_time_all	нове	%1$s, для всіх підписок	%1$s, for all subscriptions	%1$s, dla wszystkich subskrypcji	common	F81SubsSettings	
+settings_for_new_subs	нове	Для нових підписок	For new subscriptions	Dla nowych subskrypcji	common	F81SubsSettings	
+settings_rate_note	нове	Курс завантажується раз на день із api.nbp.pl. Застосунок нічого туди не надсилає.	The rate is downloaded once a day from api.nbp.pl. The app sends nothing there.	Kurs jest pobierany raz dziennie z api.nbp.pl. Aplikacja niczego tam nie wysyła.	common	F81SubsSettings	
+subs_no_rate	нове	Курсу ще немає, тому валюти не додано. Він завантажиться, коли буде мережа.	There's no exchange rate yet, so currencies aren't added up. It will download when there's a network.	Kursu jeszcze nie ma, więc waluty nie zostały zsumowane. Pobierze się, gdy będzie sieć.	common	F81SubsNoRate	
+subs_total_no_rate_a11y	нове	Підсумки за %1$s: %2$s. Курсу ще немає. Відкрити розбивку	Totals for %1$s: %2$s. No exchange rate yet. Open the breakdown	Podsumowanie za %1$s: %2$s. Kursu jeszcze nie ma. Otwórz podział	common	F81SubsNoRate	%2$s — суми через кому

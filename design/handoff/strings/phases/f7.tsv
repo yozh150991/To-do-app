@@ -1,0 +1,36 @@
+key	status	uk	en	pl	where	boards	source
+# Ф7 · Web
+web_page_title	нове	%1$s — To-do	%1$s — To-do	%1$s — To-do	web-html	F7WebDesktop	document.title: назва екрана — To-do
+priority_short_1	нове	p1	p1	p1	common	F7WebDesktop	сегменти пріоритету на широкому екрані; не перекладається
+reminder_field_a11y	нове	Нагадування: о %1$s, %2$s. Змінити	Reminder: at %1$s, %2$s. Change	Przypomnienie: o %1$s, %2$s. Zmień	common	F7WebDesktop	
+sync_status_a11y	нове	Синхронізація: %1$s	Sync: %1$s	Synchronizacja: %1$s	common	F7WebDesktop, F7WebOffline	
+new_task_shortcut_a11y	нове	Нова задача (Q)	New task (Q)	Nowe zadanie (Q)	web-html	F7WebDesktop	можна зібрати з with_shortcut + new_task_action
+shortcuts_title	нове	Клавіші	Keyboard shortcuts	Skróty klawiszowe	common	F7WebShortcuts	
+shortcut_search	нове	Пошук	Search	Szukaj	common	F7WebShortcuts	
+shortcut_move_in_list	нове	Рух по списку	Move through the list	Poruszanie się po liście	common	F7WebShortcuts	
+shortcut_open_details	нове	Відкрити деталі	Open details	Otwórz szczegóły	common	F7WebShortcuts	
+shortcut_close	нове	Закрити деталі чи діалог	Close details or dialog	Zamknij szczegóły lub okno dialogowe	common	F7WebShortcuts	
+shortcut_complete	нове	Виконати вибрану задачу	Complete the selected task	Ukończ wybrane zadanie	common	F7WebShortcuts	
+key_space	нове	Пробіл	Space	Spacja	common	F7WebShortcuts	решта клавіш (Q, Enter, Esc, Alt, Ctrl, Del) не перекладаються
+shortcut_move_up_down	нове	Перемістити вгору / вниз	Move up / down	Przenieś w górę / w dół	common	F7WebShortcuts	
+shortcut_go_today	нове	До «%1$s»	Go to “%1$s”	Przejdź do „%1$s”	common	F7WebShortcuts	%1$s — назва вкладки
+shortcut_then	нове	потім	then	potem	common	F7WebShortcuts	
+shortcut_help	нове	Ця довідка	This help	Ta pomoc	common	F7WebShortcuts	
+shortcuts_note	нове	На macOS замість Ctrl — Cmd. Літерні клавіші не діють, коли курсор у полі вводу.	On macOS use Cmd instead of Ctrl. Letter keys don't work while the cursor is in a text field.	Na macOS zamiast Ctrl — Cmd. Klawisze literowe nie działają, gdy kursor jest w polu tekstowym.	common	F7WebShortcuts	
+schedule_ellipsis	нове	Запланувати…	Schedule…	Zaplanuj…	common	F7WebContextMenu	
+priority_ellipsis	нове	Пріоритет…	Priority…	Priorytet…	common	F7WebContextMenu	
+move_to_project_ellipsis	нове	Перемістити в проєкт…	Move to project…	Przenieś do projektu…	common	F7WebContextMenu	
+copy_link	нове	Копіювати посилання	Copy link	Kopiuj link	common	F7WebContextMenu	
+task_actions_a11y	нове	Дії із задачею	Task actions	Działania dla zadania	common	F7WebContextMenu	
+web_offline_banner	нове	one: Немає мережі. Працюйте далі — %1$d зміну збережено в цьому браузері й піде, щойно мережа зʼявиться. || few: Немає мережі. Працюйте далі — %1$d зміни збережено в цьому браузері й підуть, щойно мережа зʼявиться. || many: Немає мережі. Працюйте далі — %1$d змін збережено в цьому браузері й підуть, щойно мережа зʼявиться. || other: Немає мережі. Працюйте далі — %1$d зміни збережено в цьому браузері й підуть, щойно мережа зʼявиться.	one: No network. Keep working: %1$d change is saved in this browser and will be sent once you're online. || other: No network. Keep working: %1$d changes are saved in this browser and will be sent once you're online.	one: Brak sieci. Pracuj dalej — %1$d zmiana jest zapisana w tej przeglądarce i zostanie wysłana, gdy sieć wróci. || few: Brak sieci. Pracuj dalej — %1$d zmiany są zapisane w tej przeglądarce i zostaną wysłane, gdy sieć wróci. || many: Brak sieci. Pracuj dalej — %1$d zmian jest zapisanych w tej przeglądarce i zostaną wysłane, gdy sieć wróci. || other: Brak sieci. Pracuj dalej — %1$d zmiany zapisano w tej przeglądarce; zostaną wysłane, gdy sieć wróci.	common	F7WebOffline	
+changes_waiting	нове	one: %1$d зміна чекає || few: %1$d зміни чекають || many: %1$d змін чекають || other: %1$d зміни чекають	one: %1$d change waiting || other: %1$d changes waiting	one: %1$d zmiana czeka || few: %1$d zmiany czekają || many: %1$d zmian czeka || other: %1$d zmiany czeka	common	F7WebOffline	
+web_sign_in_title	нове	Ваші задачі з телефона	Your tasks from your phone	Twoje zadania z telefonu	common	F7WebSignIn	
+web_sign_in_body	нове	Увійдіть тим самим акаунтом, що й на телефоні. Задачі завантажаться в цей браузер і далі працюватимуть і без мережі.	Sign in with the same account as on your phone. Your tasks will load into this browser and keep working offline too.	Zaloguj się tym samym kontem co na telefonie. Zadania pobiorą się do tej przeglądarki i będą działać także bez sieci.	common	F7WebSignIn	
+web_try_without_sign_in	нове	Спробувати без входу	Try without signing in	Wypróbuj bez logowania	common	F7WebSignIn	
+web_local_only_note	нове	Задачі житимуть лише в цьому браузері. Увійти й обʼєднати їх з акаунтом можна пізніше.	Tasks will live only in this browser. You can sign in and combine them with your account later.	Zadania będą tylko w tej przeglądarce. Zalogować się i połączyć je z kontem możesz później.	common	F7WebSignIn	
+web_storage_empty	нове	Сховище браузера порожнє	Browser storage is empty	Pamięć przeglądarki jest pusta	common	F7WebCleared	
+web_storage_cleared_title	нове	Браузер очистив дані сайту	The browser cleared the site's data	Przeglądarka wyczyściła dane strony	common	F7WebCleared	
+web_storage_cleared_body	нове	Причина: очищена історія або брак місця в браузері. Акаунт той самий: задачі є в хмарі, станом на %1$s.	Cause: cleared history or not enough space in the browser. The account is the same: your tasks are in the cloud as of %1$s.	Przyczyna: wyczyszczona historia lub brak miejsca w przeglądarce. Konto jest to samo: zadania są w chmurze, stan na %1$s.	common	F7WebCleared	
+web_storage_lost_changes	нове	Зміни, зроблені тут без мережі після %1$s, не збереглися.	Changes made here offline after %1$s weren't saved.	Zmiany wprowadzone tu bez sieci po %1$s nie zostały zapisane.	common	F7WebCleared	
+load_from_cloud	нове	Завантажити з хмари	Load from the cloud	Pobierz z chmury	common	F7WebCleared	
+how_to_avoid	нове	Як цього уникнути	How to avoid this	Jak tego uniknąć	common	F7WebCleared	

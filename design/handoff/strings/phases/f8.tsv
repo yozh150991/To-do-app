@@ -1,0 +1,26 @@
+key	status	uk	en	pl	where	boards	source
+# Ф8 · Desktop
+browse_sync	нове	Синхронізація	Sync	Synchronizacja	common	BrowseFinal	рядок «Огляду»; решта рядків — Ф5.1 (F51Browse)
+global_quick_add_hint	нове	%1$s з будь-якої програми · Enter — додати й закрити · Esc — закрити	%1$s from any app · Enter to add and close · Esc to close	%1$s z dowolnego programu · Enter — dodaj i zamknij · Esc — zamknij	common	F8GlobalQuickAdd	%1$s — поєднання клавіш (на Windows/Linux «Ctrl+Alt+Пробіл», key_space з Ф7)
+tray_today_count	нове	%1$s · %2$d	%1$s · %2$d	%1$s · %2$d	common	F8Tray	назва вкладки · кількість
+tray_open_app	нове	Відкрити To-do	Open To-do	Otwórz To-do	common	F8Tray	
+tray_quit	нове	Вийти	Quit	Zakończ	common	F8Tray	
+tray_quit_hint	нове	нагадування на цьому ПК не прийдуть	reminders won't arrive on this PC	przypomnienia nie dotrą na ten komputer	common	F8Tray	
+tray_a11y	нове	To-do у треї	To-do in the system tray	To-do w zasobniku systemowym	common	F8Tray	
+settings_this_computer	нове	Цей компʼютер	This computer	Ten komputer	common	F8Settings	
+settings_global_quick_add	нове	Швидке додавання з будь-якої програми	Quick Add from any app	Szybkie dodawanie z dowolnego programu	common	F8Settings	
+hotkey_taken	нове	%1$s уже зайнята іншою програмою — виберіть інше поєднання	%1$s is already used by another app; choose a different combination	%1$s jest już zajęty przez inny program — wybierz inną kombinację	common	F8Settings	
+change	нове	Змінити	Change	Zmień	common	F8Settings, F81SubDetail	
+settings_autostart_desktop	нове	Запускати разом із %1$s	Start with %1$s	Uruchamiaj razem z %1$s	common	F8Settings	%1$s — Windows / macOS / Linux
+settings_autostart_minimized	нове	згорнутим у трей	minimised to the tray	zminimalizowany do zasobnika	common	F8Settings	
+settings_close_button	нове	Кнопка × вікна	Window × button	Przycisk × okna	common	F8Settings	
+settings_close_button_hint	нове	згортає в трей; вийти — з меню трею	minimises to the tray; quit from the tray menu	minimalizuje do zasobnika; zakończ z menu zasobnika	common	F8Settings	
+minimize	нове	Згорнути	Minimise	Minimalizuj	common	F8Settings	значення перемикача; «Згорнути» (collapse, Ф6b) — інший ключ
+settings_where_reminders	нове	Де показувати нагадування	Where to show reminders	Gdzie pokazywać przypomnienia	common	F8Settings	
+this_pc	нове	Цей ПК	This PC	Ten komputer	common	F8Settings	
+this_pc_hint	нове	коли ПК увімкнено й ви за ним	when the PC is on and you're at it	gdy komputer jest włączony i przy nim jesteś	common	F8Settings	
+device_phone_last_online	нове	телефон · останній раз онлайн %1$s	phone · last online %1$s	telefon · ostatnio online %1$s	common	F8Settings	
+device_spare_offline	нове	one: запасний телефон · %1$d день офлайн || few: запасний телефон · %1$d дні офлайн || many: запасний телефон · %1$d днів офлайн || other: запасний телефон · %1$d дня офлайн	one: spare phone · offline for %1$d day || other: spare phone · offline for %1$d days	one: zapasowy telefon · offline od %1$d dnia || few: zapasowy telefon · offline od %1$d dni || many: zapasowy telefon · offline od %1$d dni || other: zapasowy telefon · offline od %1$d dnia	common	F8Settings	«запасний» — з налаштувань пристрою; без нього — «телефон · …»
+reminders_each_device_note	нове	Одне нагадування може прийти на кожен увімкнений пристрій. Виконання на одному прибирає його з інших після синхронізації.	One reminder can arrive on every device that's on. Completing it on one removes it from the others after syncing.	Jedno przypomnienie może dotrzeć na każde włączone urządzenie. Ukończenie na jednym usuwa je z pozostałych po synchronizacji.	common	F8Settings	
+desktop_sign_in_body	нове	Увійдіть тим самим акаунтом, що й на телефоні. Задачі збережуться на цьому компʼютері й працюватимуть без мережі.	Sign in with the same account as on your phone. Your tasks will be stored on this computer and work offline.	Zaloguj się tym samym kontem co na telefonie. Zadania zapiszą się na tym komputerze i będą działać bez sieci.	common	F8FirstRun	заголовок і кнопки — з Ф7 (web_sign_in_title, web_try_without_sign_in)
+desktop_local_only_note	нове	Задачі житимуть лише на цьому компʼютері. Увійти можна пізніше в налаштуваннях.	Tasks will live only on this computer. You can sign in later in settings.	Zadania będą tylko na tym komputerze. Zalogować się możesz później w ustawieniach.	common	F8FirstRun	

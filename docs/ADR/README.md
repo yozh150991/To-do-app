@@ -35,6 +35,7 @@
 | [ADR-031](ADR-031-design-council-seventh-review.md) | Сьомий огляд «Ради дизайнерів»: без проєкту під підзадачами в деталях, «+» у заголовку кожного дня «Майбутніх» | Accepted | Ф1a (перенесення) | `docs/UX_SPEC.md` §3 («Майбутні»); змінює правило плюса лише в порожньому дні (`design/README.md` §5 п. 9) |
 | [ADR-032](ADR-032-line-breaks-typography.md) | Переноси рядків: рівні рядки заголовків (`LineBreak.Heading`), нерозривний пробіл після коротких слів у рядках uk і pl | Accepted | Ф1a (перенесення) | `docs/UX_SPEC.md` §9 (типографіка); `design/README.md` §5 п. 25 |
 | [ADR-033](ADR-033-app-icon-brand-mark.md) | Знак застосунку: чекбокс, лайм на ялиці; адаптивний значок, значок сповіщення, заставка, favicon, значок Desktop | Accepted | Ф1a (перенесення), Ф7, Ф8 | `docs/UX_SPEC.md` §9; `design/README.md` §5 п. 26; `design/handoff/brand/` |
+| [ADR-034](ADR-034-polish-strings-review.md) | Вичитка польських рядків Ф1a–Ф9: «Godzina zadania» замість «Termin», «Zaległe» замість «Po terminie», «Wbudowane» для готових фільтрів, назви вкладок у лапках, кількість після двокрапки | Accepted | Ф1a (перенесення), усі наступні фази | `design/README.md` §5 п. 24 (доповнює словник ADR-028); уточнює ADR-027 п. 8 і pl-рядок `restore_cancel_note` з ADR-029 |
 | [ADR-004](ADR-004-web-storage.md) | Web: Room 3 + SQLite WASM на OPFS (`opfs-sahpool`) у власному worker, без COOP/COEP, одна вкладка | Accepted | Ф0, Ф7 | §3.3.1 (Web-рядки, пункти 1–4 про worker, COOP/COEP і хостинг), §14 «COOP/COEP і headers», ADR-001 п. 3 (FTS5 у WASM) |
 
 ## Правила

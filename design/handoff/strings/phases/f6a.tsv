@@ -1,0 +1,87 @@
+key	status	uk	en	pl	where	boards	source
+# Ф6a · фільтри й шаблони
+filters_mine	нове	Мої	Mine	Moje	common	F6aFilters	
+filters_builtin	нове	Готові	Built-in	Wbudowane	common	F6aFilters	
+filter_builtin_no_date	нове	Без дати	No date	Bez daty	common	F6aFilters, F6aSmartView	запит під назвою — мова запитів, не перекладається («no date»)
+filter_builtin_this_week	нове	Цей тиждень	This week	Ten tydzień	common	F6aFilters	
+filter_builtin_overdue	нове	Прострочені	Overdue	Zaległe	common	F6aFilters, F6aSmartView	
+filter_builtin_upcoming_deadlines	нове	Майбутні дедлайни	Upcoming deadlines	Nadchodzące terminy ostateczne	common	F6aFilters	
+filters_needs_review	нове	Потребує перевірки	Needs review	Wymaga sprawdzenia	common	F6aFilters	
+filter_from_todoist_no_match	нове	з Todoist · одна умова без відповідника	from Todoist · one condition has no equivalent	z Todoist · jeden warunek bez odpowiednika	common	F6aFilters	
+filter_from_todoist_unparsed	нове	з Todoist · «%1$s» не розібрано	from Todoist · “%1$s” not parsed	z Todoist · nie rozpoznano „%1$s”	common	F6aFilters	
+new_filter_a11y	нове	Новий фільтр	New filter	Nowy filtr	common	F6aFilters	
+filter_title	нове	Фільтр «%1$s»	“%1$s” filter	Filtr „%1$s”	common	F6aBuilder	
+save	нове	Зберегти	Save	Zapisz	common	F6aBuilder	
+filter_tab_builder	нове	Конструктор	Builder	Kreator	common	F6aBuilder	
+filter_tab_text	нове	Текст	Text	Tekst	common	F6aBuilder	
+field_scheduled_date	нове	Запланована дата	Scheduled date	Zaplanowana data	common	F6aBuilder, F6aFieldPicker	поруч назва в мові запитів: «· date»
+field_with_token	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	F6aBuilder	назва поля · слово мови запитів
+cond_in_past	нове	у минулому	in the past	w przeszłości	common	F6aBuilder	
+add_condition	нове	Умова	Condition	Warunek	common	F6aBuilder	кнопка «+ Умова»
+cond_all	нове	усі умови (І)	all conditions (AND)	wszystkie warunki (I)	common	F6aBuilder	
+cond_any	нове	будь-яка (АБО)	any (OR)	dowolny (LUB)	common	F6aBuilder	
+field_due	нове	Термін	Due	Data lub termin ostateczny	common	F6aBuilder, F6aFieldPicker	
+cond_next_7_days	нове	наступні 7 днів	next 7 days	następne 7 dni	common	F6aBuilder	
+cond_none	нове	немає	none	brak	common	F6aBuilder	
+cond_not	нове	НЕ	NOT	NIE	common	F6aBuilder	
+add_group	нове	Група	Group	Grupa	common	F6aBuilder	кнопка «+ Група»
+filter_group_a11y	нове	Група «%1$s»	Group “%1$s”	Grupa „%1$s”	common	F6aBuilder	
+move_group_a11y	нове	Перемістити групу «%1$s»	Move group “%1$s”	Przenieś grupę „%1$s”	common	F6aBuilder	
+group_actions_a11y	нове	Дії з групою «%1$s»	Actions for group “%1$s”	Działania dla grupy „%1$s”	common	F6aBuilder	
+condition_actions_a11y	нове	Дії з умовою «%1$s»	Actions for condition “%1$s”	Działania dla warunku „%1$s”	common	F6aBuilder	
+combine_conditions_a11y	нове	Як поєднати умови	How to combine conditions	Jak łączyć warunki	common	F6aBuilder	
+field_scheduled_date_hint	нове	date — лише дата задачі; дедлайн не враховується	date: only the task's date; the deadline isn't counted	date — tylko data zadania; termin ostateczny nie jest brany pod uwagę	common	F6aFieldPicker	
+field_deadline_hint	нове	deadline — лише дедлайн	deadline: the deadline only	deadline — tylko termin ostateczny	common	F6aFieldPicker	
+field_due_hint	нове	due — запланована дата, а якщо її немає — дедлайн, як у Todoist	due: the scheduled date, or the deadline if there isn't one, as in Todoist	due — zaplanowana data, a jeśli jej nie ma — termin ostateczny, jak w Todoist	common	F6aFieldPicker	
+field_priority_hint	нове	p1–p4	p1–p4	p1–p4	common	F6aFieldPicker	
+field_project_or_section	нове	Проєкт або секція	Project or section	Projekt lub sekcja	common	F6aFieldPicker	
+field_project_or_section_hint	нове	#Проєкт, /Секція	#Project, /Section	#Projekt, /Sekcja	common	F6aFieldPicker	
+field_label	нове	Мітка	Label	Etykieta	common	F6aFieldPicker	
+field_label_hint	нове	%мітка або @мітка	%label or @label	%etykieta lub @etykieta	common	F6aFieldPicker	«%» у рядку — без формату (formatted="false")
+field_recurring	нове	Повторювана	Recurring	Cykliczne	common	F6aFieldPicker	
+field_yes_no	нове	так / ні	yes / no	tak / nie	common	F6aFieldPicker	
+field_has_time	нове	Має час	Has a time	Ma godzinę	common	F6aFieldPicker	
+field_group_parens	нове	Група умов у дужках	Group of conditions in brackets	Grupa warunków w nawiasach	common	F6aFieldPicker	
+query	нове	Запит	Query	Zapytanie	common	F6aQuery	
+query_parsed_as	нове	Як прочитано	How it was read	Jak odczytano	common	F6aQuery	
+query_group_n	нове	Група %1$d · %2$s	Group %1$d · %2$s	Grupa %1$d · %2$s	common	F6aQuery	
+query_explain_overdue	нове	запланована дата в минулому	scheduled date in the past	zaplanowana data w przeszłości	common	F6aQuery	пояснення будуються з частин; ці три — з дошки
+query_explain_p1_next7	нове	пріоритет %1$d і термін у найближчі %2$d днів	priority %1$d and due in the next %2$d days	priorytet %1$d i data lub termin ostateczny w najbliższych %2$d dniach	common	F6aQuery	
+query_explain_no_date_except	нове	без дати, крім проєкту «%1$s»	no date, except project “%1$s”	bez daty, oprócz projektu „%1$s”	common	F6aQuery	
+query_first_group_only	нове	Задача лише в першій групі	Task in the first group only	Zadanie tylko w pierwszej grupie	common	F6aQuery	
+query_first_group_only_hint	нове	інакше одна задача може бути в кількох	otherwise one task can be in several	w przeciwnym razie jedno zadanie może być w kilku	common	F6aQuery	
+query_parse_a11y	нове	Розбір запиту	Query breakdown	Analiza zapytania	common	F6aQuery	
+query_unsupported	нове	«%1$s» не підтримується	“%1$s” isn't supported	„%1$s” nie jest obsługiwane	common	F6aQueryError	
+query_unsupported_assigned	нове	Спільних проєктів у застосунку немає. Приберіть умову — тоді фільтр покаже всі %1$s.	The app has no shared projects. Remove the condition and the filter will show all %1$s.	W aplikacji nie ma wspólnych projektów. Usuń warunek — wtedy filtr pokaże wszystkie %1$s.	common	F6aQueryError	%1$s — решта запиту («p1»)
+remove_condition	нове	Прибрати умову	Remove condition	Usuń warunek	common	F6aQueryError	
+whats_supported	нове	Що підтримується	What's supported	Co jest obsługiwane	common	F6aQueryError	
+query_not_saved_note	нове	Поки запит не розібрано повністю, фільтр не зберігається й не запускається: замість непідтриманої частини не буде ні ширшого, ні порожнього результату.	Until the whole query is parsed, the filter isn't saved or run: an unsupported part never turns into a wider or an empty result.	Dopóki zapytanie nie zostanie w pełni przeanalizowane, filtr nie jest zapisywany ani uruchamiany: nieobsługiwana część nie da ani szerszego, ani pustego wyniku.	common	F6aQueryError	
+smart_view_subtitle	нове	Фільтр · %1$s · %2$s	Filter · %1$s · %2$s	Filtr · %1$s · %2$s	common	F6aSmartView	кількість груп (group_count) · кількість задач
+group_count	нове	one: %1$d група || few: %1$d групи || many: %1$d груп || other: %1$d групи	one: %1$d group || other: %1$d groups	one: %1$d grupa || few: %1$d grupy || many: %1$d grup || other: %1$d grupy	common	F6aSmartView	
+group_and_sort_a11y	нове	Групувати й сортувати	Group and sort	Grupuj i sortuj	common	F6aSmartView, F6aGroupSort	і заголовок аркуша
+filter_menu_a11y	нове	Меню фільтра	Filter menu	Menu filtra	common	F6aSmartView	
+group_sort_scope	нове	Фільтр «%1$s» · у кожній групі	“%1$s” filter · within each group	Filtr „%1$s” · w każdej grupie	common	F6aGroupSort	
+group_within	нове	Групувати всередині	Group within	Grupuj wewnątrz	common	F6aGroupSort	
+sort_by_added	нове	Дата додавання	Date added	Data dodania	common	F6aGroupSort	
+sort_earliest_first	нове	Спочатку ранні	Earliest first	Najpierw najwcześniejsze	common	F6aGroupSort	
+sort_latest_first	нове	Спочатку пізні	Latest first	Najpierw najpóźniejsze	common	F6aGroupSort	
+group_sort_note	нове	Групи з запиту лишаються в тому порядку, як у запиті. «Вручну» дає перетягування і «Перемістити вгору / вниз».	Groups from the query stay in the query's order. “Manual” allows dragging and “Move up / down”.	Grupy z zapytania zachowują kolejność z zapytania. „Ręcznie” pozwala przeciągać i „Przenieś w górę / w dół”.	common	F6aGroupSort	
+filter_import_review_title	нове	З Todoist · потребує перевірки	From Todoist · needs review	Z Todoist · wymaga sprawdzenia	common	F6aImportReview	
+filter_not_working	нове	Фільтр ще не працює	The filter doesn't work yet	Filtr jeszcze nie działa	common	F6aImportReview	
+filter_not_working_body	нове	Одна умова не має відповідника. Доки її не виправите, фільтр не показує задач — щоб не показати зайвого.	One condition has no equivalent. Until you fix it, the filter shows no tasks, so it never shows too many.	Jeden warunek nie ma odpowiednika. Dopóki go nie poprawisz, filtr nie pokazuje zadań — żeby nie pokazać zbyt wiele.	common	F6aImportReview	
+query_from_todoist	нове	Запит із Todoist	Query from Todoist	Zapytanie z Todoist	common	F6aImportReview	
+suggestion	нове	Пропозиція	Suggestion	Propozycja	common	F6aImportReview	
+filter_suggestion_assigned	нове	one: Без «%1$s» — у застосунку всі задачі ваші. Зараз підійде %2$d задача. || few: Без «%1$s» — у застосунку всі задачі ваші. Зараз підійдуть %2$d задачі. || many: Без «%1$s» — у застосунку всі задачі ваші. Зараз підійде %2$d задач. || other: Без «%1$s» — у застосунку всі задачі ваші. Зараз підійде %2$d задачі.	one: Without “%1$s”: all tasks in the app are yours. %2$d task matches now. || other: Without “%1$s”: all tasks in the app are yours. %2$d tasks match now.	one: Bez „%1$s” — w aplikacji wszystkie zadania są Twoje. Teraz pasuje %2$d zadanie. || few: Bez „%1$s” — w aplikacji wszystkie zadania są Twoje. Teraz pasują %2$d zadania. || many: Bez „%1$s” — w aplikacji wszystkie zadania są Twoje. Teraz pasuje %2$d zadań. || other: Bez „%1$s” — w aplikacji wszystkie zadania są Twoje. Teraz pasuje %2$d zadania.	common	F6aImportReview	
+edit_manually	нове	Змінити вручну	Edit manually	Zmień ręcznie	common	F6aImportReview	
+accept_suggestion	нове	Прийняти пропозицію	Accept suggestion	Zaakceptuj propozycję	common	F6aImportReview	
+template_title	нове	Шаблон «%1$s»	“%1$s” template	Szablon „%1$s”	common	F6aTemplateApply	
+template_into_new_project	нове	one: %1$d задача в новий проєкт || few: %1$d задачі в новий проєкт || many: %1$d задач у новий проєкт || other: %1$d задачі в новий проєкт	one: %1$d task into a new project || other: %1$d tasks into a new project	one: %1$d zadanie do nowego projektu || few: %1$d zadania do nowego projektu || many: %1$d zadań do nowego projektu || other: %1$d zadania do nowego projektu	common	F6aTemplateApply	
+template_start_day	нове	День старту	Start day	Dzień startu	common	F6aTemplateApply	
+template_start_day_hint	нове	від нього рахуються дати	dates are counted from it	od niego liczone są daty	common	F6aTemplateApply	
+template_where	нове	Куди	Where	Dokąd	common	F6aTemplateApply	
+template_new_project	нове	Новий проєкт «%1$s»	New project “%1$s”	Nowy projekt „%1$s”	common	F6aTemplateApply	
+template_will_create	нове	Буде створено	Will be created	Zostanie utworzone	common	F6aTemplateApply	
+template_days_before_start	нове	one: за %1$d день до старту || few: за %1$d дні до старту || many: за %1$d днів до старту || other: за %1$d дня до старту	one: %1$d day before the start || other: %1$d days before the start	one: %1$d dzień przed startem || few: %1$d dni przed startem || many: %1$d dni przed startem || other: %1$d dnia przed startem	common	F6aTemplateApply	дошка далі скорочує до «за 10 днів» — у коді повна форма в кожному рядку
+template_start_day_itself	нове	день старту	the start day	dzień startu	common	F6aTemplateApply	
+template_undo_note	нове	Одна дія «Відмінити» прибирає весь проєкт. Шаблон не змінюється.	A single “Undo” removes the whole project. The template doesn't change.	Jedno „Cofnij” usuwa cały projekt. Szablon się nie zmienia.	common	F6aTemplateApply	
+template_tasks_a11y	нове	Задачі шаблону	Template tasks	Zadania szablonu	common	F6aTemplateApply	

@@ -1,0 +1,80 @@
+key	status	uk	en	pl	where	boards	source
+# Ф9 · обʼєднання, конфлікти, розширені нагадування, інше
+merge_title	нове	Обʼєднати дані	Merge data	Scal dane	common	F9Merge	
+merge_body	нове	Телефон і хмара мають різні задачі. Перед обʼєднанням перевірте, що збіглося.	The phone and the cloud have different tasks. Before merging, check what matched.	Telefon i chmura mają różne zadania. Przed scaleniem sprawdź, co się pokrywa.	common	F9Merge	
+merge_from_phone	нове	Додасться з телефона	Added from the phone	Zostanie dodane z telefonu	common	F9Merge	
+merge_projects_labels	нове	%1$s, %2$s	%1$s, %2$s	%1$s, %2$s	common	F9Merge	project_count, label_count (Ф1b)
+merge_stays_in_cloud	нове	Лишиться в хмарі	Stays in the cloud	Zostanie w chmurze	common	F9Merge	
+merge_same_names	нове	Однакові назви · %1$d	Same names · %1$d	Te same nazwy · %1$d	common	F9Merge	
+label_named	нове	Мітка «%1$s»	Label “%1$s”	Etykieta „%1$s”	common	F9Merge	проєкт — project_named (Ф6c)
+merge_counts_both	нове	телефон: %1$s · хмара: %2$s	phone: %1$s · cloud: %2$s	telefon: %1$s · chmura: %2$s	common	F9Merge	
+merge_note	нове	«Вхідні» завжди одні. Перед обʼєднанням телефон зробить резервну копію; відкотити можна з неї.	There's always one Inbox. Before merging, the phone makes a backup; you can roll back from it.	„Skrzynka” jest zawsze jedna. Przed scaleniem telefon zrobi kopię zapasową; można z niej wycofać zmiany.	common	F9Merge	
+conflicts_title	нове	Конфлікти · %1$d	Conflicts · %1$d	Konflikty · %1$d	common	F9Conflicts	
+conflicts_body	нове	Одне поле змінили на двох пристроях, доки вони не бачили одне одного. Виберіть, що лишити.	The same field was changed on two devices while they couldn't see each other. Choose what to keep.	To samo pole zmieniono na dwóch urządzeniach, zanim się zobaczyły. Wybierz, co zostawić.	common	F9Conflicts	
+conflict_field	нове	Поле: %1$s	Field: %1$s	Pole: %1$s	common	F9Conflicts	назва поля з малої
+this_phone	нове	Цей телефон	This phone	Ten telefon	common	F9Conflicts	
+changed_at	нове	змінено %1$s	changed %1$s	zmieniono %1$s	common	F9Conflicts	
+changed_at_in_cloud	нове	змінено %1$s · зараз у хмарі	changed %1$s · now in the cloud	zmieniono %1$s · teraz w chmurze	common	F9Conflicts	
+conflicts_note	нове	Поки не обрано, діє значення з хмари. Обране стає новою зміною й синхронізується всюди.	Until you choose, the cloud value applies. Your choice becomes a new change and syncs everywhere.	Dopóki nie wybierzesz, obowiązuje wartość z chmury. Wybrana staje się nową zmianą i synchronizuje się wszędzie.	common	F9Conflicts	
+apply	нове	Застосувати	Apply	Zastosuj	common	F9Conflicts	
+reminder_repeat_interval	нове	Інтервал	Interval	Interwał	common	F9ReminderInterval	
+reminder_repeat_weekdays	нове	Дні тижня	Days of the week	Dni tygodnia	common	F9ReminderInterval	
+every_label	нове	Кожні	Every	Co	common	F9ReminderInterval	
+from_to_label	нове	Від і до	From and to	Od i do	common	F9ReminderInterval	
+from_to_hint	нове	поза цим часом мовчить	silent outside these hours	poza tymi godzinami milczy	common	F9ReminderInterval	
+end_label	нове	Закінчити	End	Koniec	common	F9ReminderInterval	
+end_after_n_hint	нове	або після N разів	or after N times	lub po N razach	common	F9ReminderInterval	
+reminder_next_times	нове	Найближчі: %1$s	Next: %1$s	Najbliższe: %1$s	common	F9ReminderInterval	
+reminder_interval_syntax_hint	нове	Те саме у швидкому додаванні: %1$s	Same in Quick Add: %1$s	To samo w szybkim dodawaniu: %1$s	common	F9ReminderInterval	%1$s — приклад мовою інтерфейсу («!кожні 2 год 9-18 до 31.12»)
+time_range_a11y	нове	%1$s – %2$s	%1$s – %2$s	%1$s – %2$s	common	F9ReminderInterval	
+urgent_reminder_title	нове	Термінове нагадування · %1$s	Urgent reminder · %1$s	Pilne przypomnienie · %1$s	android	F9UrgentReminder	
+urgent_done	нове	Виконано	Done	Ukończ	android	F9UrgentReminder	кнопка; history_completed — запис історії
+urgent_repeat_note	нове	Звук і вібрація до дії · повторить через %1$s	Sound and vibration until you act · repeats in %1$s	Dźwięk i wibracje do reakcji · powtórzy za %1$s	android	F9UrgentReminder	
+morning_summary_app	нове	ранкове зведення	morning summary	poranne podsumowanie	android	F9MorningSummary	підзаголовок системного сповіщення
+morning_summary_title	нове	one: На сьогодні %1$d задача, %2$s || few: На сьогодні %1$d задачі, %2$s || many: На сьогодні %1$d задач, %2$s || other: На сьогодні %1$d задачі, %2$s	one: %1$d task today, %2$s || other: %1$d tasks today, %2$s	one: Na dziś %1$d zadanie, %2$s || few: Na dziś %1$d zadania, %2$s || many: Na dziś %1$d zadań, %2$s || other: Na dziś %1$d zadania, %2$s	android	F9MorningSummary	%2$s — overdue_count; без прострочених — без коми й %2$s (morning_summary_title_plain)
+morning_summary_title_plain	нове	one: На сьогодні %1$d задача || few: На сьогодні %1$d задачі || many: На сьогодні %1$d задач || other: На сьогодні %1$d задачі	one: %1$d task today || other: %1$d tasks today	one: Na dziś %1$d zadanie || few: Na dziś %1$d zadania || many: Na dziś %1$d zadań || other: Na dziś %1$d zadania	android	F9MorningSummary	
+overdue_count	нове	one: %1$d прострочена || few: %1$d прострочені || many: %1$d прострочених || other: %1$d простроченої	one: %1$d overdue || other: %1$d overdue	one: %1$d zaległe || few: %1$d zaległe || many: %1$d zaległych || other: %1$d zaległego	android	F9MorningSummary	
+and_more	нове	ще %1$d	%1$d more	jeszcze %1$d	common	F9MorningSummary	
+move_overdue_one	нове	Перенести прострочену	Move overdue task	Przenieś zaległe	android	F9MorningSummary	дія сповіщення; у застосунку — move_overdue_count (Ф1a)
+settings_morning_summary	нове	Ранкове зведення	Morning summary	Poranne podsumowanie	common	F9MorningSummary	
+settings_morning_summary_hint	нове	одне сповіщення, без звуку	one notification, silent	jedno powiadomienie, bez dźwięku	common	F9MorningSummary	
+settings_skip_if_empty	нове	Пропускати, якщо задач немає	Skip if there are no tasks	Pomijaj, jeśli nie ma zadań	common	F9MorningSummary	
+voice_listening	нове	Слухаю… · розпізнавання на телефоні	Listening… · recognised on the phone	Słucham… · rozpoznawanie na telefonie	android	F9Voice	
+reminder_before_short	нове	за %1$s	%1$s before	%1$s wcześniej	common	F9Voice	чип нагадування
+voice_note	нове	Текст розбирається так само, як набраний у швидкому додаванні. Аудіо не зберігається й нікуди не надсилається.	The text is parsed just like text typed in Quick Add. Audio isn't stored or sent anywhere.	Tekst jest analizowany tak samo jak wpisany w szybkim dodawaniu. Dźwięk nie jest zapisywany ani nigdzie wysyłany.	android	F9Voice	
+voice_add_a11y	нове	Голосове додавання	Voice add	Dodawanie głosowe	android	F9Voice	
+stop_recording_a11y	нове	Зупинити запис	Stop recording	Zatrzymaj nagrywanie	android	F9Voice	
+files_count	нове	Файли · %1$d	Files · %1$d	Pliki · %1$d	common	F9Attachments	
+file_synced_both	нове	%1$s · на телефоні й у хмарі	%1$s · on the phone and in the cloud	%1$s · na telefonie i w chmurze	common	F9Attachments	розмір — Formatter
+file_cloud_only	нове	%1$s · лише в хмарі, завантажити	%1$s · cloud only, download	%1$s · tylko w chmurze, pobierz	common	F9Attachments	
+add_file	нове	Додати файл	Add file	Dodaj plik	common	F9Attachments	
+files_note	нове	До %1$s на файл. Великі файли не завантажуються на телефон самі — лише коли відкрити. Файли входять у резервну копію, якщо вона з файлами.	Up to %1$s per file. Large files aren't downloaded to the phone automatically, only when you open them. Files are included in a backup if it's a backup with files.	Do %1$s na plik. Duże pliki nie pobierają się na telefon same — dopiero po otwarciu. Pliki trafiają do kopii zapasowej, jeśli jest to kopia z plikami.	common	F9Attachments	
+location_title	нове	Нагадати на місці	Remind at a place	Przypomnij w miejscu	android	F9Location	
+location_arrive	нове	Коли прийду	When I arrive	Gdy przyjdę	android	F9Location	
+location_leave	нове	Коли піду	When I leave	Gdy wyjdę	android	F9Location	
+location_saved	нове	збережене місце	saved place	zapisane miejsce	android	F9Location	
+location_other	нове	Інше місце…	Another place…	Inne miejsce…	android	F9Location	
+location_radius	нове	Радіус	Radius	Promień	android	F9Location	
+location_radius_hint	нове	менше — точніше, але пізніше спрацьовує	smaller is more precise but triggers later	mniejszy — dokładniej, ale później się uruchamia	android	F9Location	
+location_needs_always	нове	Потрібен доступ до місця «Завжди»	Location access “All the time” is needed	Potrzebny jest dostęp do lokalizacji „Zawsze”	android	F9Location	назва варіанта — як в Android тієї мови
+location_needs_always_body	нове	Android дає його лише через налаштування. Без нього працюють звичайні нагадування за часом.	Android only grants it in settings. Without it, ordinary time reminders still work.	Android przyznaje go tylko w ustawieniach. Bez niego działają zwykłe przypomnienia o godzinie.	android	F9Location	
+phone_calendar_title	нове	Календар телефона	Phone calendar	Kalendarz telefonu	android	F9CalendarSync	
+calendar_show_tasks	нове	Показувати задачі в календарі	Show tasks in the calendar	Pokazuj zadania w kalendarzu	android	F9CalendarSync	
+calendar_show_tasks_hint	нове	лише задачі з часом; з календаря сюди нічого не пишеться	only tasks with a time; nothing is written back from the calendar	tylko zadania z godziną; z kalendarza nic tu nie trafia	android	F9CalendarSync	
+calendar_label	нове	Календар	Calendar	Kalendarz	android	F9CalendarSync	
+calendar_todo_local_new	нове	To-do (локальний, новий)	To-do (local, new)	To-do (lokalny, nowy)	android	F9CalendarSync	
+calendars_all_except	нове	усі, крім «%1$s»	all except “%1$s”	wszystkie oprócz „%1$s”	android	F9CalendarSync	
+calendar_show_events_today	нове	Показувати події календаря в «%1$s»	Show calendar events in “%1$s”	Pokazuj wydarzenia z kalendarza w „%1$s”	android	F9CalendarSync	%1$s — tab_today
+calendar_read_only_hint	нове	лише для перегляду, без редагування	view only, no editing	tylko do podglądu, bez edycji	android	F9CalendarSync	
+calendars_label	нове	Календарі	Calendars	Kalendarze	android	F9CalendarSync	
+calendar_sync_note	нове	Синхронізація йде через календар Android, без входу в Google. Вимкнення прибирає календар To-do з телефона повністю.	Syncing goes through the Android calendar, without signing in to Google. Turning it off removes the To-do calendar from the phone completely.	Synchronizacja odbywa się przez kalendarz Androida, bez logowania do Google. Wyłączenie całkowicie usuwa kalendarz To-do z telefonu.	android	F9CalendarSync	
+lock_enter_pin	нове	Введіть PIN	Enter PIN	Wpisz PIN	common	F9Lock	
+lock_fingerprint	нове	Відбитком пальця	With fingerprint	Odciskiem palca	android	F9Lock	
+lock_note	нове	Блокування закриває лише застосунок. Віджети й сповіщення показують назви, якщо не вимкнено в налаштуваннях.	The lock covers only the app. Widgets and notifications show names unless that's turned off in settings.	Blokada zamyka tylko aplikację. Widżety i powiadomienia pokazują nazwy, chyba że wyłączono to w ustawieniach.	common	F9Lock	
+pin_entered_a11y	нове	Введено %1$d з %2$d	%1$d of %2$d entered	Wpisano %1$d z %2$d	common	F9Lock	
+delete_digit_a11y	нове	Стерти цифру	Delete digit	Usuń cyfrę	common	F9Lock	
+filter_new_title	нове	Новий фільтр	New filter	Nowy filtr	common	F9FilterAutocomplete	
+autocomplete_project_meta	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	F9FilterAutocomplete	«проєкт · 8 задач»
+kind_project	нове	проєкт	project	projekt	common	F9FilterAutocomplete	
+paren_not_closed	нове	Не закрито дужку — додасться сама	Bracket not closed: it will be added automatically	Nawias nie jest zamknięty — zostanie dodany automatycznie	common	F9FilterAutocomplete	
+preview_count	нове	Превʼю · %1$d	Preview · %1$d	Podgląd · %1$d	common	F9FilterAutocomplete	узгоджено з preview_a11y (Ф2)

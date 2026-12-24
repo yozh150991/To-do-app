@@ -1,0 +1,36 @@
+key	status	uk	en	pl	where	boards	source
+# Ф4 · віджети
+widget_a11y	нове	Віджет «%1$s»	“%1$s” widget	Widżet „%1$s”	android	F4Sizes, F4Instances, F4States	
+widget_compact_a11y	нове	Віджет «%1$s», компактний	“%1$s” widget, compact	Widżet „%1$s”, kompaktowy	android	F4Sizes	
+widget_change_source_a11y	нове	%1$s: змінити джерело	%1$s: change source	%1$s: zmień źródło	android	F4Sizes, F4Instances, F4States	
+widget_add_task_to_a11y	нове	Додати задачу в «%1$s»	Add task to “%1$s”	Dodaj zadanie do „%1$s”	android	F4Sizes, F4Instances	
+widget_day_tomorrow	нове	Завтра, %1$s	Tomorrow, %1$s	Jutro, %1$s	android	F4Sizes	заголовок дня у віджеті «Майбутні»; решта днів — дата з великої літери
+widget_priority1_count	нове	one: %1$d з пріоритетом 1 || few: %1$d з пріоритетом 1 || many: %1$d з пріоритетом 1 || other: %1$d з пріоритетом 1	one: %1$d with priority 1 || other: %1$d with priority 1	one: %1$d z priorytetem 1 || few: %1$d z priorytetem 1 || many: %1$d z priorytetem 1 || other: %1$d z priorytetem 1	android	F4Sizes	компактний віджет; форма однакова, plurals лишено для мов, де вона зміниться
+widget_source_title	нове	Що показувати	What to show	Co pokazywać	android	F4SourcePicker	
+widget_source_hint	нове	Лише в цьому віджеті	In this widget only	Tylko w tym widżecie	android	F4SourcePicker	
+widget_source_project	нове	Проєкт…	Project…	Projekt…	android	F4SourcePicker	
+widget_source_label	нове	Мітка…	Label…	Etykieta…	android	F4SourcePicker	
+widget_source_filter	нове	Фільтр…	Filter…	Filtr…	android	F4SourcePicker	
+widget_source_filter_later	нове	зʼявиться разом із фільтрами	comes with filters	pojawi się razem z filtrami	android	F4SourcePicker	рядок неактивний до Ф6a
+widget_source_view	нове	Вигляд…	View…	Widok…	android	F4SourcePicker	
+widget_done_marker	нове	виконано	done	ukończono	android	F4Complete	показується на рядку, доки віджет не оновився
+done_today_count	нове	one: %1$d виконано сьогодні || few: %1$d виконано сьогодні || many: %1$d виконано сьогодні || other: %1$d виконано сьогодні	one: %1$d done today || other: %1$d done today	one: %1$d ukończone dziś || few: %1$d ukończone dziś || many: %1$d ukończonych dziś || other: %1$d ukończonego dziś	android	F4States	
+widget_locked_title	нове	Вміст приховано	Content hidden	Treść ukryta	android	F4States	
+widget_locked_body	нове	Розблокуйте телефон, щоб побачити задачі	Unlock your phone to see tasks	Odblokuj telefon, aby zobaczyć zadania	android	F4States	
+widget_refresh_failed	нове	Не вдалося оновити	Couldn't refresh	Nie udało się odświeżyć	android	F4States	
+widget_shown_as_of	нове	показано стан о %1$s	showing state as of %1$s	stan z %1$s	android	F4States	
+refresh	нове	Оновити	Refresh	Odśwież	common	F4States	
+widget_config_title	нове	Віджет	Widget	Widżet	android	F4Config	
+overdue	нове	прострочено	overdue	zaległe	common	F4Config	мета рядка «3 груд. · прострочено»
+widget_row_content	нове	Що в рядку	What's in a row	Co w wierszu	android	F4Config	
+widget_row_date_hint	нове	або проєкт, якщо дати немає	or the project if there's no date	lub projekt, jeśli nie ma daty	android	F4Config	
+widget_priority_color	нове	Колір пріоритету	Priority colour	Kolor priorytetu	android	F4Config	
+widget_priority_color_hint	нове	рамка галочки	checkbox outline	obramowanie pola wyboru	android	F4Config	
+widget_compact	нове	Компактно	Compact	Kompaktowo	android	F4Config	
+widget_compact_hint	нове	один рядок на задачу	one line per task	jeden wiersz na zadanie	android	F4Config	
+widget_header	нове	Заголовок віджета	Widget header	Nagłówek widżetu	android	F4Config	
+widget_header_tap	нове	Дотик до назви	Tap on the name	Dotknięcie nazwy	android	F4Config	
+widget_header_tap_source	нове	Вибір джерела	Choose source	Wybór źródła	android	F4Config	
+widget_plus_button	нове	Кнопка «+»	“+” button	Przycisk „+”	android	F4Config	
+widget_plus_button_hint	нове	додає в джерело віджета	adds to the widget's source	dodaje do źródła widżetu	android	F4Config	
+close_without_changes_a11y	нове	Закрити без змін	Close without changes	Zamknij bez zmian	common	F4Config	

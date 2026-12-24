@@ -1,0 +1,58 @@
+key	status	uk	en	pl	where	boards	source
+# Ф6b · дошка й календар
+section_a11y	нове	Секція «%1$s»	Section “%1$s”	Sekcja „%1$s”	common	F6bBoard	
+add_to_a11y	нове	Додати в «%1$s»	Add to “%1$s”	Dodaj do „%1$s”	common	F6bBoard	
+actions_for_a11y	нове	Дії з «%1$s»	Actions for “%1$s”	Działania dla „%1$s”	common	F6bBoard	
+deadline_short	нове	дедлайн %1$s	deadline %1$s	termin ostateczny %1$s	common	F6bBoard	мета картки
+subtask_count	нове	one: %1$d підзадача || few: %1$d підзадачі || many: %1$d підзадач || other: %1$d підзадачі	one: %1$d subtask || other: %1$d subtasks	one: %1$d podzadanie || few: %1$d podzadania || many: %1$d podzadań || other: %1$d podzadania	common	F6bBoard, F6bTray	
+move_card_title	нове	Перемістити «%1$s»	Move “%1$s”	Przenieś „%1$s”	common	F6bBoardMove	
+move_card_into_section	нове	у секцію проєкту «%1$s»	to a section of project “%1$s”	do sekcji projektu „%1$s”	common	F6bBoardMove	
+currently_here	нове	зараз тут	currently here	obecnie tutaj	common	F6bBoardMove	
+move_card_note	нове	Те саме, що перетягнути картку між колонками. Перетягування й «Перемістити вгору / вниз» у межах колонки — також з меню.	Same as dragging the card between columns. Dragging and “Move up / down” within a column are also in the menu.	To samo, co przeciągnięcie karty między kolumnami. Przeciąganie i „Przenieś w górę / w dół” w obrębie kolumny są też w menu.	common	F6bBoardMove	
+move	нове	Перемістити	Move	Przenieś	common	F6bBoardMove, F6bVirtualDrag	
+move_card_a11y	нове	Перемістити картку	Move card	Przenieś kartę	common	F6bBoardMove	
+cal_mode_day	нове	День	Day	Dzień	common	F6bOverlap	
+cal_mode_3days	нове	3 дні	3 days	3 dni	common	F6bOverlap	
+cal_mode_month	нове	Місяць	Month	Miesiąc	common	F6bOverlap	
+duration_h_min	нове	%1$d г %2$d хв	%1$d h %2$d min	%1$d godz. %2$d min	common	F6bOverlap, F6bTray	сума тривалості за день; «г» на дошці коротше за «год» — заради ширини стовпця
+duration_h_short	нове	%1$d г	%1$d h	%1$d godz.	common	F6bOverlap, F6bTrayDrop	
+cal_all_day	нове	весь день	all day	cały dzień	common	F6bOverlap, F6bTray	на дошці перенесено в два рядки
+cal_deadline_block	нове	Дедлайн: %1$s	Deadline: %1$s	Termin ostateczny: %1$s	common	F6bOverlap	
+cal_tray_a11y	нове	one: Без дати: %1$d задача. Відкрити панель || few: Без дати: %1$d задачі. Відкрити панель || many: Без дати: %1$d задач. Відкрити панель || other: Без дати: %1$d задачі. Відкрити панель	one: No date: %1$d task. Open panel || other: No date: %1$d tasks. Open panel	one: Bez daty: %1$d zadanie. Otwórz panel || few: Bez daty: %1$d zadania. Otwórz panel || many: Bez daty: %1$d zadań. Otwórz panel || other: Bez daty: %1$d zadania. Otwórz panel	common	F6bOverlap	
+cal_period_a11y	нове	Період	Period	Okres	common	F6bOverlap	
+cal_slot_time	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	F6bSlotAdd	час · тривалість
+cal_moved_to	нове	Перенесено на %1$s, %2$s: %3$s	Moved to %1$s, %2$s: %3$s	Przeniesiono na %1$s, %2$s: %3$s	common	F6bTrayDrop	снекбар
+block_time_range	нове	%1$s · %2$s–%3$s	%1$s · %2$s–%3$s	%1$s · %2$s–%3$s	common	F6bBlockActions	
+block_earlier_by	нове	Раніше на %1$s	%1$s earlier	Wcześniej o %1$s	common	F6bBlockActions	
+block_later_by	нове	Пізніше на %1$s	%1$s later	Później o %1$s	common	F6bBlockActions	
+block_other_day_time	нове	Інший день або час…	Another day or time…	Inny dzień lub godzina…	common	F6bBlockActions	
+duration_ellipsis	нове	Тривалість…	Duration…	Czas trwania…	common	F6bBlockActions	
+block_unschedule	нове	Прибрати з календаря	Remove from calendar	Usuń z kalendarza	common	F6bBlockActions	
+block_unschedule_hint	нове	задача повернеться в «Без дати»	the task goes back to “No date”	zadanie wróci do „Bez daty”	common	F6bBlockActions	
+block_actions_a11y	нове	Дії з блоком	Block actions	Działania dla bloku	common	F6bBlockActions	
+multi_day_block	нове	one: %1$s · %2$d день || few: %1$s · %2$d дні || many: %1$s · %2$d днів || other: %1$s · %2$d дня	one: %1$s · %2$d day || other: %1$s · %2$d days	one: %1$s · %2$d dzień || few: %1$s · %2$d dni || many: %1$s · %2$d dni || other: %1$s · %2$d dnia	common	F6bWeek	
+until_time	нове	до %1$s	until %1$s	do %1$s	common	F6bWeek	нічний блок, що переходить у наступний день
+all_day_block_a11y	нове	%1$s, %2$s, весь день	%1$s, %2$s, all day	%1$s, %2$s, cały dzień	common	F6bWeek	
+cal_view_title	нове	Вигляд календаря	Calendar view	Widok kalendarza	common	F6bViewOptions	
+cal_future_occurrences	нове	Майбутні появи	Future occurrences	Przyszłe wystąpienia	common	F6bViewOptions	
+cal_future_occurrences_hint	нове	показувати всі появи повторів, а не лише наступну	show all occurrences of repeats, not just the next one	pokazuj wszystkie wystąpienia powtórzeń, nie tylko następne	common	F6bViewOptions	
+cal_block_colour	нове	Колір блоків	Block colour	Kolor bloków	common	F6bViewOptions	
+cal_colour_by_project	нове	За проєктом	By project	Według projektu	common	F6bViewOptions	
+cal_grid_step	нове	Крок сітки	Grid step	Krok siatki	common	F6bViewOptions	
+cal_night_hours	нове	Нічні години	Night hours	Godziny nocne	common	F6bViewOptions	
+cal_night_collapsed	нове	%1$s–%2$s згорнуто	%1$s–%2$s collapsed	%1$s–%2$s zwinięte	common	F6bViewOptions	
+cal_future_note	нове	Майбутні появи — пунктиром: їх ще немає в базі, вони не мають нагадувань. Перетягнути таку появу — означає перенести лише її, з підтвердженням.	Future occurrences are dashed: they aren't in the database yet and have no reminders. Dragging one moves only that occurrence, after you confirm.	Przyszłe wystąpienia są przerywane: nie ma ich jeszcze w bazie i nie mają przypomnień. Przeciągnięcie takiego wystąpienia przenosi tylko je, po potwierdzeniu.	common	F6bViewOptions	
+move_occurrence_title	нове	Перенести лише цю появу?	Move only this occurrence?	Przenieść tylko to wystąpienie?	common	F6bVirtualDrag	
+move_occurrence_body	нове	«%1$s» повторюється %2$s. Перенести лише появу %3$s з %4$s на %5$s?	“%1$s” repeats %2$s. Move only the %3$s occurrence from %4$s to %5$s?	„%1$s” powtarza się %2$s. Przenieść tylko wystąpienie %3$s z %4$s na %5$s?	common	F6bVirtualDrag	%2$s — правило повтору з малої
+rest_of_series_unchanged	нове	Решта серії не зміниться.	The rest of the series won't change.	Reszta serii się nie zmieni.	common	F6bVirtualDrag	
+reschedule	нове	Перенести	Reschedule	Przenieś	common	F6bVirtualDrag	кнопка діалогу; «Перемістити» (move) — для секцій
+cal_day_title	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	F6bDay	дата · сума тривалості
+cal_overdue_block	нове	Прострочено: %1$s	Overdue: %1$s	Zaległe: %1$s	common	F6bDay	
+cal_now_a11y	нове	Зараз %1$s	Now %1$s	Teraz %1$s	common	F6bDay	
+cal_day_tasks_a11y	нове	one: %1$s, %2$d задача || few: %1$s, %2$d задачі || many: %1$s, %2$d задач || other: %1$s, %2$d задачі	one: %1$s, %2$d task || other: %1$s, %2$d tasks	one: %1$s, %2$d zadanie || few: %1$s, %2$d zadania || many: %1$s, %2$d zadań || other: %1$s, %2$d zadania	common	F6bMonth	клітинка місяця; без задач — лише дата
+collapse	нове	Згорнути	Collapse	Zwiń	common	F6bTray	
+tray_hint	нове	Перетягніть задачу на день або час — або торкніться її й виберіть дату.	Drag a task to a day or time, or tap it and choose a date.	Przeciągnij zadanie na dzień lub godzinę — albo dotknij go i wybierz datę.	common	F6bTray	
+tray_drop_preview	нове	%1$s → %2$s	%1$s → %2$s	%1$s → %2$s	common	F6bTray	
+new_entry_a11y	нове	Новий запис: %1$s, %2$s–%3$s	New entry: %1$s, %2$s–%3$s	Nowy wpis: %1$s, %2$s–%3$s	common	F6bTray	
+tray_hint_wide	нове	Перетягніть задачу на день або час. Дедлайн не зміниться.	Drag a task to a day or time. The deadline won't change.	Przeciągnij zadanie na dzień lub godzinę. Termin ostateczny się nie zmieni.	common	F6bWideWeek	
+collapse_panel_a11y	нове	Згорнути панель	Collapse panel	Zwiń panel	common	F6bWideWeek	

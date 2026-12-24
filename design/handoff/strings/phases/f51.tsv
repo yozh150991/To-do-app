@@ -1,0 +1,68 @@
+key	status	uk	en	pl	where	boards	source
+# Ф5.1 · імпорт із Todoist і перехід
+todoist_import_title	нове	Імпорт із Todoist	Import from Todoist	Import z Todoist	common	F51DryRun	
+todoist_dry_run_hint	нове	Перевірка без змін: що і скільки перенесеться.	A check that changes nothing: what will be moved and how much.	Sprawdzenie bez zmian: co i ile zostanie przeniesione.	common	F51DryRun	
+import_row_projects_sections	нове	Проєкти й секції	Projects and sections	Projekty i sekcje	common	F51DryRun	
+import_row_active_tasks	нове	Активні задачі	Active tasks	Aktywne zadania	common	F51DryRun	
+import_row_recurring	нове	Повторювані	Recurring	Cykliczne	common	F51DryRun	
+import_row_recurring_hint	нове	правило не розпізнано однозначно	rule not recognised unambiguously	reguła nie została jednoznacznie rozpoznana	common	F51DryRun	
+import_row_saved_filters	нове	Збережені фільтри	Saved filters	Zapisane filtry	common	F51DryRun	
+import_row_saved_filters_hint	нове	збережено як текст запиту	saved as query text	zapisane jako tekst zapytania	common	F51DryRun	
+import_row_comments	нове	Коментарі	Comments	Komentarze	common	F51DryRun	
+import_row_comments_hint	нове	без реакцій і згадок	without reactions or mentions	bez reakcji i wzmianek	common	F51DryRun	
+import_row_attachments	нове	Вкладення	Attachments	Załączniki	common	F51DryRun	
+import_row_attachments_hint	нове	посилання на файли в Todoist	links to files in Todoist	linki do plików w Todoist	common	F51DryRun	
+import_count_all	нове	%1$d · усі	%1$d · all	%1$d · wszystkie	common	F51DryRun	
+import_count_check	нове	%1$d · %2$d перевірити	%1$d · %2$d to check	%1$d · %2$d do sprawdzenia	common	F51DryRun	
+import_count_as_text	нове	%1$d · поки як текст	%1$d · as text for now	%1$d · na razie jako tekst	common	F51DryRun	
+import_count_text_only	нове	%1$d · лише текст	%1$d · text only	%1$d · tylko tekst	common	F51DryRun	
+import_count_not_moved	нове	%1$d · не переносяться	%1$d · not moved	%1$d · nie są przenoszone	common	F51DryRun	
+import_no_duplicates_note	нове	Задачі, перенесені раніше файлом, не подвояться — їх знайдено за ідентифікатором Todoist.	Tasks moved earlier from a file won't be duplicated: they were found by their Todoist ID.	Zadania przeniesione wcześniej z pliku nie zostaną zdublowane — znaleziono je po identyfikatorze Todoist.	common	F51DryRun	
+import_confirm_api	нове	Імпортувати	Import	Importuj	common	F51DryRun	
+needs_review_repeats_title	нове	Повтори для перевірки	Repeats to check	Powtórzenia do sprawdzenia	common	F51NeedsReview	
+rule_ours	нове	Наше: %1$s	Ours: %1$s	U nas: %1$s	common	F51NeedsReview	поруч із rule_in_todoist (Ф2)
+rule_next_dates_inline	нове	%1$s · далі %2$s	%1$s · next %2$s	%1$s · dalej %2$s	common	F51NeedsReview	
+yes_correct	нове	Так, правильно	Yes, that's right	Tak, poprawnie	common	F51NeedsReview	
+change_ellipsis	нове	Змінити…	Change…	Zmień…	common	F51NeedsReview	
+needs_review_keep_note	нове	Доки повтор не підтверджено, задача лишається з датою наступної появи й позначкою «перевірити» — без повтору її не залишимо мовчки.	Until the repeat is confirmed, the task keeps the date of its next occurrence and a “check” mark: we won't silently leave it without a repeat.	Dopóki powtarzanie nie zostanie potwierdzone, zadanie zachowuje datę następnego wystąpienia i oznaczenie „sprawdź” — nie zostawimy go po cichu bez powtarzania.	common	F51NeedsReview	
+cutover_title	нове	Перехід із Todoist	Moving from Todoist	Przejście z Todoist	common	F51Cutover, F51Browse	
+cutover_import_every	нове	Імпорт кожні %1$d хв	Import every %1$d min	Import co %1$d min	common	F51Cutover	
+cutover_last_import	нове	останній %1$s · Todoist %2$d = тут %3$d	last %1$s · Todoist %2$d = here %3$d	ostatni %1$s · Todoist %2$d = tutaj %3$d	common	F51Cutover	
+cutover_checklist_title	нове	Перед тим як скасувати Todoist Pro	Before you cancel Todoist Pro	Zanim anulujesz Todoist Pro	common	F51Cutover	
+checked_of	нове	%1$d з %2$d	%1$d of %2$d	%1$d z %2$d	common	F51Cutover	
+cutover_item_projects	нове	Проєкти, дедлайни, тривалість	Projects, deadlines, duration	Projekty, terminy ostateczne, czas trwania	common	F51Cutover	
+cutover_item_filters	нове	Фільтри працюють	Filters work	Filtry działają	common	F51Cutover	
+cutover_since_day	нове	з дня переходу	since the move	od dnia przejścia	common	F51Cutover	
+cutover_item_auto_backups	нове	Автоматичні копії	Automatic backups	Automatyczne kopie	common	F51Cutover	
+cutover_last_backup	нове	остання %1$s	last %1$s	ostatnia %1$s	common	F51Cutover	
+cutover_item_widgets	нове	Віджети	Widgets	Widżety	common	F51Cutover	
+cutover_item_sync	нове	Синхронізація	Sync	Synchronizacja	common	F51Cutover	
+cutover_item_desktop	нове	Desktop на компʼютері	Desktop app on the computer	Aplikacja Desktop na komputerze	common	F51Cutover	
+cutover_desktop_missing	нове	ще не встановлено · як встановити	not installed yet · how to install	jeszcze nie zainstalowano · jak zainstalować	common	F51Cutover	«як встановити» — посилання
+cutover_item_export	нове	Завантажити копію з Todoist	Download a backup from Todoist	Pobierz kopię z Todoist	common	F51Cutover	
+cutover_export_hint	нове	після скасування нових копій не буде	there will be no new backups after you cancel	po anulowaniu nie będzie nowych kopii	common	F51Cutover	
+check_again	нове	Перевірити ще раз	Check again	Sprawdź ponownie	common	F51Cutover	
+cutover_finish	нове	Завершити перехід	Finish the move	Zakończ przejście	common	F51Cutover	
+cutover_unchecked_note	нове	one: Не перевірено %1$d пункт, тож «Завершити» спершу перепитає. Завершення вимикає імпорт; дані в застосунку не зміняться. || few: Не перевірено %1$d пункти, тож «Завершити» спершу перепитає. Завершення вимикає імпорт; дані в застосунку не зміняться. || many: Не перевірено %1$d пунктів, тож «Завершити» спершу перепитає. Завершення вимикає імпорт; дані в застосунку не зміняться. || other: Не перевірено %1$d пункту, тож «Завершити» спершу перепитає. Завершення вимикає імпорт; дані в застосунку не зміняться.	one: %1$d item isn't checked, so “Finish” will ask first. Finishing turns off the import; the data in the app won't change. || other: %1$d items aren't checked, so “Finish” will ask first. Finishing turns off the import; the data in the app won't change.	one: Nie sprawdzono %1$d punktu, więc „Zakończ” najpierw zapyta. Zakończenie wyłącza import; dane w aplikacji się nie zmienią. || few: Nie sprawdzono %1$d punktów, więc „Zakończ” najpierw zapyta. Zakończenie wyłącza import; dane w aplikacji się nie zmienią. || many: Nie sprawdzono %1$d punktów, więc „Zakończ” najpierw zapyta. Zakończenie wyłącza import; dane w aplikacji się nie zmienią. || other: Nie sprawdzono %1$d punktu, więc „Zakończ” najpierw zapyta. Zakończenie wyłącza import; dane w aplikacji się nie zmienią.	common	F51Cutover	
+cutover_checklist_a11y	нове	Чек-лист перед скасуванням	Checklist before cancelling	Lista kontrolna przed anulowaniem	common	F51Cutover	
+browse_group_filters_labels	нове	Фільтри й мітки	Filters and labels	Filtry i etykiety	common	F51Browse	
+filters	нове	Фільтри	Filters	Filtry	common	F51Browse	
+filters_summary	нове	%1$d мої · %2$d готові	%1$d mine · %2$d built-in	%1$d moje · %2$d gotowe	common	F51Browse	
+browse_cutover_summary	нове	імпорт кожні %1$d хв · перевірено %2$d з %3$d	import every %1$d min · %2$d of %3$d checked	import co %1$d min · sprawdzono %2$d z %3$d	common	F51Browse	
+synced_ago	нове	Синхронізовано · %1$s	Synced · %1$s	Zsynchronizowano · %1$s	common	F51Browse	
+backups	нове	Резервні копії	Backups	Kopie zapasowe	common	F51Browse	
+backups_daily_last	нове	Щодня · остання %1$s	Daily · last %1$s	Codziennie · ostatnia %1$s	common	F51Browse	
+settings_summary_full	нове	Мова, тема, нагадування, приватність	Language, theme, reminders, privacy	Język, motyw, przypomnienia, prywatność	common	F51Browse	
+cutover_confirm_title	нове	Завершити перехід зараз?	Finish the move now?	Zakończyć przejście teraz?	common	F51CutoverConfirm	
+cutover_confirm_body	нове	Не перевірено: %1$s. Після завершення нові задачі з Todoist сюди не потраплять. Імпорт можна ввімкнути знову, доки токен не відкликано.	Not checked: %1$s. After finishing, new tasks from Todoist won't come here. You can turn the import back on until the token is revoked.	Nie sprawdzono: %1$s. Po zakończeniu nowe zadania z Todoist nie trafią tutaj. Import można włączyć ponownie, dopóki token nie zostanie odwołany.	common	F51CutoverConfirm	%1$s — назви пунктів через «й»/«and»/«i»
+back_to_list	нове	Повернутися до списку	Back to the list	Wróć do listy	common	F51CutoverConfirm	
+finish	нове	Завершити	Finish	Zakończ	common	F51CutoverConfirm	
+import_turned_off	нове	Імпорт вимкнено, %1$s	Import turned off, %1$s	Import wyłączony, %1$s	common	F51CutoverDone	
+cutover_done_title	нове	Перехід завершено	Move complete	Przejście zakończone	common	F51CutoverDone	
+cutover_done_body	нове	one: %1$d задача тепер лише тут. Залишилося два кроки в самому Todoist. || few: %1$d задачі тепер лише тут. Залишилося два кроки в самому Todoist. || many: %1$d задач тепер лише тут. Залишилося два кроки в самому Todoist. || other: %1$d задачі тепер лише тут. Залишилося два кроки в самому Todoist.	one: %1$d task is now only here. Two steps are left in Todoist itself. || other: %1$d tasks are now only here. Two steps are left in Todoist itself.	one: %1$d zadanie jest teraz tylko tutaj. Zostały dwa kroki w samym Todoist. || few: %1$d zadania są teraz tylko tutaj. Zostały dwa kroki w samym Todoist. || many: %1$d zadań jest teraz tylko tutaj. Zostały dwa kroki w samym Todoist. || other: %1$d zadania jest teraz tylko tutaj. Zostały dwa kroki w samym Todoist.	common	F51CutoverDone	
+cutover_step_cancel_pro	нове	Скасуйте підписку Pro	Cancel your Pro subscription	Anuluj subskrypcję Pro	common	F51CutoverDone	
+cutover_step_cancel_pro_hint	нове	у налаштуваннях облікового запису Todoist; Pro діє до кінця оплаченого періоду	in your Todoist account settings; Pro stays active until the end of the paid period	w ustawieniach konta Todoist; Pro działa do końca opłaconego okresu	common	F51CutoverDone	
+cutover_step_revoke_token	нове	Відкличте токен для імпорту	Revoke the import token	Odwołaj token importu	common	F51CutoverDone	
+cutover_step_revoke_token_hint	нове	у налаштуваннях інтеграцій Todoist; без нього імпорт не ввімкнеться знову	in Todoist's integration settings; without it the import can't be turned back on	w ustawieniach integracji Todoist; bez niego import nie włączy się ponownie	common	F51CutoverDone	
+cutover_done_note	нове	Копія з Todoist лишається у вас. Рядок «Перехід із Todoist» зникне з «Огляду».	The Todoist backup stays with you. The “Moving from Todoist” row will disappear from Browse.	Kopia z Todoist zostaje u Ciebie. Wiersz „Przejście z Todoist” zniknie z „Przeglądu”.	common	F51CutoverDone	
+cutover_todo_in_todoist_a11y	нове	Що зробити в Todoist	What to do in Todoist	Co zrobić w Todoist	common	F51CutoverDone	
