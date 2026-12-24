@@ -26,7 +26,7 @@ in_days	нове	one: через %1$d день || few: через %1$d дні ||
 in_years	нове	one: через %1$d рік || few: через %1$d роки || many: через %1$d років || other: через %1$d року	one: in %1$d year || other: in %1$d years	one: za %1$d rok || few: za %1$d lata || many: za %1$d lat || other: za %1$d roku	common	F81Subs	
 days_ago	нове	one: %1$d день тому || few: %1$d дні тому || many: %1$d днів тому || other: %1$d дня тому	one: %1$d day ago || other: %1$d days ago	one: %1$d dzień temu || few: %1$d dni temu || many: %1$d dni temu || other: %1$d dnia temu	common	F81Subs	
 tomorrow_lower	нове	завтра	tomorrow	jutro	common	F81Subs	
-sub_repeat_yearly	нове	щороку	yearly	co rok	common	F81Subs	
+sub_repeat_yearly	нове	щороку	yearly	rocznie	common	F81Subs	
 sub_repeat_monthly	нове	щомісяця	monthly	miesięcznie	common	F81Subs	на F81Pl200 «49,00 zł miesięcznie»
 sub_repeat_once	нове	разово	one-off	jednorazowo	common	F81Subs	
 subs_next_7_days	нове	Найближчі 7 днів	Next 7 days	Najbliższe 7 dni	common	F81Subs	
@@ -37,7 +37,7 @@ subs_total_a11y	нове	Підсумки за %1$s: приблизно %2$s у 
 currency_count_in	нове	one: %1$d валюті || few: %1$d валютах || many: %1$d валютах || other: %1$d валюти	one: %1$d currency || other: %1$d currencies	one: %1$d walucie || few: %1$d walutach || many: %1$d walutach || other: %1$d waluty	common	F81Subs	дошка пише словом («чотирьох») — у коді цифрою
 category_a11y	нове	Категорія	Category	Kategoria	common	F81Subs	
 sub_row_a11y	нове	%1$s, %2$s, %3$s, %4$s %5$s	%1$s, %2$s, %3$s, %4$s %5$s	%1$s, %2$s, %3$s, %4$s %5$s	common	F81Subs	назва, дата, відносно, сума, повтор
-overdue_a11y	нове	Прострочено	Overdue	Po terminie	common	F81Subs	
+overdue_a11y	нове	Прострочено	Overdue	Zaległa płatność	common	F81Subs	
 autopay_a11y	нове	Списується автоматично	Charged automatically	Pobierane automatycznie	common	F81Subs	
 add_subscription_a11y	нове	Додати підписку	Add subscription	Dodaj subskrypcję	common	F81Subs, F81Pl200	
 day_has_payments_a11y	нове	%1$s, є платежі	%1$s, has payments	%1$s, są płatności	common	F81SubsCalendar	
@@ -80,7 +80,7 @@ currency_a11y	нове	Валюта: %1$s	Currency: %1$s	Waluta: %1$s	common	F81
 sub_paid_snackbar	нове	Оплачено: %1$s	Paid: %1$s	Zapłacono: %1$s	common	F81SubsPaid	
 subs_empty_badge	нове	поки порожньо	empty for now	na razie pusto	common	F81SubsEmpty	
 subs_empty_title	нове	Усе, що списується регулярно	Everything that's charged regularly	Wszystko, co pobierane jest regularnie	common	F81SubsEmpty	
-subs_empty_body	нове	Додайте платіж або термін, і тут буде видно, скільки це на місяць і на рік. Нагадування прийде за 7 днів, за день і в день платежу.	Add a payment or an expiry date and you'll see what it costs per month and per year. A reminder arrives 7 days before, a day before and on the payment day.	Dodaj płatność lub termin, a zobaczysz tu, ile to kosztuje miesięcznie i rocznie. Przypomnienie przyjdzie 7 dni wcześniej, dzień wcześniej i w dniu płatności.	common	F81SubsEmpty	
+subs_empty_body	нове	Додайте платіж або термін, і тут буде видно, скільки це на місяць і на рік. Нагадування прийде за 7 днів, за день і в день платежу.	Add a payment or an expiry date and you'll see what it costs per month and per year. A reminder arrives 7 days before, a day before and on the payment day.	Dodaj płatność lub termin ważności, a zobaczysz tu, ile to kosztuje miesięcznie i rocznie. Przypomnienie przyjdzie 7 dni wcześniej, dzień wcześniej i w dniu płatności.	common	F81SubsEmpty	
 subs_empty_examples	нове	Що сюди додають	What goes here	Co się tu dodaje	common	F81SubsEmpty	
 subs_example_subscriptions_hint	нове	Netflix, Spotify, хмара	Netflix, Spotify, cloud storage	Netflix, Spotify, chmura	common	F81SubsEmpty	
 subs_example_insurance_hint	нове	OC, житло, подорожі	car, home, travel	OC, mieszkanie, podróże	common	F81SubsEmpty	

@@ -100,8 +100,8 @@ loading_tasks_a11y	нове	Завантаження задач	Loading tasks	Ł
 empty_today	є	На сьогодні все	All done for today	Na dziś wszystko	common	StateTodayDone	main
 today_done_header	нове	Виконано сьогодні	Completed today	Ukończone dziś	common	StateTodayDone	ADR-014
 next_task	нове	Наступна задача — %1$s: «%2$s»	Next task %1$s: “%2$s”	Następne zadanie %1$s: „%2$s”	common	StateTodayDone	%1$s — relative_tomorrow або дата
-open_upcoming	нове	Відкрити «Майбутні»	Open Upcoming	Otwórz Nadchodzące	common	StateTodayDone	дошка
-open_today	нове	Відкрити «Сьогодні»	Open Today	Otwórz Dziś	common	FlowImportDone, FlowRestoreDone	дошка
+open_upcoming	нове	Відкрити «Майбутні»	Open Upcoming	Otwórz „Nadchodzące”	common	StateTodayDone	дошка
+open_today	нове	Відкрити «Сьогодні»	Open Today	Otwórz „Dziś”	common	FlowImportDone, FlowRestoreDone	дошка
 deferred_todoist	нове	one: Ще в Todoist: %1$d повторювана задача || few: Ще в Todoist: %1$d повторювані задачі || many: Ще в Todoist: %1$d повторюваних задач || other: Ще в Todoist: %1$d повторюваної задачі	one: Still in Todoist: %1$d recurring task || other: Still in Todoist: %1$d recurring tasks	one: Nadal w Todoist: %1$d zadanie cykliczne || few: Nadal w Todoist: %1$d zadania cykliczne || many: Nadal w Todoist: %1$d zadań cyklicznych || other: Nadal w Todoist: %1$d zadania cyklicznego	common	TodayDeferred, TodayDeferredDone	plurals; ADR-022, назва за ADR-028
 # Свайпи й snackbar
 action_complete	є	Виконати	Complete	Ukończ	common	StateSwipe, ReminderNotification	main
@@ -188,7 +188,7 @@ add_date_time	нове	Додати дату й час	Add date and time	Dodaj d
 task_add_deadline	змінено	Додати дедлайн	Add deadline	Dodaj termin ostateczny	common	StateDetailEmpty	ADR-028
 task_remove_deadline	змінено	Прибрати дедлайн	Remove deadline	Usuń termin ostateczny	common		ADR-028
 add_description	нове	Додати опис	Add description	Dodaj opis	common	StateDetailEmpty, WideNotesEmpty	ADR-010
-reminder_at_due	нове	у момент терміну	at the due time	w momencie terminu	common	TaskDetail	
+reminder_at_due	нове	у момент терміну	at the due time	o godzinie zadania	common	TaskDetail	
 reminder_needs_time	нове	спершу задайте час	set a time first	najpierw ustaw godzinę	common	StateDetailEmpty	
 reminder_may_be_late	нове	може запізнитися	may be late	może się spóźnić	common	ReminderNoExact	
 reminder_wont_arrive	нове	не прийде	won't arrive	nie dotrze	common	ReminderNotifDenied	
@@ -252,7 +252,7 @@ project_parent_a11y	нове	Батьківський проєкт	Parent projec
 project_parent_none	нове	Немає (верхній рівень)	None (top level)	Brak (najwyższy poziom)	common	FlowProjectNew	
 project_favorite	нове	В обраному	In favorites	W ulubionych	common	FlowProjectNew	
 project_delete_title	нове	Видалити проєкт «%1$s»?	Delete project “%1$s”?	Usunąć projekt „%1$s”?	common	FlowProjectDelete	
-project_delete_body	нове	У проєкті %1$s й %2$s. Що зробити із задачами?	The project has %1$s and %2$s. What should happen to the tasks?	W projekcie jest %1$s i %2$s. Co zrobić z zadaniami?	common	FlowProjectDelete	%1$s — inbox_count, %2$s — section_count
+project_delete_body	нове	У проєкті %1$s й %2$s. Що зробити із задачами?	The project has %1$s and %2$s. What should happen to the tasks?	Projekt zawiera: %1$s i %2$s. Co zrobić z zadaniami?	common	FlowProjectDelete	%1$s — inbox_count, %2$s — section_count
 section_count	нове	one: %1$d секція || few: %1$d секції || many: %1$d секцій || other: %1$d секції	one: %1$d section || other: %1$d sections	one: %1$d sekcja || few: %1$d sekcje || many: %1$d sekcji || other: %1$d sekcji	common	FlowProjectDelete	plurals; секції з імпорту (ADR-030)
 project_delete_move_inbox	нове	Перенести у «Вхідні»	Move to Inbox	Przenieś do Skrzynki	common	FlowProjectDelete	
 project_delete_move_summary	нове	one: %1$d задача лишиться, секції зникнуть || few: %1$d задачі лишаться, секції зникнуть || many: %1$d задач лишаться, секції зникнуть || other: %1$d задачі лишаться, секції зникнуть	one: %1$d task stays, sections are removed || other: %1$d tasks stay, sections are removed	one: %1$d zadanie zostanie, sekcje znikną || few: %1$d zadania zostaną, sekcje znikną || many: %1$d zadań zostanie, sekcje znikną || other: %1$d zadania zostanie, sekcje znikną	common	FlowProjectDelete	plurals
@@ -286,7 +286,7 @@ backup_last_header	нове	Остання копія	Last backup	Ostatnia kopia
 stat_tasks	нове	Задач	Tasks	Zadań	common	FlowBackup	підпис під числом
 stat_projects	нове	Проєктів	Projects	Projektów	common	FlowBackup	підпис під числом
 backup_restore_header	нове	Відновлення	Restore	Przywracanie	common	FlowBackup	
-backup_restore_needs_empty	нове	Відновлення можливе лише в порожнє сховище, а зараз у застосунку %1$s. Спершу видаліть поточні дані в налаштуваннях: застосунок перед цим збереже їх копію.	You can only restore into empty storage, and the app has %1$s now. First delete the current data in settings: the app will save a copy of it before that.	Przywracanie jest możliwe tylko do pustego magazynu, a teraz w aplikacji jest %1$s. Najpierw usuń bieżące dane w ustawieniach: aplikacja wcześniej zapisze ich kopię.	common	FlowBackup	%1$s — inbox_count; ADR-014
+backup_restore_needs_empty	нове	Відновлення можливе лише в порожнє сховище, а зараз у застосунку %1$s. Спершу видаліть поточні дані в налаштуваннях: застосунок перед цим збереже їх копію.	You can only restore into empty storage, and the app has %1$s now. First delete the current data in settings: the app will save a copy of it before that.	Przywracanie jest możliwe tylko do pustego magazynu, a aplikacja zawiera teraz %1$s. Najpierw usuń bieżące dane w ustawieniach: aplikacja wcześniej zapisze ich kopię.	common	FlowBackup	%1$s — inbox_count; ADR-014
 backup_due_title	нове	one: Остання копія — %1$d день тому || few: Остання копія — %1$d дні тому || many: Остання копія — %1$d днів тому || other: Остання копія — %1$d дня тому	one: Last backup %1$d day ago || other: Last backup %1$d days ago	one: Ostatnia kopia %1$d dzień temu || few: Ostatnia kopia %1$d dni temu || many: Ostatnia kopia %1$d dni temu || other: Ostatnia kopia %1$d dnia temu	common	StateBackupDue	plurals; ADR-015
 backup_due_body	нове	Якщо база пошкодиться, зміни після %1$s не відновляться.	If the database gets damaged, changes after %1$s can't be recovered.	Jeśli baza się uszkodzi, zmian po %1$s nie da się odzyskać.	common	StateBackupDue	%1$s — дата в родовому: «26 листопада»
 restore_preview_title	нове	Перевірка копії	Checking backup	Sprawdzanie kopii	common	FlowRestorePreview	
@@ -303,7 +303,7 @@ restore_confirm	нове	one: Відновити %1$d задачу || few: Ві�
 restore_busy_title	нове	Відновлення копії	Restoring backup	Przywracanie kopii	common	FlowRestoreBusy	ADR-029
 restore_in_progress	нове	Відновлюю…	Restoring…	Przywracanie…	common	FlowRestoreBusy	ADR-029
 restore_progress	нове	Відновлено %1$d з %2$d задач	Restored %1$d of %2$d tasks	Przywrócono %1$d z %2$d zadań	common	FlowRestoreBusy	ADR-029
-restore_cancel_note	нове	Усе відновлюється однією дією: «Скасувати» лишає сховище порожнім, як до початку.	It all restores in one step: Cancel leaves the storage empty, as before.	Wszystko przywraca się w jednym kroku: „Anuluj” zostawia puste miejsce, jak na początku.	common	FlowRestoreBusy	ADR-029
+restore_cancel_note	нове	Усе відновлюється однією дією: «Скасувати» лишає сховище порожнім, як до початку.	It all restores in one step: Cancel leaves the storage empty, as before.	Wszystko przywraca się w jednym kroku: „Anuluj” zostawia magazyn pusty, jak przed rozpoczęciem.	common	FlowRestoreBusy	ADR-029
 import_in_progress	нове	Переношу…	Importing…	Przenoszenie…	common		ADR-029
 import_progress	нове	Перенесено %1$d з %2$d задач	Imported %1$d of %2$d tasks	Przeniesiono %1$d z %2$d zadań	common		ADR-029
 restore_done_title	нове	Відновлено	Restored	Przywrócono	common	FlowRestoreDone	
@@ -330,14 +330,14 @@ import_stays_header	нове	Лишаються в Todoist	Staying in Todoist	Zo
 import_recurring_note	нове	Повторювані задачі. Застосунок ще не вміє повторів, тож їх перенесе окремий імпорт, без дублів. До того часу ведіть їх у Todoist.	Recurring tasks. The app can't repeat tasks yet, so a separate import will bring them over later, without duplicates. Until then, keep them in Todoist.	Zadania cykliczne. Aplikacja nie obsługuje jeszcze powtórzeń, więc przeniesie je osobny import, bez duplikatów. Do tego czasu prowadź je w Todoist.	common	FlowImportPreview	
 import_confirm	нове	one: Перенести %1$d задачу || few: Перенести %1$d задачі || many: Перенести %1$d задач || other: Перенести %1$d задачі	one: Import %1$d task || other: Import %1$d tasks	one: Przenieś %1$d zadanie || few: Przenieś %1$d zadania || many: Przenieś %1$d zadań || other: Przenieś %1$d zadania	common	FlowImportPreview	plurals
 import_done_title	нове	Задачі перенесено	Tasks imported	Zadania przeniesione	common	FlowImportDone	
-import_done_summary	нове	%1$s у %2$s. %3$s лишаються в Todoist.	%1$s in %2$s. %3$s stay in Todoist.	%1$s w %2$s. %3$s zostaje w Todoist.	common	FlowImportDone	%1$s — inbox_count, %2$s — project_count_in, %3$s — deferred_count
+import_done_summary	нове	%1$s у %2$s. %3$s лишаються в Todoist.	%1$s in %2$s. %3$s stay in Todoist.	%1$s w %2$s. W Todoist zostaje: %3$s.	common	FlowImportDone	%1$s — inbox_count, %2$s — project_count_in, %3$s — deferred_count
 import_done_source	нове	З Todoist, %1$s	From Todoist, %1$s	Z Todoist, %1$s	common	FlowImportDone	
 import_done_new_here	нове	Нові задачі відтепер записуйте тут	From now on, add new tasks here	Od teraz dodawaj nowe zadania tutaj	common	FlowImportDone	
 import_done_once_note	нове	Перенести з Todoist ще раз можна лише в порожнє сховище, тож задачі, додані туди після сьогодні, доведеться переписати вручну.	You can import from Todoist again only into empty storage, so tasks added there after today will have to be re-entered by hand.	Ponowne przeniesienie z Todoist jest możliwe tylko do pustego magazynu, więc zadania dodane tam po dzisiejszym dniu trzeba będzie przepisać ręcznie.	common	FlowImportDone	
 import_done_whats_left	нове	Що лишилося в Todoist	What's left in Todoist	Co zostało w Todoist	common	FlowImportDone	
 deferred_body	нове	Застосунок ще не вміє повторів, тому ці задачі не переносилися. Окремий імпорт додасть їх пізніше, без дублів, з тим самим звʼязком із Todoist. До того часу відмічайте їх у Todoist.	The app can't repeat tasks yet, so these tasks weren't brought over. A separate import will add them later, without duplicates and with the same link to Todoist. Until then, check them off in Todoist.	Aplikacja nie obsługuje jeszcze powtórzeń, więc tych zadań nie przeniesiono. Osobny import doda je później, bez duplikatów, z tym samym powiązaniem z Todoist. Do tego czasu odznaczaj je w Todoist.	common	FlowTodoistDeferred	ADR-015, ADR-022
 deferred_by_project	нове	За проєктами	By project	Według projektów	common	FlowTodoistDeferred	
-deferred_names_note	нове	Назви задач — у Todoist. Рядок «Ще в Todoist» зникне з «Огляду», коли всі повтори буде перенесено.	Task names are in Todoist. The “Still in Todoist” row will disappear from Browse once all recurring tasks are brought over.	Nazwy zadań są w Todoist. Wiersz „Nadal w Todoist” zniknie z Przeglądu, gdy wszystkie zadania cykliczne zostaną przeniesione.	common	FlowTodoistDeferred	
+deferred_names_note	нове	Назви задач — у Todoist. Рядок «Ще в Todoist» зникне з «Огляду», коли всі повтори буде перенесено.	Task names are in Todoist. The “Still in Todoist” row will disappear from Browse once all recurring tasks are brought over.	Nazwy zadań są w Todoist. Wiersz „Nadal w Todoist” zniknie z „Przeglądu”, gdy wszystkie zadania cykliczne zostaną przeniesione.	common	FlowTodoistDeferred	
 # Помилки бази й місця
 db_error_eyebrow	нове	Задачі не відкриваються	Tasks won't open	Zadania się nie otwierają	common	StateDbError, StateDbCorrupt	
 database_unavailable	змінено	Базу даних не вдалося відкрити. Ваші задачі не змінено.	Couldn't open the database. Your tasks weren't changed.	Nie udało się otworzyć bazy. Twoje zadania się nie zmieniły.	common		ADR-028

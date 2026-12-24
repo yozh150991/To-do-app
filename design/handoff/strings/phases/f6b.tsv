@@ -47,7 +47,7 @@ move_occurrence_body	нове	«%1$s» повторюється %2$s. Перен
 rest_of_series_unchanged	нове	Решта серії не зміниться.	The rest of the series won't change.	Reszta serii się nie zmieni.	common	F6bVirtualDrag	
 reschedule	нове	Перенести	Reschedule	Przenieś	common	F6bVirtualDrag	кнопка діалогу; «Перемістити» (move) — для секцій
 cal_day_title	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	F6bDay	дата · сума тривалості
-cal_overdue_block	нове	Прострочено: %1$s	Overdue: %1$s	Po terminie: %1$s	common	F6bDay	
+cal_overdue_block	нове	Прострочено: %1$s	Overdue: %1$s	Zaległe: %1$s	common	F6bDay	
 cal_now_a11y	нове	Зараз %1$s	Now %1$s	Teraz %1$s	common	F6bDay	
 cal_day_tasks_a11y	нове	one: %1$s, %2$d задача || few: %1$s, %2$d задачі || many: %1$s, %2$d задач || other: %1$s, %2$d задачі	one: %1$s, %2$d task || other: %1$s, %2$d tasks	one: %1$s, %2$d zadanie || few: %1$s, %2$d zadania || many: %1$s, %2$d zadań || other: %1$s, %2$d zadania	common	F6bMonth	клітинка місяця; без задач — лише дата
 collapse	нове	Згорнути	Collapse	Zwiń	common	F6bTray	

@@ -152,6 +152,14 @@
 - **Дати.** Застосунок форматує дати власними масивами (`weekday_*`, `month_*`, як у `main`). Для заголовків днів і TalkBack додано повні назви днів (`weekday_full_*`), знахідний відмінок («на середу», `weekday_acc_*`), родовий місяця («7 грудня», `month_gen_*`) і назву місяця («Грудень 2026», `month_title_*`).
 - **Каталоги пізніших фаз** — `strings/phases/<фаза>.tsv`, той самий формат. Генератор перевіряє їх щоразу (дублікати ключів між фазами, плейсхолдери, форми множини, апостроф ʼ), але в `out/` кладе лише з `--with f1b,f2` чи `--with all`. Колонка «джерело» тут здебільшого порожня: усі en і pl пізніших фаз — переклад цього пакета, його варто переглянути. Тексти, що не є рядками застосунку (приклади даних, назви пристроїв, підписи дошки), у каталоги не взято. Перед стартом фази каталог звіряють із тодішніми макетами й специфікацією.
 - **TalkBack і дати.** Підпис поля «%1$s: %2$s. Змінити» (`field_change_a11y`) бере повну дату («понеділок, 7 грудня»), а не скорочену з крапкою, інакше виходить «груд.. Змінити». Артборди виправлено так само.
+- **Польська вичитка (ADR-034).** pl-колонку всіх каталогів звірено зі словником ADR-028 і рядками `main`; виправлено 30 ключів:
+  - «Termin» як час задачі → «Godzina zadania», «o godzinie zadania»: `reminder_at_due`, `reminder_anchor_due`, `reminder_due_needs_time_hint`, `settings_auto_reminder_at_due`, `quick_add_reminder_before_a11y`; у фільтрі `field_due` → «Data lub termin ostateczny», `query_explain_p1_next7` так само;
+  - «po terminie» → «Zaległe»: `overdue_by_days`, `overdue` (Ф4), `cal_overdue_block`, `overdue_a11y` (Ф8.1, «Zaległa płatność»);
+  - кількість після двокрапки: `project_delete_body`, `section_delete_body`, `import_done_summary`, `backup_restore_needs_empty`; форма `other` у `cloud_down_body` і `web_offline_banner`;
+  - назви вкладок у лапках: `open_upcoming`, `open_today`, `deferred_names_note`, `deferred_recurring_file_hint`;
+  - словник і стиль: `urgent_done` «Zrobione» → «Ukończ», `filters_builtin` «Gotowe» → «Wbudowane», `end_label` → «Koniec», `sub_repeat_yearly` → «rocznie» (пара до «miesięcznie»), `shortcut_close` → «okno dialogowe», `subs_empty_body` → «termin ważności», `quick_add_reminder_daily_a11y`, `location_needs_always_body`, `restore_cancel_note`.
+
+  Вичитку зроблено без носія мови: перед релізом польської версії рядки варто показати людині, для якої польська рідна.
 - **Апостроф** в en (`doesn't`) у `composeResources` лишається як є; в `android/` генератор екранує його (`\'`), як вимагає aapt.
 
 ## 7. Пробна збірка
@@ -185,7 +193,7 @@
 | TalkBack «… 7 груд.. Змінити» | «… понеділок, 7 грудня. Змінити» | 11 артбордів Ф1b, Ф3, Ф6a, Ф9 | подвійна крапка; див. §6 |
 | кнопка «⌫» без назви | TalkBack «Стерти цифру» | F9Lock | у кнопки має бути назва |
 
-Лишено як є: «Лишаються в Todoist» на `FlowImportPreview` і `FlowImportDone` — це опис до перенесення за ADR-015, а не назва відкладених («Ще в Todoist», ADR-028). ADR-027 п. 8 згадує «Odebrane» (4,28) як найдовший польський підпис. Висновок ADR (усі мови ростуть до 16 sp) не змінюється, бо «Płatności» теж влазить, але слово в ADR застаріло: його варто поправити наступним ADR, а не тихо.
+Лишено як є: «Лишаються в Todoist» на `FlowImportPreview` і `FlowImportDone` — це опис до перенесення за ADR-015, а не назва відкладених («Ще в Todoist», ADR-028). ADR-027 п. 8 згадував «Odebrane» (4,28) як найдовший польський підпис; ADR-034 уточнив: найдовший — «Płatności», висновок ADR-027 (усі мови ростуть до 16 sp) той самий.
 
 ## 9. Пізніші фази: Ф1b–Ф9 і Ф8.1
 

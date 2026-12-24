@@ -19,7 +19,7 @@ rename	нове	Перейменувати	Rename	Zmień nazwę	common	F1bSectio
 move_to_other_project	нове	Перенести в інший проєкт…	Move to another project…	Przenieś do innego projektu…	common	F1bSectionMenu	
 section_delete_ellipsis	нове	Видалити секцію…	Delete section…	Usuń sekcję…	common	F1bSectionMenu	
 section_delete_title	нове	Видалити секцію «%1$s»?	Delete section “%1$s”?	Usunąć sekcję „%1$s”?	common	F1bSectionDelete	
-section_delete_body	нове	У секції %1$s. Що з ними зробити?	The section has %1$s. What should happen to them?	W sekcji jest %1$s. Co z nimi zrobić?	common	F1bSectionDelete	%1$s — inbox_count
+section_delete_body	нове	У секції %1$s. Що з ними зробити?	The section has %1$s. What should happen to them?	Sekcja zawiera: %1$s. Co z nimi zrobić?	common	F1bSectionDelete	%1$s — inbox_count
 section_delete_keep	нове	Лишити в проєкті «%1$s»	Keep in project “%1$s”	Zostaw w projekcie „%1$s”	common	F1bSectionDelete	
 section_delete_keep_summary	нове	Задачі стануть без секції	Tasks will have no section	Zadania będą bez sekcji	common	F1bSectionDelete	
 section_delete_with_tasks	нове	Видалити разом із секцією	Delete with the section	Usuń razem z sekcją	common	F1bSectionDelete	

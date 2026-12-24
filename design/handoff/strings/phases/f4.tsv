@@ -21,7 +21,7 @@ widget_refresh_failed	нове	Не вдалося оновити	Couldn't refre
 widget_shown_as_of	нове	показано стан о %1$s	showing state as of %1$s	stan z %1$s	android	F4States	
 refresh	нове	Оновити	Refresh	Odśwież	common	F4States	
 widget_config_title	нове	Віджет	Widget	Widżet	android	F4Config	
-overdue	нове	прострочено	overdue	po terminie	common	F4Config	мета рядка «3 груд. · прострочено»
+overdue	нове	прострочено	overdue	zaległe	common	F4Config	мета рядка «3 груд. · прострочено»
 widget_row_content	нове	Що в рядку	What's in a row	Co w wierszu	android	F4Config	
 widget_row_date_hint	нове	або проєкт, якщо дати немає	or the project if there's no date	lub projekt, jeśli nie ma daty	android	F4Config	
 widget_priority_color	нове	Колір пріоритету	Priority colour	Kolor priorytetu	android	F4Config	

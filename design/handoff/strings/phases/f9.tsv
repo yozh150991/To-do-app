@@ -22,13 +22,13 @@ reminder_repeat_weekdays	нове	Дні тижня	Days of the week	Dni tygodni
 every_label	нове	Кожні	Every	Co	common	F9ReminderInterval	
 from_to_label	нове	Від і до	From and to	Od i do	common	F9ReminderInterval	
 from_to_hint	нове	поза цим часом мовчить	silent outside these hours	poza tymi godzinami milczy	common	F9ReminderInterval	
-end_label	нове	Закінчити	End	Zakończ	common	F9ReminderInterval	
+end_label	нове	Закінчити	End	Koniec	common	F9ReminderInterval	
 end_after_n_hint	нове	або після N разів	or after N times	lub po N razach	common	F9ReminderInterval	
 reminder_next_times	нове	Найближчі: %1$s	Next: %1$s	Najbliższe: %1$s	common	F9ReminderInterval	
 reminder_interval_syntax_hint	нове	Те саме у швидкому додаванні: %1$s	Same in Quick Add: %1$s	To samo w szybkim dodawaniu: %1$s	common	F9ReminderInterval	%1$s — приклад мовою інтерфейсу («!кожні 2 год 9-18 до 31.12»)
 time_range_a11y	нове	%1$s – %2$s	%1$s – %2$s	%1$s – %2$s	common	F9ReminderInterval	
 urgent_reminder_title	нове	Термінове нагадування · %1$s	Urgent reminder · %1$s	Pilne przypomnienie · %1$s	android	F9UrgentReminder	
-urgent_done	нове	Виконано	Done	Zrobione	android	F9UrgentReminder	кнопка; history_completed — запис історії
+urgent_done	нове	Виконано	Done	Ukończ	android	F9UrgentReminder	кнопка; history_completed — запис історії
 urgent_repeat_note	нове	Звук і вібрація до дії · повторить через %1$s	Sound and vibration until you act · repeats in %1$s	Dźwięk i wibracje do reakcji · powtórzy za %1$s	android	F9UrgentReminder	
 morning_summary_app	нове	ранкове зведення	morning summary	poranne podsumowanie	android	F9MorningSummary	підзаголовок системного сповіщення
 morning_summary_title	нове	one: На сьогодні %1$d задача, %2$s || few: На сьогодні %1$d задачі, %2$s || many: На сьогодні %1$d задач, %2$s || other: На сьогодні %1$d задачі, %2$s	one: %1$d task today, %2$s || other: %1$d tasks today, %2$s	one: Na dziś %1$d zadanie, %2$s || few: Na dziś %1$d zadania, %2$s || many: Na dziś %1$d zadań, %2$s || other: Na dziś %1$d zadania, %2$s	android	F9MorningSummary	%2$s — overdue_count; без прострочених — без коми й %2$s (morning_summary_title_plain)
@@ -57,7 +57,7 @@ location_other	нове	Інше місце…	Another place…	Inne miejsce…	
 location_radius	нове	Радіус	Radius	Promień	android	F9Location	
 location_radius_hint	нове	менше — точніше, але пізніше спрацьовує	smaller is more precise but triggers later	mniejszy — dokładniej, ale później się uruchamia	android	F9Location	
 location_needs_always	нове	Потрібен доступ до місця «Завжди»	Location access “All the time” is needed	Potrzebny jest dostęp do lokalizacji „Zawsze”	android	F9Location	назва варіанта — як в Android тієї мови
-location_needs_always_body	нове	Android дає його лише через налаштування. Без нього працюють звичайні нагадування за часом.	Android only grants it in settings. Without it, ordinary time reminders still work.	Android przyznaje go tylko w ustawieniach. Bez niego działają zwykłe przypomnienia o czasie.	android	F9Location	
+location_needs_always_body	нове	Android дає його лише через налаштування. Без нього працюють звичайні нагадування за часом.	Android only grants it in settings. Without it, ordinary time reminders still work.	Android przyznaje go tylko w ustawieniach. Bez niego działają zwykłe przypomnienia o godzinie.	android	F9Location	
 phone_calendar_title	нове	Календар телефона	Phone calendar	Kalendarz telefonu	android	F9CalendarSync	
 calendar_show_tasks	нове	Показувати задачі в календарі	Show tasks in the calendar	Pokazuj zadania w kalendarzu	android	F9CalendarSync	
 calendar_show_tasks_hint	нове	лише задачі з часом; з календаря сюди нічого не пишеться	only tasks with a time; nothing is written back from the calendar	tylko zadania z godziną; z kalendarza nic tu nie trafia	android	F9CalendarSync	

@@ -169,8 +169,8 @@
     <string name="loading_tasks_a11y">Ładowanie zadań</string>
     <string name="today_done_header">Ukończone dziś</string>
     <string name="next_task">Następne zadanie %1$s: „%2$s”</string>
-    <string name="open_upcoming">Otwórz Nadchodzące</string>
-    <string name="open_today">Otwórz Dziś</string>
+    <string name="open_upcoming">Otwórz „Nadchodzące”</string>
+    <string name="open_today">Otwórz „Dziś”</string>
     <string name="snackbar_deleted">Usunięto: %1$s</string>
     <string name="snackbar_rescheduled">Przeniesiono na %1$s: %2$s</string>
     <string name="error_title_not_saved">Nie zapisano nazwy</string>
@@ -217,7 +217,7 @@
     <string name="field_time">Godzina</string>
     <string name="add_date_time">Dodaj datę i godzinę</string>
     <string name="add_description">Dodaj opis</string>
-    <string name="reminder_at_due">w momencie terminu</string>
+    <string name="reminder_at_due">o godzinie zadania</string>
     <string name="reminder_needs_time">najpierw ustaw godzinę</string>
     <string name="reminder_may_be_late">może się spóźnić</string>
     <string name="reminder_wont_arrive">nie dotrze</string>
@@ -265,7 +265,7 @@
     <string name="project_parent_none">Brak (najwyższy poziom)</string>
     <string name="project_favorite">W ulubionych</string>
     <string name="project_delete_title">Usunąć projekt „%1$s”?</string>
-    <string name="project_delete_body">W projekcie jest %1$s i %2$s. Co zrobić z zadaniami?</string>
+    <string name="project_delete_body">Projekt zawiera: %1$s i %2$s. Co zrobić z zadaniami?</string>
     <string name="project_delete_move_inbox">Przenieś do Skrzynki</string>
     <string name="project_delete_with_tasks">Usuń razem z projektem</string>
     <string name="project_delete_with_tasks_summary">Zadania zostaną usunięte</string>
@@ -293,7 +293,7 @@
     <string name="stat_tasks">Zadań</string>
     <string name="stat_projects">Projektów</string>
     <string name="backup_restore_header">Przywracanie</string>
-    <string name="backup_restore_needs_empty">Przywracanie jest możliwe tylko do pustego magazynu, a teraz w aplikacji jest %1$s. Najpierw usuń bieżące dane w ustawieniach: aplikacja wcześniej zapisze ich kopię.</string>
+    <string name="backup_restore_needs_empty">Przywracanie jest możliwe tylko do pustego magazynu, a aplikacja zawiera teraz %1$s. Najpierw usuń bieżące dane w ustawieniach: aplikacja wcześniej zapisze ich kopię.</string>
     <string name="backup_due_body">Jeśli baza się uszkodzi, zmian po %1$s nie da się odzyskać.</string>
     <string name="restore_preview_title">Sprawdzanie kopii</string>
     <string name="restore_preview_ok">Plik jest cały. Format v%1$d, suma kontrolna się zgadza, powiązania między wpisami są poprawne.</string>
@@ -308,7 +308,7 @@
     <string name="restore_busy_title">Przywracanie kopii</string>
     <string name="restore_in_progress">Przywracanie…</string>
     <string name="restore_progress">Przywrócono %1$d z %2$d zadań</string>
-    <string name="restore_cancel_note">Wszystko przywraca się w jednym kroku: „Anuluj” zostawia puste miejsce, jak na początku.</string>
+    <string name="restore_cancel_note">Wszystko przywraca się w jednym kroku: „Anuluj” zostawia magazyn pusty, jak przed rozpoczęciem.</string>
     <string name="import_in_progress">Przenoszenie…</string>
     <string name="import_progress">Przeniesiono %1$d z %2$d zadań</string>
     <string name="restore_done_title">Przywrócono</string>
@@ -331,14 +331,14 @@
     <string name="import_stays_header">Zostają w Todoist</string>
     <string name="import_recurring_note">Zadania cykliczne. Aplikacja nie obsługuje jeszcze powtórzeń, więc przeniesie je osobny import, bez duplikatów. Do tego czasu prowadź je w Todoist.</string>
     <string name="import_done_title">Zadania przeniesione</string>
-    <string name="import_done_summary">%1$s w %2$s. %3$s zostaje w Todoist.</string>
+    <string name="import_done_summary">%1$s w %2$s. W Todoist zostaje: %3$s.</string>
     <string name="import_done_source">Z Todoist, %1$s</string>
     <string name="import_done_new_here">Od teraz dodawaj nowe zadania tutaj</string>
     <string name="import_done_once_note">Ponowne przeniesienie z Todoist jest możliwe tylko do pustego magazynu, więc zadania dodane tam po dzisiejszym dniu trzeba będzie przepisać ręcznie.</string>
     <string name="import_done_whats_left">Co zostało w Todoist</string>
     <string name="deferred_body">Aplikacja nie obsługuje jeszcze powtórzeń, więc tych zadań nie przeniesiono. Osobny import doda je później, bez duplikatów, z tym samym powiązaniem z Todoist. Do tego czasu odznaczaj je w Todoist.</string>
     <string name="deferred_by_project">Według projektów</string>
-    <string name="deferred_names_note">Nazwy zadań są w Todoist. Wiersz „Nadal w Todoist” zniknie z Przeglądu, gdy wszystkie zadania cykliczne zostaną przeniesione.</string>
+    <string name="deferred_names_note">Nazwy zadań są w Todoist. Wiersz „Nadal w Todoist” zniknie z „Przeglądu”, gdy wszystkie zadania cykliczne zostaną przeniesione.</string>
     <string name="db_error_eyebrow">Zadania się nie otwierają</string>
     <string name="db_error_title">Nie udało się otworzyć bazy danych</string>
     <string name="db_error_migration_body">Aktualizację bazy przerwał błąd zapisu, więc dane zostały bez zmian. Zwykle pomaga kolejna próba; jeśli nie — uruchom telefon ponownie.</string>

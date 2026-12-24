@@ -1,7 +1,7 @@
 key	status	uk	en	pl	where	boards	source
 # Ф6a · фільтри й шаблони
 filters_mine	нове	Мої	Mine	Moje	common	F6aFilters	
-filters_builtin	нове	Готові	Built-in	Gotowe	common	F6aFilters	
+filters_builtin	нове	Готові	Built-in	Wbudowane	common	F6aFilters	
 filter_builtin_no_date	нове	Без дати	No date	Bez daty	common	F6aFilters, F6aSmartView	запит під назвою — мова запитів, не перекладається («no date»)
 filter_builtin_this_week	нове	Цей тиждень	This week	Ten tydzień	common	F6aFilters	
 filter_builtin_overdue	нове	Прострочені	Overdue	Zaległe	common	F6aFilters, F6aSmartView	
@@ -20,7 +20,7 @@ cond_in_past	нове	у минулому	in the past	w przeszłości	common	F6a
 add_condition	нове	Умова	Condition	Warunek	common	F6aBuilder	кнопка «+ Умова»
 cond_all	нове	усі умови (І)	all conditions (AND)	wszystkie warunki (I)	common	F6aBuilder	
 cond_any	нове	будь-яка (АБО)	any (OR)	dowolny (LUB)	common	F6aBuilder	
-field_due	нове	Термін	Due	Termin	common	F6aBuilder, F6aFieldPicker	
+field_due	нове	Термін	Due	Data lub termin ostateczny	common	F6aBuilder, F6aFieldPicker	
 cond_next_7_days	нове	наступні 7 днів	next 7 days	następne 7 dni	common	F6aBuilder	
 cond_none	нове	немає	none	brak	common	F6aBuilder	
 cond_not	нове	НЕ	NOT	NIE	common	F6aBuilder	
@@ -46,7 +46,7 @@ query	нове	Запит	Query	Zapytanie	common	F6aQuery
 query_parsed_as	нове	Як прочитано	How it was read	Jak odczytano	common	F6aQuery	
 query_group_n	нове	Група %1$d · %2$s	Group %1$d · %2$s	Grupa %1$d · %2$s	common	F6aQuery	
 query_explain_overdue	нове	запланована дата в минулому	scheduled date in the past	zaplanowana data w przeszłości	common	F6aQuery	пояснення будуються з частин; ці три — з дошки
-query_explain_p1_next7	нове	пріоритет %1$d і термін у найближчі %2$d днів	priority %1$d and due in the next %2$d days	priorytet %1$d i termin w najbliższych %2$d dniach	common	F6aQuery	
+query_explain_p1_next7	нове	пріоритет %1$d і термін у найближчі %2$d днів	priority %1$d and due in the next %2$d days	priorytet %1$d i data lub termin ostateczny w najbliższych %2$d dniach	common	F6aQuery	
 query_explain_no_date_except	нове	без дати, крім проєкту «%1$s»	no date, except project “%1$s”	bez daty, oprócz projektu „%1$s”	common	F6aQuery	
 query_first_group_only	нове	Задача лише в першій групі	Task in the first group only	Zadanie tylko w pierwszej grupie	common	F6aQuery	
 query_first_group_only_hint	нове	інакше одна задача може бути в кількох	otherwise one task can be in several	w przeciwnym razie jedno zadanie może być w kilku	common	F6aQuery	

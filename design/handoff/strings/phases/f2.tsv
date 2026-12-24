@@ -1,7 +1,7 @@
 key	status	uk	en	pl	where	boards	source
 # Ф2 · повний Quick Add
 quick_add_recognized_a11y	нове	Розпізнані властивості	Recognized properties	Rozpoznane właściwości	common	F2QuickAddFull	
-quick_add_reminder_before_a11y	нове	Нагадування о %1$s, за %2$s до терміну	Reminder at %1$s, %2$s before the due time	Przypomnienie o %1$s, %2$s przed terminem	common	F2QuickAddFull	
+quick_add_reminder_before_a11y	нове	Нагадування о %1$s, за %2$s до терміну	Reminder at %1$s, %2$s before the due time	Przypomnienie o %1$s, %2$s przed godziną zadania	common	F2QuickAddFull	
 quick_add_deadline_a11y	нове	Дедлайн %1$s	Deadline %1$s	Termin ostateczny %1$s	common	F2QuickAddFull	
 quick_add_deadline_next_year	нове	Дедлайн %1$s уже минув цього року — дата взята наступного: %2$s. Дотик до підсвіченого слова повертає його в назву.	Deadline %1$s has already passed this year, so next year's date is used: %2$s. Tap the highlighted word to put it back in the name.	Termin ostateczny %1$s już minął w tym roku — przyjęto datę z następnego roku: %2$s. Dotknij podświetlonego słowa, aby wróciło do nazwy.	common	F2QuickAddFull	
 quick_add_name_preview	нове	Назва: «%1$s»	Name: “%1$s”	Nazwa: „%1$s”	common	F2QuickAddFull	
@@ -108,7 +108,7 @@ quick_add_keys_hint	нове	Enter — додати · Tab — до чипів �
 # Ф2 · доімпорт повторів (ADR-021)
 deferred_recurring_ready	нове	Повтори вже працюють. Створіть файл скриптом перенесення в режимі повторів і додайте його сюди: задачі додадуться до наявних, без дублів, з тим самим звʼязком із Todoist.	Recurring tasks work now. Create a file with the import script in recurring mode and add it here: the tasks will be added to the existing ones, without duplicates and with the same link to Todoist.	Powtórzenia już działają. Utwórz plik skryptem przenoszenia w trybie powtórzeń i dodaj go tutaj: zadania dołączą do istniejących, bez duplikatów, z tym samym powiązaniem z Todoist.	common	F2Deferred	ADR-021
 add_recurring_from_file	нове	Додати повтори з файлу…	Add recurring tasks from file…	Dodaj powtórzenia z pliku…	common	F2Deferred	ADR-021
-deferred_recurring_file_hint	нове	Файл створює import.ts --recurring-only. Рядок «Ще в Todoist» зникне з «Огляду», щойно всі повтори буде додано.	The file is made by import.ts --recurring-only. The “Still in Todoist” row disappears from Browse as soon as all recurring tasks are added.	Plik tworzy import.ts --recurring-only. Wiersz „Nadal w Todoist” zniknie z Przeglądu, gdy wszystkie powtórzenia zostaną dodane.	common	F2Deferred	
+deferred_recurring_file_hint	нове	Файл створює import.ts --recurring-only. Рядок «Ще в Todoist» зникне з «Огляду», щойно всі повтори буде додано.	The file is made by import.ts --recurring-only. The “Still in Todoist” row disappears from Browse as soon as all recurring tasks are added.	Plik tworzy import.ts --recurring-only. Wiersz „Nadal w Todoist” zniknie z „Przeglądu”, gdy wszystkie powtórzenia zostaną dodane.	common	F2Deferred	
 recurring_preview_ok	нове	Файл цілий. Повтори з Todoist, формат v%1$d, контрольна сума збігається.	The file is intact. Recurring tasks from Todoist, format v%1$d, checksum matches.	Plik jest cały. Powtórzenia z Todoist, format v%1$d, suma kontrolna się zgadza.	common	F2ImportPreview	
 row_recurring_tasks	нове	Повторювані задачі	Recurring tasks	Zadania cykliczne	common	F2ImportPreview	
 row_subtasks_under	нове	Підзадачі під ними	Subtasks under them	Podzadania pod nimi	common	F2ImportPreview	

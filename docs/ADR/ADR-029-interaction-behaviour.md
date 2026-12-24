@@ -48,7 +48,7 @@
 | `restore_progress` | Відновлено %1$d з %2$d задач | Restored %1$d of %2$d tasks | Przywrócono %1$d z %2$d zadań |
 | `import_in_progress` | Переношу… | Importing… | Przenoszenie… |
 | `import_progress` | Перенесено %1$d з %2$d задач | Imported %1$d of %2$d tasks | Przeniesiono %1$d z %2$d zadań |
-| `restore_cancel_note` | Усе відновлюється однією дією: «Скасувати» лишає сховище порожнім, як до початку. | It all restores in one step: Cancel leaves the storage empty, as before. | Wszystko przywraca się w jednym kroku: „Anuluj” zostawia puste miejsce, jak na początku. |
+| `restore_cancel_note` | Усе відновлюється однією дією: «Скасувати» лишає сховище порожнім, як до початку. | It all restores in one step: Cancel leaves the storage empty, as before. | Wszystko przywraca się w jednym kroku: „Anuluj” zostawia puste miejsce, jak na początku. *(pl уточнено в ADR-034)* |
 
 `snackbar_updated` («Змінено: …») більше не потрібен (п. 3). `%1$s` дати в `snackbar_rescheduled` — «завтра», «сьогодні» або дата за `date_day_month` з днем тижня.
 
