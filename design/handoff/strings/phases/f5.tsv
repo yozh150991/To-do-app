@@ -1,0 +1,79 @@
+key	status	uk	en	pl	where	boards	source
+# Ф5a і Ф5b · акаунт і синхронізація
+account_sync_title	нове	Акаунт і синхронізація	Account and sync	Konto i synchronizacja	common	F5SignIn	
+sign_in_intro	нове	Увійдіть, щоб ті самі задачі були на інших телефонах, у браузері й на компʼютері. Без входу все працює як зараз, лише на цьому телефоні.	Sign in to have the same tasks on your other phones, in the browser and on your computer. Without signing in everything works as it does now, on this phone only.	Zaloguj się, aby mieć te same zadania na innych telefonach, w przeglądarce i na komputerze. Bez logowania wszystko działa jak teraz, tylko na tym telefonie.	common	F5SignIn	
+email_label	нове	Електронна пошта	Email	E-mail	common	F5SignIn	
+email_placeholder	нове	name@example.com	name@example.com	name@example.com	common	F5SignIn	не перекладається
+email_code_hint	нове	надішлемо код для входу, пароль не потрібен	we'll send a sign-in code, no password needed	wyślemy kod logowania, hasło nie jest potrzebne	common	F5SignIn	
+get_code	нове	Отримати код	Get code	Wyślij kod	common	F5SignIn	
+sign_in_point_local	нове	Задачі лишаються на телефоні	Tasks stay on your phone	Zadania zostają na telefonie	common	F5SignIn	
+sign_in_point_local_hint	нове	хмара — копія для синхронізації, не умова роботи	the cloud is a copy for syncing, not a requirement	chmura to kopia do synchronizacji, a nie warunek działania	common	F5SignIn	
+sign_in_point_offline	нове	Хмара недоступна?	Cloud unavailable?	Chmura niedostępna?	common	F5SignIn	
+sign_in_point_offline_hint	нове	телефон працює далі, зміни дочекаються	the phone keeps working and changes will wait	telefon działa dalej, zmiany poczekają	common	F5SignIn	
+sign_out_note	нове	Вийти з акаунта можна будь-коли: задачі лишаться на цьому телефоні.	You can sign out at any time: your tasks will stay on this phone.	Możesz wylogować się w każdej chwili: zadania zostaną na tym telefonie.	common	F5SignIn	
+claim_title	нове	Перенести в хмару	Move to the cloud	Przenieś do chmury	common	F5ClaimEmpty	
+claim_empty_body	нове	Хмара цього акаунта порожня. Задачі з телефона стануть першою копією — один раз, без дублів.	This account's cloud is empty. Tasks from the phone will become the first copy, once, without duplicates.	Chmura tego konta jest pusta. Zadania z telefonu staną się pierwszą kopią — jeden raz, bez duplikatów.	common	F5ClaimEmpty	
+claim_inbox_note	нове	разом із «Вхідні» — він один	including Inbox: there's only one	razem ze „Skrzynką” — jest tylko jedna	common	F5ClaimEmpty	назва «Вхідні» — як inbox у Ф1a
+claim_done_count	нове	one: з них %1$d виконана || few: з них %1$d виконані || many: з них %1$d виконаних || other: з них %1$d виконаної	one: %1$d of them completed || other: %1$d of them completed	one: w tym %1$d ukończone || few: w tym %1$d ukończone || many: w tym %1$d ukończonych || other: w tym %1$d ukończonego	common	F5ClaimEmpty	
+claim_pending_changes	нове	Зміни, ще не відправлені	Changes not sent yet	Zmiany jeszcze niewysłane	common	F5ClaimEmpty	
+claim_pending_changes_hint	нове	увійдуть у перенесення	will be included in the move	zostaną uwzględnione w przeniesieniu	common	F5ClaimEmpty	
+claim_backup_note	нове	Спершу телефон зробить резервну копію. Якщо перенесення перерветься, його можна повторити: зайвого не додасться.	The phone will make a backup first. If the move is interrupted you can repeat it, and nothing extra will be added.	Najpierw telefon zrobi kopię zapasową. Jeśli przeniesienie zostanie przerwane, można je powtórzyć: nic zbędnego się nie doda.	common	F5ClaimEmpty	
+claim_confirm	нове	Перенести	Move	Przenieś	common	F5ClaimEmpty	
+claim_choice_title	нове	У хмарі вже є задачі	The cloud already has tasks	W chmurze są już zadania	common	F5ClaimChoice	
+claim_choice_body	нове	Цей акаунт уже має дані з іншого пристрою. Як поєднати з тим, що на телефоні?	This account already has data from another device. How should it be combined with what's on this phone?	To konto ma już dane z innego urządzenia. Jak połączyć je z tym, co jest na telefonie?	common	F5ClaimChoice	
+in_cloud	нове	У хмарі	In the cloud	W chmurze	common	F5ClaimChoice	
+cloud_last_change	нове	остання зміна %1$s · %2$s	last change %1$s · %2$s	ostatnia zmiana %1$s · %2$s	common	F5ClaimChoice	час, пристрій
+on_this_phone	нове	На цьому телефоні	On this phone	Na tym telefonie	common	F5ClaimChoice	
+not_synced	нове	не синхронізовані	not synced	niezsynchronizowane	common	F5ClaimChoice	
+claim_replace_local	нове	Замінити дані телефона хмарними	Replace phone data with cloud data	Zastąp dane telefonu danymi z chmury	common	F5ClaimChoice	
+claim_replace_local_hint	нове	one: %1$d задача з телефона спершу збережеться в резервну копію || few: %1$d задачі з телефона спершу збережуться в резервну копію || many: %1$d задач з телефона спершу збережуться в резервну копію || other: %1$d задачі з телефона спершу збережуться в резервну копію	one: %1$d task from the phone will be saved to a backup first || other: %1$d tasks from the phone will be saved to a backup first	one: %1$d zadanie z telefonu najpierw trafi do kopii zapasowej || few: %1$d zadania z telefonu najpierw trafią do kopii zapasowej || many: %1$d zadań z telefonu najpierw trafi do kopii zapasowej || other: %1$d zadania z telefonu najpierw trafi do kopii zapasowej	common	F5ClaimChoice	
+claim_append_backup	нове	Додати з резервної копії	Add from a backup	Dodaj z kopii zapasowej	common	F5ClaimChoice	
+claim_append_backup_hint	нове	задачі з копії додадуться до хмарних; спершу — перевірка без змін	tasks from the backup are added to the cloud ones; first comes a check that changes nothing	zadania z kopii dołączą do tych w chmurze; najpierw sprawdzenie bez zmian	common	F5ClaimChoice	
+claim_no_merge_note	нове	Автоматичного злиття двох наборів немає: однакові назви не обʼєднуються, «Вхідні» лишається один.	The two sets aren't merged automatically: identical names aren't combined, and there's still one Inbox.	Nie ma automatycznego scalania dwóch zestawów: takie same nazwy nie są łączone, „Skrzynka” zostaje jedna.	common	F5ClaimChoice	
+sign_out	нове	Вийти з акаунта	Sign out	Wyloguj się	common	F5ClaimChoice	
+next	нове	Далі	Next	Dalej	common	F5ClaimChoice	
+backup_file_summary	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	F5AppendDryRun	кількість задач (inbox_count) · кількість проєктів (project_count)
+append_tasks_added	нове	Додасться задач	Tasks to add	Zadania do dodania	common	F5AppendDryRun	
+append_projects_added	нове	Додасться проєктів	Projects to add	Projekty do dodania	common	F5AppendDryRun	
+append_project_new_hint	нове	«%1$s» — нового в хмарі немає	“%1$s”: not in the cloud yet	„%1$s” — nie ma go jeszcze w chmurze	common	F5AppendDryRun	
+append_already_in_cloud	нове	Вже є в хмарі	Already in the cloud	Już w chmurze	common	F5AppendDryRun	
+append_by_id	нове	за ідентифікатором	by ID	według identyfikatora	common	F5AppendDryRun	
+append_orphans	нове	one: %1$d підзадача без батьківської задачі || few: %1$d підзадачі без батьківської задачі || many: %1$d підзадач без батьківської задачі || other: %1$d підзадачі без батьківської задачі	one: %1$d subtask without a parent task || other: %1$d subtasks without a parent task	one: %1$d podzadanie bez zadania nadrzędnego || few: %1$d podzadania bez zadania nadrzędnego || many: %1$d podzadań bez zadania nadrzędnego || other: %1$d podzadania bez zadania nadrzędnego	common	F5AppendDryRun	
+append_orphan_body	нове	«%1$s» посилається на задачу, якої немає ні в копії, ні в хмарі. Нічого не додано.	“%1$s” refers to a task that's in neither the backup nor the cloud. Nothing was added.	„%1$s” odwołuje się do zadania, którego nie ma ani w kopii, ani w chmurze. Nic nie dodano.	common	F5AppendDryRun	
+other_file	нове	Інший файл	Another file	Inny plik	common	F5AppendDryRun	
+append_without_orphans	нове	Додати %1$d без неї	Add %1$d without it	Dodaj %1$d bez niego	common	F5AppendDryRun	для кількох підзадач — append_without_orphans_many
+append_without_orphans_many	нове	Додати %1$d без них	Add %1$d without them	Dodaj %1$d bez nich	common	F5AppendDryRun	
+append_idempotent_note	нове	Повторне додавання тієї самої копії нічого не подвоїть.	Adding the same backup again won't duplicate anything.	Ponowne dodanie tej samej kopii niczego nie zdubluje.	common	F5AppendDryRun	
+sync_status_title	нове	Стан синхронізації	Sync status	Stan synchronizacji	common	F5SyncHealth	
+synced	нове	Синхронізовано	Synced	Zsynchronizowano	common	F5SyncHealth	
+synced_at	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	F5SyncHealth	час · відносний час («2 хв тому» — DateUtils)
+sync_now	нове	Зараз	Now	Teraz	common	F5SyncHealth	кнопка «синхронізувати зараз»
+sync_pending	нове	Чекають відправлення	Waiting to be sent	Czekają na wysłanie	common	F5SyncHealth	
+change_count	нове	one: %1$d зміна || few: %1$d зміни || many: %1$d змін || other: %1$d зміни	one: %1$d change || other: %1$d changes	one: %1$d zmiana || few: %1$d zmiany || many: %1$d zmian || other: %1$d zmiany	common	F5SyncHealth, F5CloudDown	
+devices	нове	Пристрої	Devices	Urządzenia	common	F5SyncHealth	
+device_this	нове	%1$s · цей	%1$s · this one	%1$s · to urządzenie	common	F5SyncHealth	
+device_online	нове	онлайн	online	online	common	F5SyncHealth	
+device_stale_ok	нове	%1$s · повернеться без втрат	%1$s · will catch up without losses	%1$s · nadrobi bez strat	common	F5SyncHealth	
+sync_review_group	нове	Що варто переглянути	Worth a look	Do przejrzenia	common	F5SyncHealth	
+sync_overwritten	нове	Перезаписано: %1$d	Overwritten: %1$d	Nadpisano: %1$d	common	F5SyncHealth	
+sync_overwritten_item	нове	«%1$s» — %2$s	“%1$s”: %2$s	„%1$s” — %2$s	common	F5SyncHealth	назва, поле
+restore_mine	нове	Повернути моє	Restore mine	Przywróć moje	common	F5SyncHealth	
+sync_rejected	нове	Відхилено сервером: %1$d	Rejected by the server: %1$d	Odrzucone przez serwer: %1$d	common	F5SyncHealth	
+sync_rejected_deleted	нове	зміна в задачі, яку видалено на %1$s	change to a task deleted on %1$s	zmiana w zadaniu usuniętym na %1$s	common	F5SyncHealth	%1$s — пристрій
+server_backup	нове	Резервна копія на сервері	Server backup	Kopia zapasowa na serwerze	common	F5SyncHealth	
+server_backup_schedule	нове	щотижня, зашифрована · %1$s	weekly, encrypted · %1$s	co tydzień, zaszyfrowana · %1$s	common	F5SyncHealth	
+cloud_down_title	нове	Хмара не відповідає з %1$s	The cloud hasn't responded since %1$s	Chmura nie odpowiada od %1$s	common	F5CloudDown	
+cloud_down_body	нове	one: %1$d зміну збережено на цьому телефоні. Вона піде, щойно хмара відповість; доти інші пристрої її не бачать. || few: %1$d зміни збережено на цьому телефоні. Вони підуть, щойно хмара відповість; доти інші пристрої їх не бачать. || many: %1$d змін збережено на цьому телефоні. Вони підуть, щойно хмара відповість; доти інші пристрої їх не бачать. || other: %1$d зміни збережено на цьому телефоні. Вони підуть, щойно хмара відповість; доти інші пристрої їх не бачать.	one: %1$d change is saved on this phone. It will be sent as soon as the cloud responds; until then other devices can't see it. || other: %1$d changes are saved on this phone. They will be sent as soon as the cloud responds; until then other devices can't see them.	one: %1$d zmiana jest zapisana na tym telefonie. Zostanie wysłana, gdy chmura odpowie; do tego czasu inne urządzenia jej nie widzą. || few: %1$d zmiany są zapisane na tym telefonie. Zostaną wysłane, gdy chmura odpowie; do tego czasu inne urządzenia ich nie widzą. || many: %1$d zmian jest zapisanych na tym telefonie. Zostaną wysłane, gdy chmura odpowie; do tego czasu inne urządzenia ich nie widzą. || other: %1$d zmiany jest zapisanej na tym telefonie. Zostaną wysłane, gdy chmura odpowie; do tego czasu inne urządzenia ich nie widzą.	common	F5CloudDown	
+try_now	нове	Спробувати зараз	Try now	Spróbuj teraz	common	F5CloudDown	
+pending_oldest	нове	%1$s · найстаріша о %2$s	%1$s · oldest at %2$s	%1$s · najstarsza o %2$s	common	F5CloudDown	
+next_retry	нове	Наступна спроба	Next attempt	Następna próba	common	F5CloudDown	
+next_retry_at	нове	о %1$s, далі рідше	at %1$s, then less often	o %1$s, potem rzadziej	common	F5CloudDown	
+cloud_sleep_note	нове	Безкоштовний проєкт Supabase засинає після 7 днів без запитів. Як не дати йому заснути, описано в «Довідці».	A free Supabase project goes to sleep after 7 days without requests. Help explains how to keep it awake.	Darmowy projekt Supabase usypia po 7 dniach bez zapytań. Jak temu zapobiec, opisano w „Pomocy”.	common	F5CloudDown	«Довідка» — назва розділу, ще не намальованого
+sync_paused_title	нове	Синхронізацію призупинено	Sync paused	Synchronizacja wstrzymana	common	F5OldVersion	
+update_required	нове	Потрібна новіша версія	A newer version is required	Wymagana nowsza wersja	common	F5OldVersion	
+update_required_body	нове	Інший пристрій уже працює з новішим форматом даних. Ця версія (%1$s) не надсилатиме змін, щоб нічого не зіпсувати. Задачі на телефоні доступні як завжди.	Another device already uses a newer data format. This version (%1$s) won't send changes so nothing gets damaged. Tasks on the phone are available as usual.	Inne urządzenie używa już nowszego formatu danych. Ta wersja (%1$s) nie będzie wysyłać zmian, aby niczego nie zepsuć. Zadania na telefonie są dostępne jak zwykle.	common	F5OldVersion	
+how_to_update	нове	Як оновити	How to update	Jak zaktualizować	common	F5OldVersion	
+first_run_elsewhere_title	нове	Задачі вже є деінде?	Already have tasks elsewhere?	Masz już zadania gdzie indziej?	common	F5FirstRun	замінює first_run_title з Ф5a
+first_run_elsewhere_body	нове	Якщо застосунок уже є на іншому телефоні, увійдіть тим самим акаунтом: задачі завантажаться з хмари.	If the app is already on another phone, sign in with the same account and your tasks will load from the cloud.	Jeśli aplikacja jest już na innym telefonie, zaloguj się tym samym kontem: zadania pobiorą się z chmury.	common	F5FirstRun	
+sign_in	нове	Увійти	Sign in	Zaloguj się	common	F5FirstRun	
+first_run_file_hint_signed	нове	Без входу все працює лише на цьому телефоні. Файл — резервна копія або перенесення з Todoist; відновлення лише в порожнє сховище.	Without signing in everything works on this phone only. The file is a backup or a transfer from Todoist; it can only be restored into empty storage.	Bez logowania wszystko działa tylko na tym telefonie. Plik to kopia zapasowa lub przeniesienie z Todoist; przywracanie tylko do pustego magazynu.	common	F5FirstRun	замінює first_run_file_hint з Ф5a

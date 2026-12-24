@@ -1,0 +1,83 @@
+key	status	uk	en	pl	where	boards	source
+# Ф3 · нагадування
+reminder_kind_auto	нове	%1$s · авто	%1$s · auto	%1$s · auto	common	F3Reminders	рядок нагадування, яке застосунок додав сам
+reminder_kind_once	нове	точний час · один раз	exact time · once	dokładna godzina · jednorazowo	common	F3Reminders	
+reminder_before_deadline	нове	За %1$s до дедлайну	%1$s before the deadline	%1$s przed terminem ostatecznym	common	F3Reminders	%1$s — тривалість («1 день», «3 дні»)
+reminder_auto_note	нове	«Авто» перераховується, коли змінюється час задачі. Додані вручну лишаються як є.	“Auto” is recalculated when the task's time changes. Ones you added yourself stay as they are.	„Auto” przelicza się, gdy zmienia się godzina zadania. Dodane ręcznie zostają bez zmian.	common	F3Reminders	
+remove_reminder_a11y	нове	Видалити нагадування «%1$s»	Remove reminder “%1$s”	Usuń przypomnienie „%1$s”	common	F3Reminders, F3Snoozed, F3WideReminders	
+reminder_new_title	нове	Нове нагадування	New reminder	Nowe przypomnienie	common	F3ReminderAdd	
+reminder_relative_to	нове	Відносно чого	Relative to	Względem czego	common	F3ReminderAdd	
+reminder_anchor_exact	нове	Точний час	Exact time	Dokładna godzina	common	F3ReminderAdd	
+reminder_anchor_due	нове	Термін	Due time	Termin	common	F3ReminderAdd	
+reminder_offset_title	нове	Наскільки раніше	How early	Jak wcześnie	common	F3ReminderAdd	
+reminder_offset_zero	нове	У момент	At the time	W momencie	common	F3ReminderAdd	
+duration_days	нове	one: %1$d день || few: %1$d дні || many: %1$d днів || other: %1$d дня	one: %1$d day || other: %1$d days	one: %1$d dzień || few: %1$d dni || many: %1$d dni || other: %1$d dnia	common	F3ReminderAdd, F3WideReminders	поруч із duration_minutes і duration_hours (Ф1b)
+reminder_offset_other	нове	Інше…	Other…	Inne…	common	F3ReminderAdd	
+reminder_arrives	нове	Прийде	Arrives	Przyjdzie	common	F3ReminderAdd	
+reminder_preview_before	нове	%1$s о %2$s — за %3$s до %4$s	%1$s at %2$s, %3$s before %4$s	%1$s o %2$s — %3$s przed %4$s	common	F3ReminderAdd	дата, час нагадування, відступ, час задачі
+reminder_repeat	нове	Повторювати	Repeat	Powtarzaj	common	F3ReminderAdd	
+reminder_repeat_none	нове	Ні	No	Nie	common	F3ReminderAdd	
+reminder_repeat_daily	нове	Щодня	Daily	Codziennie	common	F3ReminderAdd	
+reminder_repeat_weekly	нове	Щотижня	Weekly	Co tydzień	common	F3ReminderAdd	
+reminder_due_needs_time_hint	нове	Якщо в задачі немає часу, «Термін» недоступний: нагадування не плануватиметься мовчки. Для дедлайну без часу береться 9:00 з налаштувань.	If the task has no time, “Due time” isn't available, so a reminder is never scheduled silently. A deadline without a time uses 9:00 from settings.	Jeśli zadanie nie ma godziny, „Termin” jest niedostępny: przypomnienie nie zostanie zaplanowane po cichu. Dla terminu ostatecznego bez godziny przyjmowana jest 9:00 z ustawień.	common	F3ReminderAdd	9:00 у коді брати з налаштування «Дедлайн без часу»
+reminder_starting_from	нове	Починаючи з	Starting	Od dnia	common	F3ReminderDaily	
+reminder_daily_until_task_done	нове	Щодня о %1$s, доки задачу не виконано	Daily at %1$s until the task is done	Codziennie o %1$s, dopóki zadanie nie zostanie ukończone	common	F3ReminderDaily	
+reminder_section_task	нове	Задача	Task	Zadanie	common	F3ReminderDaily	
+reminder_task_not_recurring	нове	Не повторюється — виконання зупинить нагадування	Doesn't repeat: completing it stops the reminder	Nie powtarza się — ukończenie zatrzyma przypomnienie	common	F3ReminderDaily	
+reminder_repeat_not_task_repeat	нове	Повтор нагадування не робить задачу повторюваною.	A repeating reminder doesn't make the task recurring.	Powtarzane przypomnienie nie sprawia, że zadanie staje się cykliczne.	common	F3ReminderDaily	
+reminder_at_title	нове	Нагадування о %1$s	Reminder at %1$s	Przypomnienie o %1$s	common	F3ReminderRecurring	
+reminder_for_which	нове	Для яких появ	For which occurrences	Dla których wystąpień	common	F3ReminderRecurring	
+reminder_each_occurrence	нове	На кожну появу	Every occurrence	Każde wystąpienie	common	F3ReminderRecurring	
+reminder_each_occurrence_hint	нове	о %1$s у день кожної появи; після виконання чи пропуску — на наступну	at %1$s on the day of each occurrence; after completing or skipping, on the next one	o %1$s w dniu każdego wystąpienia; po ukończeniu lub pominięciu — w następnym	common	F3ReminderRecurring	
+reminder_only_this_occurrence	нове	Лише цієї появи	This occurrence only	Tylko to wystąpienie	common	F3ReminderRecurring	для правил не щотижня; щотижневе бере reminder_only_this_weekday_*
+reminder_only_this_weekday_1	нове	Лише цього понеділка	This Monday only	Tylko w ten poniedziałek	common	F3ReminderRecurring	1 = понеділок (ISO)
+reminder_only_this_weekday_2	нове	Лише цього вівторка	This Tuesday only	Tylko w ten wtorek	common	F3ReminderRecurring	
+reminder_only_this_weekday_3	нове	Лише цієї середи	This Wednesday only	Tylko w tę środę	common	F3ReminderRecurring	
+reminder_only_this_weekday_4	нове	Лише цього четверга	This Thursday only	Tylko w ten czwartek	common	F3ReminderRecurring	
+reminder_only_this_weekday_5	нове	Лише цієї пʼятниці	This Friday only	Tylko w ten piątek	common	F3ReminderRecurring	
+reminder_only_this_weekday_6	нове	Лише цієї суботи	This Saturday only	Tylko w tę sobotę	common	F3ReminderRecurring	
+reminder_only_this_weekday_7	нове	Лише цієї неділі	This Sunday only	Tylko w tę niedzielę	common	F3ReminderRecurring	
+reminder_only_this_hint	нове	%1$s о %2$s; на наступні появи не переноситься	%1$s at %2$s; not carried over to later occurrences	%1$s o %2$s; nie przechodzi na kolejne wystąpienia	common	F3ReminderRecurring	
+reminder_daily_until_occurrence_done	нове	Щодня, доки не виконаю цю появу	Daily until I complete this occurrence	Codziennie, dopóki nie ukończę tego wystąpienia	common	F3ReminderRecurring	
+reminder_daily_until_occurrence_hint	нове	з %1$s о %2$s; виконання появи зупиняє повтор	from %1$s at %2$s; completing the occurrence stops it	od %1$s o %2$s; ukończenie wystąpienia zatrzymuje powtarzanie	common	F3ReminderRecurring	
+reminder_occurrence_note	нове	Пропуск чи перенесення появи скасовує нагадування старої появи; нова поява отримує своє.	Skipping or moving an occurrence cancels the old occurrence's reminder; the new one gets its own.	Pominięcie lub przeniesienie wystąpienia anuluje przypomnienie starego; nowe wystąpienie dostaje własne.	common	F3ReminderRecurring	
+reminder_chip_daily	нове	Щодня %1$s	Daily %1$s	Codziennie %1$s	common	F3QuickAddReminder	чип Швидкого додавання
+quick_add_no_date_no_repeat	нове	Без дати й без повтору	No date and no repeat	Bez daty i bez powtarzania	common	F3QuickAddReminder	
+quick_add_reminder_syntax_hint	нове	Так само: «!every day 9am», «!codziennie 9:00». «щодня 9:00» без «!» робить повторювану задачу, а не нагадування.	Same in other languages: “!щодня 9:00”, “!codziennie 9:00”. “every day 9am” without “!” makes a recurring task, not a reminder.	Tak samo w innych językach: „!every day 9am”, „!щодня 9:00”. „codziennie 9:00” bez „!” tworzy zadanie cykliczne, a nie przypomnienie.	common	F3QuickAddReminder	приклади в кожній мові — інші дві мови
+quick_add_reminder_daily_a11y	нове	Нагадування щодня о %1$s, доки не виконано	Reminder daily at %1$s until done	Przypomnienie codziennie o %1$s, dopóki nie ukończono	common	F3QuickAddReminder	
+notification_daily_until_done	нове	Нагадування щодня о %1$s — доки не виконаєте · %2$d-й день	Daily reminder at %1$s until you complete it · day %2$d	Przypomnienie codziennie o %1$s — dopóki nie ukończysz · dzień %2$d	android	F3Notifications	
+reminder_due_unchanged	нове	%1$s · не змінено	%1$s · unchanged	%1$s · bez zmian	common	F3Snoozed	
+reminder_snoozed_until	нове	Відкладено до %1$s	Snoozed until %1$s	Odłożono do %1$s	common	F3Snoozed	
+reminder_snoozed_from	нове	з %1$s · дата задачі не змінилась	from %1$s · the task's date hasn't changed	z %1$s · data zadania się nie zmieniła	common	F3Snoozed	
+snooze_more	нове	Ще %1$s	%1$s more	Jeszcze %1$s	common	F3Snoozed	%1$s — тривалість
+snooze_until_time	нове	О %1$s	At %1$s	O %1$s	common	F3Snoozed	
+snooze_cancel	нове	Скасувати відкладення	Cancel snooze	Anuluj odłożenie	common	F3Snoozed	
+snooze_local_note	нове	Відкладено лише на цьому телефоні: на інших сповіщення лишається, доки його не закрити.	Snoozed on this phone only: on others the notification stays until you dismiss it.	Odłożono tylko na tym telefonie: na pozostałych powiadomienie zostaje, dopóki go nie zamkniesz.	common	F3Snoozed	
+settings_auto_reminder	нове	Авто-нагадування	Auto reminder	Automatyczne przypomnienie	common	F3Settings	
+settings_auto_reminder_at_due	нове	У момент терміну	At the due time	W momencie terminu	common	F3Settings	значення з великої; у рядку нагадування — reminder_at_due
+settings_deadline_no_time	нове	Дедлайн без часу	Deadline without a time	Termin ostateczny bez godziny	common	F3Settings	
+settings_deadline_no_time_value	нове	О %1$s у день нагадування	At %1$s on the reminder day	O %1$s w dniu przypomnienia	common	F3Settings	
+settings_notification_snooze	нове	«Відкласти» в сповіщенні	“Snooze” in the notification	„Odłóż” w powiadomieniu	common	F3Settings	
+snooze_for_hours	нове	one: На %1$d годину || few: На %1$d години || many: На %1$d годин || other: На %1$d години	one: For %1$d hour || other: For %1$d hours	one: Na %1$d godzinę || few: Na %1$d godziny || many: Na %1$d godzin || other: Na %1$d godziny	common	F3Settings	
+settings_delivery_group	нове	Чи дійдуть нагадування	Will reminders arrive	Czy przypomnienia dotrą	common	F3Settings	
+settings_notifications	нове	Сповіщення	Notifications	Powiadomienia	common	F3Settings	
+permission_allowed	нове	Дозволено	Allowed	Dozwolone	common	F3Settings	
+settings_exact_alarms	нове	Точні будильники	Exact alarms	Dokładne alarmy	common	F3Settings	
+exact_alarms_off_summary	нове	Вимкнено — можливе запізнення до %1$s	Off: may be up to %1$s late	Wyłączone — możliwe opóźnienie do %1$s	common	F3Settings	
+grant	нове	Надати	Grant	Przyznaj	common	F3Settings	коротка кнопка в рядку; повна — exact_alarm_grant (Ф1a)
+settings_autostart	нове	Автозапуск (%1$s)	Autostart (%1$s)	Autostart (%1$s)	android	F3Settings	%1$s — виробник (Xiaomi), рядок лише на таких телефонах
+autostart_unchecked	нове	Не перевірено — після перезавантаження нагадування можуть не прийти	Not checked: reminders may not arrive after a restart	Nie sprawdzono — po ponownym uruchomieniu przypomnienia mogą nie dotrzeć	android	F3Settings	
+last_reminder	нове	Останнє нагадування	Last reminder	Ostatnie przypomnienie	common	F3Settings	
+last_reminder_on_time	нове	%1$s · прийшло вчасно	%1$s · arrived on time	%1$s · dotarło na czas	common	F3Settings	
+send_test_notification	нове	Надіслати тестове сповіщення	Send a test notification	Wyślij powiadomienie testowe	android	F3Settings	
+exact_alarm_revoked_banner	нове	one: Доступ «Будильники й нагадування» вимкнено. %1$d нагадування на сьогодні прийде неточно, до %2$s пізніше. || few: Доступ «Будильники й нагадування» вимкнено. %1$d нагадування на сьогодні прийдуть неточно, до %2$s пізніше. || many: Доступ «Будильники й нагадування» вимкнено. %1$d нагадувань на сьогодні прийдуть неточно, до %2$s пізніше. || other: Доступ «Будильники й нагадування» вимкнено. %1$d нагадування на сьогодні прийдуть неточно, до %2$s пізніше.	one: “Alarms & reminders” access is off. %1$d reminder today will arrive imprecisely, up to %2$s late. || other: “Alarms & reminders” access is off. %1$d reminders today will arrive imprecisely, up to %2$s late.	one: Dostęp „Alarmy i przypomnienia” jest wyłączony. %1$d przypomnienie na dziś dotrze niedokładnie, do %2$s później. || few: Dostęp „Alarmy i przypomnienia” jest wyłączony. %1$d przypomnienia na dziś dotrą niedokładnie, do %2$s później. || many: Dostęp „Alarmy i przypomnienia” jest wyłączony. %1$d przypomnień na dziś dotrze niedokładnie, do %2$s później. || other: Dostęp „Alarmy i przypomnienia” jest wyłączony. %1$d przypomnienia na dziś dotrze niedokładnie, do %2$s później.	android	F3ExactRevoked	назва дозволу — як в Android тієї мови
+stop_repeat_body_reminders	нове	«%1$s» лишиться відкритою задачею без дати.	“%1$s” will stay an open task without a date.	„%1$s” pozostanie otwartym zadaniem bez daty.	common	F3StopRecur	діалог Ф3 зі списком нагадувань; без нагадувань — stop_repeat_body (Ф2)
+reminder_each_occurrence_at	нове	О %1$s на кожну появу	At %1$s on every occurrence	O %1$s przy każdym wystąpieniu	common	F3StopRecur	
+reminder_daily_until_i_complete	нове	Щодня о %1$s, доки не виконаю	Daily at %1$s until I complete it	Codziennie o %1$s, dopóki nie ukończę	common	F3StopRecur	
+stop_repeat_reminder_off	нове	%1$s — вимкнеться	%1$s: will be turned off	%1$s — zostanie wyłączone	common	F3StopRecur	
+stop_repeat_reminder_kept	нове	%1$s — лишиться	%1$s: stays	%1$s — pozostanie	common	F3StopRecur	
+overdue_by_days	нове	one: прострочено на %1$d день || few: прострочено на %1$d дні || many: прострочено на %1$d днів || other: прострочено на %1$d дня	one: %1$d day overdue || other: %1$d days overdue	one: po terminie o %1$d dzień || few: po terminie o %1$d dni || many: po terminie o %1$d dni || other: po terminie o %1$d dnia	common	F3WideReminders	
+reminder_until_done_since	нове	доки не виконаю · з %1$s	until I complete it · from %1$s	dopóki nie ukończę · od %1$s	common	F3WideReminders	
+date_at_time	нове	%1$s о %2$s	%1$s at %2$s	%1$s o %2$s	common	F3WideReminders, F3ReminderDaily	дата й час нагадування
+reminder_arrives_before_deadline	нове	Прийде %1$s о %2$s — за %3$s до дедлайну	Arrives %1$s at %2$s, %3$s before the deadline	Przyjdzie %1$s o %2$s — %3$s przed terminem ostatecznym	common	F3WideReminders	
+close_form_a11y	нове	Закрити форму	Close form	Zamknij formularz	common	F3WideReminders	

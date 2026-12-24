@@ -93,11 +93,10 @@
 ## `F6bSlotAdd.dc.html` · Календар · задача зі слота
 
 - 13:00 · 30 хв
-- Що зробити?
+- Нова задача — `new_task_action`
 - нд, 6 груд. 13:00
 - Додати — `add_task`
-- TalkBack: Quick Add
-- TalkBack: Нова задача — `new_task_action`
+- TalkBack: Швидке додавання — `quick_add_title`
 - TalkBack: Розпізнані властивості
 
 ## `F6bTrayDrop.dc.html` · Перетягнуто з «Без дати»

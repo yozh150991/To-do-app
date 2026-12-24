@@ -77,7 +77,7 @@ month_year	нове	%1$s %2$d	%1$s %2$d	%1$s %2$d	common	Upcoming	«Груден
 complete_task	є	Виконати «%1$s»	Complete “%1$s”	Ukończ „%1$s”	common	FlowSubtasks	main; підзадача в деталях
 complete_task_priority	нове	Виконати «%1$s», пріоритет %2$d	Complete “%1$s”, priority %2$d	Ukończ „%1$s”, priorytet %2$d	common	Main, Inbox, StatePl200	TalkBack чекбокса в списку; pl з StatePl200
 complete_subtask_priority	нове	Виконати підзадачу «%1$s», пріоритет %2$d	Complete subtask “%1$s”, priority %2$d	Ukończ podzadanie „%1$s”, priorytet %2$d	common	Inbox, TaskDetail	дошка
-uncomplete_task	змінено	Повернути «%1$s» у невиконані	Reopen “%1$s”	Przywróć „%1$s” do nieukończonych	common	StateCompleted, StateTodayDone	ADR-028 (на FlowSubtasks ще коротко — див. README handoff)
+uncomplete_task	змінено	Повернути «%1$s» у невиконані	Reopen “%1$s”	Przywróć „%1$s” do nieukończonych	common	StateCompleted, StateTodayDone, FlowSubtasks	ADR-028
 has_description	є	Є опис	Has a description	Ma opis	common	Inbox	main
 priority_short	нове	p%1$d	p%1$d	p%1$d	common	TaskDetail, QuickAdd	ADR-030
 priority_a11y	нове	Пріоритет %1$d	Priority %1$d	Priorytet %1$d	common	TaskDetail	ADR-030
@@ -90,8 +90,7 @@ group_deadline_today	змінено	Дедлайн сьогодні	Deadline tod
 inbox_count	нове	one: %1$d задача || few: %1$d задачі || many: %1$d задач || other: %1$d задачі	one: %1$d task || other: %1$d tasks	one: %1$d zadanie || few: %1$d zadania || many: %1$d zadań || other: %1$d zadania	common	Inbox, Main, StatePl200	plurals; ADR-028 (замість pending_sync); той самий лічильник у підзаголовку «Сьогодні»
 pending_sync	прибрати						ADR-028: з «Вхідних» до Ф5a
 screen_subtitle	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	Main	«сб, 5 грудня · 5 задач»
-done_count	нове	one: виконано %1$d || few: виконано %1$d || many: виконано %1$d || other: виконано %1$d	one: %1$d done || other: %1$d done	one: ukończono %1$d || few: ukończono %1$d || many: ukończono %1$d || other: ukończono %1$d	common	StateTodayDone, StateUndoMerged	plurals; «сб, 5 грудня · 2 задачі · виконано 3»
-completed_count	нове	one: %1$d виконана || few: %1$d виконані || many: %1$d виконаних || other: %1$d виконаної	one: %1$d completed || other: %1$d completed	one: %1$d ukończone || few: %1$d ukończone || many: %1$d ukończonych || other: %1$d ukończonego	common	StateCompleted	plurals; «6 задач · 2 виконані»
+done_count	нове	one: виконано %1$d || few: виконано %1$d || many: виконано %1$d || other: виконано %1$d	one: %1$d done || other: %1$d done	one: ukończono %1$d || few: ukończono %1$d || many: ukończono %1$d || other: ukończono %1$d	common	StateTodayDone, StateUndoMerged, StateCompleted	plurals; «сб, 5 грудня · 2 задачі · виконано 3», «6 задач · виконано 2» (StateCompleted узгоджено 24.12)
 move_all	нове	Перенести всі	Reschedule all	Przenieś wszystkie	common	Main	ADR-006 відхилення 6; pl з StatePl200
 show_completed	є	Показати виконані	Show completed	Pokaż ukończone	common	StateCompleted	main
 completed_header	є	Виконані	Completed	Ukończone	common	StateCompleted	main
@@ -128,7 +127,7 @@ free_up_space	нове	Звільнити місце	Free up space	Zwolnij miejs
 add_task	є	Додати	Add	Dodaj	common	QuickAdd	main
 new_task_hint	є	Нова задача	New task	Nowe zadanie	common	QuickAddEmpty	main
 quick_add_title	нове	Швидке додавання	Quick Add	Szybkie dodawanie	common		ADR-018: назва функції в UI
-close_quick_add	нове	Закрити швидке додавання	Close Quick Add	Zamknij szybkie dodawanie	common	QuickAdd	на дошці «Закрити Quick Add» — виправлено за ADR-018
+close_quick_add	нове	Закрити швидке додавання	Close Quick Add	Zamknij szybkie dodawanie	common	QuickAdd	ADR-018; дошки виправлено
 quick_add_properties_a11y	нове	Властивості задачі	Task properties	Właściwości zadania	common	QuickAdd	дошка
 quick_add_added	є	Додано: %1$s	Added: %1$s	Dodano: %1$s	common	QuickAdd	main
 quick_add_added_open_a11y	нове	Додано: %1$s. Відкрити задачу	Added: %1$s. Open task	Dodano: %1$s. Otwórz zadanie	common	QuickAdd	ADR-006 відхилення 3
@@ -258,7 +257,7 @@ section_count	нове	one: %1$d секція || few: %1$d секції || many:
 project_delete_move_inbox	нове	Перенести у «Вхідні»	Move to Inbox	Przenieś do Skrzynki	common	FlowProjectDelete	
 project_delete_move_summary	нове	one: %1$d задача лишиться, секції зникнуть || few: %1$d задачі лишаться, секції зникнуть || many: %1$d задач лишаться, секції зникнуть || other: %1$d задачі лишаться, секції зникнуть	one: %1$d task stays, sections are removed || other: %1$d tasks stay, sections are removed	one: %1$d zadanie zostanie, sekcje znikną || few: %1$d zadania zostaną, sekcje znikną || many: %1$d zadań zostanie, sekcje znikną || other: %1$d zadania zostanie, sekcje znikną	common	FlowProjectDelete	plurals
 project_delete_with_tasks	нове	Видалити разом із проєктом	Delete with the project	Usuń razem z projektem	common	FlowProjectDelete	
-project_delete_with_tasks_summary	нове	Задачі перейдуть у кошик	Tasks go to the trash	Zadania trafią do kosza	common	FlowProjectDelete	див. README handoff: кошик — Ф1b
+project_delete_with_tasks_summary	нове	Задачі буде видалено	The tasks will be deleted	Zadania zostaną usunięte	common	FlowProjectDelete	рішення власника 19.12: кошика в Ф1a ще немає; у Ф1b — trash
 project_archive_instead	нове	Архівувати замість видалення	Archive instead	Zarchiwizuj zamiast usuwać	common	FlowProjectDelete	
 project_delete_confirm	нове	Видалити проєкт	Delete project	Usuń projekt	common	FlowProjectDelete	
 # Налаштування
@@ -311,7 +310,7 @@ restore_done_title	нове	Відновлено	Restored	Przywrócono	common	Fl
 restore_done_summary	нове	%1$s у %2$s, %3$s знову заплановано.	%1$s in %2$s, %3$s scheduled again.	%1$s w %2$s, %3$s zaplanowano ponownie.	common	FlowRestoreDone	%1$s — inbox_count, %2$s — project_count_in, %3$s — reminder_count
 project_count_in	нове	one: %1$d проєкті || few: %1$d проєктах || many: %1$d проєктах || other: %1$d проєкту	one: %1$d project || other: %1$d projects	one: %1$d projekcie || few: %1$d projektach || many: %1$d projektach || other: %1$d projektu	common	FlowRestoreDone, FlowImportDone	plurals; місцевий відмінок «у 6 проєктах»
 reminder_count	нове	one: %1$d нагадування || few: %1$d нагадування || many: %1$d нагадувань || other: %1$d нагадування	one: %1$d reminder || other: %1$d reminders	one: %1$d przypomnienie || few: %1$d przypomnienia || many: %1$d przypomnień || other: %1$d przypomnienia	common	FlowRestoreDone	plurals
-restore_done_source	нове	Копія від %1$s	Backup from %1$s	Kopia z %1$s	common	FlowRestoreDone	на дошці «28 листоп.» — брати month_* («лист.»)
+restore_done_source	нове	Копія від %1$s	Backup from %1$s	Kopia z %1$s	common	FlowRestoreDone	дата — month_* («лист.»)
 restore_failed_title	нове	Відновлення не вдалося	Restore failed	Przywracanie nie powiodło się	common	StateImportReport	
 restore_failed_body	нове	Поточні задачі не змінено. Файл не пройшов перевірку, тому нічого з нього не імпортовано.	Your current tasks weren't changed. The file failed the check, so nothing was imported from it.	Bieżące zadania się nie zmieniły. Plik nie przeszedł kontroli, więc nic z niego nie zaimportowano.	common	StateImportReport	
 file_label	нове	Файл	File	Plik	common	StateImportReport	

@@ -268,7 +268,7 @@
     <string name="project_delete_body">W projekcie jest %1$s i %2$s. Co zrobić z zadaniami?</string>
     <string name="project_delete_move_inbox">Przenieś do Skrzynki</string>
     <string name="project_delete_with_tasks">Usuń razem z projektem</string>
-    <string name="project_delete_with_tasks_summary">Zadania trafią do kosza</string>
+    <string name="project_delete_with_tasks_summary">Zadania zostaną usunięte</string>
     <string name="project_archive_instead">Zarchiwizuj zamiast usuwać</string>
     <string name="project_delete_confirm">Usuń projekt</string>
     <string name="settings_group_reminders">Przypomnienia</string>
@@ -401,12 +401,6 @@
         <item quantity="few">ukończono %1$d</item>
         <item quantity="many">ukończono %1$d</item>
         <item quantity="other">ukończono %1$d</item>
-    </plurals>
-    <plurals name="completed_count">
-        <item quantity="one">%1$d ukończone</item>
-        <item quantity="few">%1$d ukończone</item>
-        <item quantity="many">%1$d ukończonych</item>
-        <item quantity="other">%1$d ukończonego</item>
     </plurals>
     <plurals name="deferred_todoist">
         <item quantity="one">Nadal w Todoist: %1$d zadanie cykliczne</item>

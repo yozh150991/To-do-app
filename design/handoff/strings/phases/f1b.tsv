@@ -1,0 +1,161 @@
+key	status	uk	en	pl	where	boards	source
+# Ф1b · проєкт із секціями й вигляд
+project_subtitle	нове	Проєкт · %1$s · %2$s	Project · %1$s · %2$s	Projekt · %1$s · %2$s	common	F1bProject	%1$s — inbox_count, %2$s — section_count
+view_list	нове	Список	List	Lista	common	F1bProject	перемикач вигляду
+view_board	нове	Дошка	Board	Tablica	common	F1bProject	Ф6b; у Ф1b вимкнено або приховано
+view_calendar	нове	Календар	Calendar	Kalendarz	common	F1bProject	Ф6b
+add_section	нове	Додати секцію	Add section	Dodaj sekcję	common	F1bProject	
+search_in_project_a11y	нове	Пошук у проєкті	Search in project	Szukaj w projekcie	common	F1bProject	
+project_menu_a11y	нове	Меню проєкту	Project menu	Menu projektu	common	F1bProject	
+view_a11y	нове	Вигляд	View	Widok	common	F1bProject	
+tasks_without_section_a11y	нове	Задачі без секції	Tasks without a section	Zadania bez sekcji	common	F1bProject	
+section_collapse_a11y	нове	one: Секція «%2$s», %1$d задача. Згорнути || few: Секція «%2$s», %1$d задачі. Згорнути || many: Секція «%2$s», %1$d задач. Згорнути || other: Секція «%2$s», %1$d задачі. Згорнути	one: Section “%2$s”, %1$d task. Collapse || other: Section “%2$s”, %1$d tasks. Collapse	one: Sekcja „%2$s”, %1$d zadanie. Zwiń || few: Sekcja „%2$s”, %1$d zadania. Zwiń || many: Sekcja „%2$s”, %1$d zadań. Zwiń || other: Sekcja „%2$s”, %1$d zadania. Zwiń	common	F1bProject	plurals
+section_expand_a11y	нове	one: Секція «%2$s», %1$d задача. Розгорнути || few: Секція «%2$s», %1$d задачі. Розгорнути || many: Секція «%2$s», %1$d задач. Розгорнути || other: Секція «%2$s», %1$d задачі. Розгорнути	one: Section “%2$s”, %1$d task. Expand || other: Section “%2$s”, %1$d tasks. Expand	one: Sekcja „%2$s”, %1$d zadanie. Rozwiń || few: Sekcja „%2$s”, %1$d zadania. Rozwiń || many: Sekcja „%2$s”, %1$d zadań. Rozwiń || other: Sekcja „%2$s”, %1$d zadania. Rozwiń	common	F1bProject	plurals
+section_add_task_a11y	нове	Додати задачу в секцію «%1$s»	Add task to section “%1$s”	Dodaj zadanie do sekcji „%1$s”	common	F1bProject	
+section_actions_a11y	нове	Дії з секцією «%1$s»	Actions for section “%1$s”	Działania dla sekcji „%1$s”	common	F1bProject	
+duration_a11y	нове	Тривалість	Duration	Czas trwania	common	F1bProject, F1bDetail	
+section_menu_title	нове	Секція «%1$s» · %2$d з %3$d	Section “%1$s” · %2$d of %3$d	Sekcja „%1$s” · %2$d z %3$d	common	F1bSectionMenu	
+rename	нове	Перейменувати	Rename	Zmień nazwę	common	F1bSectionMenu	
+move_to_other_project	нове	Перенести в інший проєкт…	Move to another project…	Przenieś do innego projektu…	common	F1bSectionMenu	
+section_delete_ellipsis	нове	Видалити секцію…	Delete section…	Usuń sekcję…	common	F1bSectionMenu	
+section_delete_title	нове	Видалити секцію «%1$s»?	Delete section “%1$s”?	Usunąć sekcję „%1$s”?	common	F1bSectionDelete	
+section_delete_body	нове	У секції %1$s. Що з ними зробити?	The section has %1$s. What should happen to them?	W sekcji jest %1$s. Co z nimi zrobić?	common	F1bSectionDelete	%1$s — inbox_count
+section_delete_keep	нове	Лишити в проєкті «%1$s»	Keep in project “%1$s”	Zostaw w projekcie „%1$s”	common	F1bSectionDelete	
+section_delete_keep_summary	нове	Задачі стануть без секції	Tasks will have no section	Zadania będą bez sekcji	common	F1bSectionDelete	
+section_delete_with_tasks	нове	Видалити разом із секцією	Delete with the section	Usuń razem z sekcją	common	F1bSectionDelete	
+section_delete_confirm	нове	Видалити секцію	Delete section	Usuń sekcję	common	F1bSectionDelete	
+view_options_title	нове	Вигляд проєкту «%1$s»	View of project “%1$s”	Widok projektu „%1$s”	common	F1bViewOptions	
+view_options_a11y	нове	Вигляд проєкту	Project view	Widok projektu	common	F1bViewOptions	
+view_saved_per_project	нове	Зберігається для цього проєкту	Saved for this project	Zapisywane dla tego projektu	common	F1bViewOptions	
+sort	нове	Сортувати	Sort	Sortuj	common	F1bViewOptions	
+sort_manual	нове	Вручну	Manually	Ręcznie	common	F1bViewOptions	
+sort_by_date	нове	За датою	By date	Według daty	common	F1bViewOptions	
+sort_by_priority	нове	За пріоритетом	By priority	Według priorytetu	common	F1bViewOptions	
+sort_by_name	нове	За назвою	By name	Według nazwy	common	F1bViewOptions	
+group	нове	Групувати	Group	Grupuj	common	F1bViewOptions	
+group_by_section	нове	За секціями	By section	Według sekcji	common	F1bViewOptions	
+group_none	нове	Без груп	No grouping	Bez grupowania	common	F1bViewOptions	
+# Ф1b · «Огляд», мітки
+browse_archive	нове	Архів	Archive	Archiwum	common	F1bBrowse	
+browse_group_organize	нове	Організувати	Organize	Organizuj	common	F1bBrowse	
+labels	нове	Мітки	Labels	Etykiety	common	F1bBrowse	той самий текст, що row_labels
+label_count	нове	one: %1$d мітка || few: %1$d мітки || many: %1$d міток || other: %1$d мітки	one: %1$d label || other: %1$d labels	one: %1$d etykieta || few: %1$d etykiety || many: %1$d etykiet || other: %1$d etykiety	common	F1bBrowse	plurals
+trash	нове	Кошик	Trash	Kosz	common	F1bBrowse	
+trash_summary	нове	%1$s і %2$s	%1$s and %2$s	%1$s i %2$s	common	F1bBrowse	%1$s — project_count, %2$s — inbox_count
+search_a11y	нове	Пошук	Search	Szukaj	common	F1bBrowse	
+find_label	нове	Знайти мітку	Find label	Znajdź etykietę	common	F1bLabels	
+similar_labels_title	нове	Схожі мітки: «%1$s» і «%2$s»	Similar labels: “%1$s” and “%2$s”	Podobne etykiety: „%1$s” i „%2$s”	common	F1bLabels	
+similar_labels_body	нове	Їх відрізняє лише велика літера. Обʼєднання переносить задачі на одну мітку.	They differ only in capitalization. Merging moves the tasks to one label.	Różnią się tylko wielkością liter. Scalenie przenosi zadania na jedną etykietę.	common	F1bLabels	
+keep_both	нове	Лишити обидві	Keep both	Zostaw obie	common	F1bLabels	
+merge_ellipsis	нове	Обʼєднати…	Merge…	Scal…	common	F1bLabels	
+new_label_a11y	нове	Нова мітка	New label	Nowa etykieta	common	F1bLabels	
+label_item_a11y	нове	Мітка «%1$s», %2$d	Label “%1$s”, %2$d	Etykieta „%1$s”, %2$d	common	F1bLabels	
+merge_labels_title	нове	Обʼєднати мітки?	Merge labels?	Scalić etykiety?	common	F1bLabelMerge	
+merge_labels_body	нове	%1$s отримає мітку «%2$s», а мітку «%3$s» буде видалено. Фільтри, що згадують її, оновляться.	%1$s will get the label “%2$s”, and the label “%3$s” will be deleted. Filters that mention it will be updated.	%1$s otrzyma etykietę „%2$s”, a etykieta „%3$s” zostanie usunięta. Filtry, które ją wymieniają, zostaną zaktualizowane.	common	F1bLabelMerge	%1$s — «Задача «…»» або «3 задачі»
+merge_undo_note	нове	Після обʼєднання можна відмінити.	You can undo the merge.	Scalenie można cofnąć.	common	F1bLabelMerge	
+merge	нове	Обʼєднати	Merge	Scal	common	F1bLabelMerge	
+create_label	нове	Створити мітку «%1$s»	Create label “%1$s”	Utwórz etykietę „%1$s”	common	F1bLabelPicker	
+label_picker_hint	нове	Вибрані мітки стоять першими. Порожній пошук показує всі %1$d.	Selected labels come first. An empty search shows all %1$d.	Wybrane etykiety są na początku. Puste wyszukiwanie pokazuje wszystkie %1$d.	common	F1bLabelPicker	
+task_labels_a11y	нове	Мітки задачі	Task labels	Etykiety zadania	common	F1bLabelPicker	
+label_screen_subtitle	нове	Мітка · %1$s	Label · %1$s	Etykieta · %1$s	common	F1bLabel	%1$s — inbox_count
+sort_and_group_a11y	нове	Сортування й групування	Sort and group	Sortowanie i grupowanie	common	F1bLabel	
+label_menu_a11y	нове	Меню мітки	Label menu	Menu etykiety	common	F1bLabel	
+# Ф1b · деталі й тривалість
+field_project_section	нове	Проєкт і секція	Project and section	Projekt i sekcja	common	F1bDetail	
+field_labels	нове	Мітки	Labels	Etykiety	common	F1bDetail	
+field_duration	нове	Тривалість	Duration	Czas trwania	common	F1bDetail	
+priority_name_1	нове	найвищий	highest	najwyższy	common	F1bWideSearch	підпис під p1–p4
+priority_name_2	нове	високий	high	wysoki	common		
+priority_name_3	нове	середній	medium	średni	common		
+priority_name_4	нове	звичайний	normal	zwykły	common	F1bDetail	
+subtasks_progress	нове	Підзадачі %1$d/%2$d	Subtasks %1$d/%2$d	Podzadania %1$d/%2$d	common	F1bDetail	на дошці «Підзадачі1/2» — лічильник окремим елементом
+ends_at	нове	до %1$s	until %1$s	do %1$s	common	F1bDetail	
+field_add_a11y	нове	%1$s: немає. Додати	%1$s: none. Add	%1$s: brak. Dodaj	common	F1bWideProject	
+add_label	нове	Додати мітку	Add label	Dodaj etykietę	common	F1bWideProject	
+no_time_short	нове	без часу	no time	bez godziny	common	F1bWideProject	
+duration_minutes	нове	%1$d хв	%1$d min	%1$d min	common	F1bDuration	
+duration_hours	нове	%1$s год	%1$s h	%1$s godz.	common	F1bDuration	«1,5 год»
+duration_units_a11y	нове	Одиниці	Units	Jednostki	common	F1bDuration	
+duration_tab_time	нове	Хвилини й години	Minutes and hours	Minuty i godziny	common	F1bDuration	
+duration_tab_days	нове	Дні	Days	Dni	common	F1bDuration	
+duration_other	нове	Інша тривалість	Other duration	Inny czas trwania	common	F1bDuration	
+duration_hhmm_hint	нове	год : хв	h : min	godz. : min	common	F1bDuration	
+duration_hint	нове	Без часу початку тривалість лише показується в рядку. «Дні» — для задач на кілька днів, напр. «Відпустка».	Without a start time, duration is only shown in the row. “Days” is for tasks that last several days, e.g. “Vacation”.	Bez godziny rozpoczęcia czas trwania jest tylko pokazywany w wierszu. „Dni” — dla zadań na kilka dni, np. „Urlop”.	common	F1bDuration	
+duration_remove	нове	Прибрати тривалість	Remove duration	Usuń czas trwania	common	F1bDuration	
+duration_sheet_title	нове	%1$s · %2$s	%1$s · %2$s	%1$s · %2$s	common	F1bDuration	назва задачі · дата й час
+# Ф1b · посилання
+link_open_title	нове	Відкрити посилання?	Open link?	Otworzyć link?	common	F1bLinkConfirm	
+link_open_body	нове	Посилання з опису задачі «%1$s» відкриється в браузері.	The link from the description of “%1$s” will open in the browser.	Link z opisu zadania „%1$s” otworzy się w przeglądarce.	common	F1bLinkConfirm	
+link_blocked_schemes	нове	Адреси javascript:, file: й intent: застосунок не відкриває: вони лишаються текстом.	The app doesn't open javascript:, file: or intent: addresses: they stay as text.	Aplikacja nie otwiera adresów javascript:, file: ani intent: — zostają tekstem.	common	F1bLinkConfirm	
+open	нове	Відкрити	Open	Otwórz	common	F1bLinkConfirm	
+# Ф1b · масові дії
+selected_count	нове	one: %1$d вибрано || few: %1$d вибрано || many: %1$d вибрано || other: %1$d вибрано	one: %1$d selected || other: %1$d selected	one: %1$d wybrane || few: %1$d wybrane || many: %1$d wybranych || other: %1$d wybranego	common	F1bBulk	plurals
+bulk_more	нове	Ще	More	Więcej	common	F1bBulk	
+exit_selection_a11y	нове	Вийти з вибору	Exit selection	Zakończ zaznaczanie	common	F1bBulk	
+select_all_a11y	нове	Вибрати всі %1$d	Select all %1$d	Zaznacz wszystkie %1$d	common	F1bBulk	
+tasks_selection_mode_a11y	нове	Задачі, режим вибору	Tasks, selection mode	Zadania, tryb zaznaczania	common	F1bBulk	
+select_task_a11y	нове	Вибрати «%1$s»	Select “%1$s”	Zaznacz „%1$s”	common	F1bBulk	
+deselect_task_a11y	нове	Зняти вибір «%1$s»	Deselect “%1$s”	Odznacz „%1$s”	common	F1bBulk	
+bulk_actions_a11y	нове	Дії з вибраними	Actions for selected	Działania dla zaznaczonych	common	F1bBulk	
+bulk_more_actions_a11y	нове	Ще дії з вибраними	More actions for selected	Więcej działań dla zaznaczonych	common	F1bBulkMore	
+labels_ellipsis	нове	Мітки…	Labels…	Etykiety…	common	F1bBulkMore	
+deadline_ellipsis	нове	Дедлайн…	Deadline…	Termin ostateczny…	common	F1bBulkMore	
+section_ellipsis	нове	Секція…	Section…	Sekcja…	common	F1bBulkMore	
+task_remove_date	є	Прибрати дату	Remove date	Usuń datę	common	F1bBulkMore	main
+bulk_delete	нове	one: Видалити %1$d задачу || few: Видалити %1$d задачі || many: Видалити %1$d задач || other: Видалити %1$d задачі	one: Delete %1$d task || other: Delete %1$d tasks	one: Usuń %1$d zadanie || few: Usuń %1$d zadania || many: Usuń %1$d zadań || other: Usuń %1$d zadania	common	F1bBulkMore	plurals
+bulk_move_title	нове	one: Перенести %1$d задачу? || few: Перенести %1$d задачі? || many: Перенести %1$d задач? || other: Перенести %1$d задачі?	one: Move %1$d task? || other: Move %1$d tasks?	one: Przenieść %1$d zadanie? || few: Przenieść %1$d zadania? || many: Przenieść %1$d zadań? || other: Przenieść %1$d zadania?	common	F1bBulkConfirm	plurals
+bulk_move_body	нове	Вибрано %1$s з %2$s. Вони перейдуть у проєкт «%3$s», секції в них зникнуть.	%1$s from %2$s selected. They will move to project “%3$s” and lose their sections.	Wybrano %1$s z %2$s. Trafią do projektu „%3$s”, a ich sekcje znikną.	common	F1bBulkConfirm	%1$s — inbox_count, %2$s — project_count (родовий: «6 проєктів»)
+more_projects	нове	one: Ще %1$d проєкт || few: Ще %1$d проєкти || many: Ще %1$d проєктів || other: Ще %1$d проєкту	one: %1$d more project || other: %1$d more projects	one: Jeszcze %1$d projekt || few: Jeszcze %1$d projekty || many: Jeszcze %1$d projektów || other: Jeszcze %1$d projektu	common	F1bBulkConfirm	plurals
+bulk_one_undo	нове	Одна дія «Відмінити» поверне все.	One Undo brings everything back.	Jedno „Cofnij” przywróci wszystko.	common	F1bBulkConfirm	
+bulk_move_confirm	нове	Перенести %1$d	Move %1$d	Przenieś %1$d	common	F1bBulkConfirm	
+snackbar_moved_many	нове	one: Перенесено %1$d задачу в «%2$s» || few: Перенесено %1$d задачі в «%2$s» || many: Перенесено %1$d задач в «%2$s» || other: Перенесено %1$d задачі в «%2$s»	one: Moved %1$d task to %2$s || other: Moved %1$d tasks to %2$s	one: Przeniesiono %1$d zadanie do „%2$s” || few: Przeniesiono %1$d zadania do „%2$s” || many: Przeniesiono %1$d zadań do „%2$s” || other: Przeniesiono %1$d zadania do „%2$s”	common	F1bBulkUndo	plurals; ADR-029
+# Ф1b · пошук
+search_tab_all	нове	Усі	All	Wszystkie	common	F1bSearch	
+search_group_sections	нове	Секції	Sections	Sekcje	common	F1bSearch	
+search_match_in_description	нове	збіг в описі	match in description	dopasowanie w opisie	common	F1bSearch	
+close_search_a11y	нове	Закрити пошук	Close search	Zamknij wyszukiwanie	common	F1bSearch	
+clear_query_a11y	нове	Очистити запит	Clear search	Wyczyść zapytanie	common	F1bSearch	
+search_empty_title	нове	Нічого не знайдено	Nothing found	Nic nie znaleziono	common	F1bSearchEmpty	
+search_empty_body	нове	Немає активних задач із «%1$s». Перевірте написання або шукайте серед виконаних і в кошику.	No active tasks with “%1$s”. Check the spelling or search completed tasks and the trash.	Brak aktywnych zadań z „%1$s”. Sprawdź pisownię albo szukaj wśród ukończonych i w koszu.	common	F1bSearchEmpty	
+search_in_completed	нове	Шукати у виконаних	Search completed	Szukaj w ukończonych	common	F1bSearchEmpty	
+search_in_trash	нове	Шукати в кошику	Search trash	Szukaj w koszu	common	F1bSearchEmpty	
+create_task_named	нове	Створити задачу «%1$s»	Create task “%1$s”	Utwórz zadanie „%1$s”	common	F1bSearchEmpty	
+search_hint	нове	Задачі, проєкти, мітки	Tasks, projects, labels	Zadania, projekty, etykiety	common	F1bSearchStart	
+recent_searches	нове	Недавні запити	Recent searches	Ostatnie wyszukiwania	common	F1bSearchStart	ADR-020
+clear	нове	Очистити	Clear	Wyczyść	common	F1bSearchStart	ADR-020
+search_scope_hint	нове	Шукає в назвах і описах задач, у проєктах, секціях і мітках. Працює без мережі.	Searches task names and descriptions, projects, sections and labels. Works offline.	Szuka w nazwach i opisach zadań, w projektach, sekcjach i etykietach. Działa bez sieci.	common	F1bSearchStart	ADR-020
+search_for_a11y	нове	Шукати «%1$s»	Search for “%1$s”	Szukaj „%1$s”	common	F1bSearchStart	
+remove_from_history_a11y	нове	Прибрати «%1$s» з історії	Remove “%1$s” from history	Usuń „%1$s” z historii	common	F1bSearchStart	ADR-020
+search_keys_hint	нове	/ — пошук з будь-якого екрана · ↑ ↓ — рух по результатах · Enter — відкрити деталі праворуч · Esc — закрити пошук	/ — search from any screen · ↑ ↓ — move through results · Enter — open details on the right · Esc — close search	/ — szukaj z dowolnego ekranu · ↑ ↓ — poruszanie po wynikach · Enter — otwórz szczegóły po prawej · Esc — zamknij wyszukiwanie	common	F1bWideSearch	
+# Ф1b · кошик
+trash_project_row	нове	Проєкт «%1$s»	Project “%1$s”	Projekt „%1$s”	common	F1bTrash	
+trash_project_meta	нове	%1$s · %2$s · %3$s	%1$s · %2$s · %3$s	%1$s · %2$s · %3$s	common	F1bTrash	секції · задачі · час
+restore	нове	Відновити	Restore	Przywróć	common	F1bTrash	
+trash_with_subtasks	нове	one: з %1$d підзадачею || few: з %1$d підзадачами || many: з %1$d підзадачами || other: з %1$d підзадачі	one: with %1$d subtask || other: with %1$d subtasks	one: z %1$d podzadaniem || few: z %1$d podzadaniami || many: z %1$d podzadaniami || other: z %1$d podzadania	common	F1bTrash	plurals
+trash_subtask_of	нове	підзадача «%1$s»	subtask of “%1$s”	podzadanie „%1$s”	common	F1bTrash	
+trash_subtask	нове	підзадача	subtask	podzadanie	common	F1bTrashEmpty	
+trash_restore_rule	нове	Задача повертається у свій проєкт і секцію; якщо їх уже немає — у «Вхідні». Підзадачі повертаються разом із батьком, окремо видалена підзадача — до своєї задачі.	A task returns to its project and section; if they're gone, to the Inbox. Subtasks return with their parent; a subtask deleted on its own returns to its task.	Zadanie wraca do swojego projektu i sekcji; jeśli ich już nie ma — do Skrzynki. Podzadania wracają razem z rodzicem, osobno usunięte podzadanie — do swojego zadania.	common	F1bTrash	на F1bTrashEmpty — коротша версія без другої частини; брати цю
+empty_trash_ellipsis	нове	Очистити кошик…	Empty trash…	Opróżnij kosz…	common	F1bTrash	
+trash_menu_a11y	нове	Меню кошика	Trash menu	Menu kosza	common	F1bTrash	
+restore_project_a11y	нове	Відновити проєкт «%1$s» з усіма задачами	Restore project “%1$s” with all tasks	Przywróć projekt „%1$s” ze wszystkimi zadaniami	common	F1bTrash	
+restore_task_a11y	нове	Відновити «%1$s»	Restore “%1$s”	Przywróć „%1$s”	common	F1bTrash	
+empty_trash_title	нове	Очистити кошик?	Empty trash?	Opróżnić kosz?	common	F1bTrashEmpty	
+empty_trash_body	нове	%1$s буде видалено назавжди. Це не можна відмінити.	%1$s will be deleted forever. This can't be undone.	%1$s zostanie usunięte na zawsze. Tego nie można cofnąć.	common	F1bTrashEmpty	%1$s — trash_summary
+empty_trash_backup_note	нове	Резервна копія від %1$s їх не містить, якщо їх створено пізніше.	The backup from %1$s doesn't include them if they were created later.	Kopia zapasowa z %1$s ich nie zawiera, jeśli powstały później.	common	F1bTrashEmpty	
+delete_forever	нове	Видалити назавжди	Delete forever	Usuń na zawsze	common	F1bTrashEmpty	ADR-018: червона заливка
+# Ф1b · «Виконані» й автокопія (ADR-016)
+done_month_count	нове	%1$d за %2$s	%1$d in %2$s	%1$d w %2$s	common	F1bDone	«42 за грудень»; %2$s — місяць у знахідному (uk), у місцевому (pl)
+done_day_today	нове	Сьогодні, %1$s	Today, %1$s	Dziś, %1$s	common	F1bDone	
+done_day_yesterday	нове	Учора, %1$s	Yesterday, %1$s	Wczoraj, %1$s	common	F1bDone	як date_yesterday
+find_in_completed_a11y	нове	Знайти серед виконаних	Search completed	Szukaj wśród ukończonych	common	F1bDone	
+snackbar_reopened	нове	Повернуто: %1$s	Reopened: %1$s	Przywrócono: %1$s	common	F1bDone	
+auto_backup_title	нове	Щоденна копія	Daily backup	Codzienna kopia	common	F1bAutoBackup	ADR-016
+auto_backup_keep	нове	зберігаються 7 останніх	the last 7 are kept	przechowywanych jest 7 ostatnich	common	F1bAutoBackup	
+auto_backup_folder	нове	Папка	Folder	Folder	common	F1bAutoBackup	
+auto_backup_last_ok	нове	%1$s · вдалося	%1$s · succeeded	%1$s · udało się	common	F1bAutoBackup	
+backup_now	нове	Зробити зараз	Back up now	Zrób teraz	common	F1bAutoBackup	
+recent_backups	нове	Останні копії	Recent backups	Ostatnie kopie	common	F1bAutoBackup	
+backup_kind_auto	нове	авто	auto	auto	common	F1bAutoBackup	
+backup_kind_manual	нове	вручну	manual	ręcznie	common	F1bAutoBackup	
+backup_verified	нове	перевірено	verified	sprawdzono	common	F1bAutoBackup	
+auto_backup_rule	нове	Старша копія видаляється лише після того, як нова записалась і пройшла перевірку. Шифрування паролем зʼявиться в одному з наступних оновлень.	An older backup is deleted only after a new one is written and verified. Password encryption will come in a future update.	Starsza kopia jest usuwana dopiero, gdy nowa zostanie zapisana i sprawdzona. Szyfrowanie hasłem pojawi się w jednej z kolejnych aktualizacji.	common	F1bAutoBackup	ADR-022

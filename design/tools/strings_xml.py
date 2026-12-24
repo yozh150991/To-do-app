@@ -15,6 +15,9 @@
    android/values{,-uk,-pl}/strings.xml — для androidApp/src/main/res;
    web-html.json — тексти для webApp/src/wasmJsMain/resources/index.html.
 
+Каталоги пізніших фаз лежать у design/handoff/strings/phases/<фаза>.tsv у тому самому форматі. Перевіряються
+завжди всі; у файли потрапляє Ф1a, а фази — лише з ключем --with f1b,f2 (або --with all).
+
 Ключ --keep-removed лишає рядки зі статусом «прибрати»: так файли можна покласти в код раніше,
 ніж код перестане на них посилатися. --out ШЛЯХ пише файли в іншу теку.
 """
@@ -78,9 +81,22 @@ def placeholders(value):
     return {frozenset(m.group(0) for m in PLACEHOLDER.finditer(t)) for t in texts}
 
 
+PHASES = ROOT / "design/handoff/strings/phases"
+WITH = []
+if "--with" in sys.argv:
+    WITH = sys.argv[sys.argv.index("--with") + 1].split(",")
+
+
 def read_catalogue():
+    rows = read_file(TSV, "f1a")
+    for f in sorted(PHASES.glob("*.tsv")):
+        rows += read_file(f, f.stem)
+    return rows
+
+
+def read_file(path, phase):
     rows = []
-    lines = TSV.read_text(encoding="utf-8").splitlines()
+    lines = path.read_text(encoding="utf-8").splitlines()
     header = lines[0].split("\t")
     for n, line in enumerate(lines[1:], start=2):
         if not line.strip() or line.startswith("#"):
@@ -89,6 +105,7 @@ def read_catalogue():
         cells += [""] * (len(header) - len(cells))
         row = dict(zip(header, cells))
         row["line"] = n
+        row["phase"] = phase
         rows.append(row)
     return rows
 
@@ -145,13 +162,19 @@ def write_xml(path, strings, plurals, android):
 
 
 def main():
-    rows = read_catalogue()
+    all_rows = read_catalogue()
     seen = set()
-    for row in rows:
-        if row["key"] in seen:
-            errors.append(f"{row['key']}: ключ двічі")
+    for row in all_rows:
+        if row["key"] in seen and row["status"] == "нове":
+            errors.append(f"{row['key']}: ключ двічі ({row['phase']})")
         seen.add(row["key"])
         check(row)
+    rows = [r for r in all_rows if r["phase"] == "f1a" or "all" in WITH or r["phase"] in WITH]
+    counts = {}
+    for r in all_rows:
+        if r["status"] != "прибрати":
+            counts[r["phase"]] = counts.get(r["phase"], 0) + 1
+    print("Ключів за фазами:", ", ".join(f"{k} {v}" for k, v in counts.items()))
     report = {"є": 0, "змінено": 0, "нове": 0, "прибрати": 0}
     web = {}
     for target, base_dir in (("common", COMPOSE), ("android", ANDROID)):

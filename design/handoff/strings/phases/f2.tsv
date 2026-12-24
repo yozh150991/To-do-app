@@ -1,0 +1,140 @@
+key	status	uk	en	pl	where	boards	source
+# Ф2 · повний Quick Add
+quick_add_recognized_a11y	нове	Розпізнані властивості	Recognized properties	Rozpoznane właściwości	common	F2QuickAddFull	
+quick_add_reminder_before_a11y	нове	Нагадування о %1$s, за %2$s до терміну	Reminder at %1$s, %2$s before the due time	Przypomnienie o %1$s, %2$s przed terminem	common	F2QuickAddFull	
+quick_add_deadline_a11y	нове	Дедлайн %1$s	Deadline %1$s	Termin ostateczny %1$s	common	F2QuickAddFull	
+quick_add_deadline_next_year	нове	Дедлайн %1$s уже минув цього року — дата взята наступного: %2$s. Дотик до підсвіченого слова повертає його в назву.	Deadline %1$s has already passed this year, so next year's date is used: %2$s. Tap the highlighted word to put it back in the name.	Termin ostateczny %1$s już minął w tym roku — przyjęto datę z następnego roku: %2$s. Dotknij podświetlonego słowa, aby wróciło do nazwy.	common	F2QuickAddFull	
+quick_add_name_preview	нове	Назва: «%1$s»	Name: “%1$s”	Nazwa: „%1$s”	common	F2QuickAddFull	
+ambiguous_date_question	нове	«%1$s» — яка дата?	“%1$s”: which date?	„%1$s” — jaka data?	common	F2QuickAddAmbiguous	ADR §8и п. 1: «Додати» заблоковано, доки не уточнено
+ambiguous_day_month	нове	день.місяць, як у мові	day.month, as in the language	dzień.miesiąc, jak w języku	common	F2QuickAddAmbiguous	
+ambiguous_month_day	нове	місяць.день	month.day	miesiąc.dzień	common	F2QuickAddAmbiguous	
+ambiguous_reminder_question	нове	«%1$s» — коли нагадати?	“%1$s”: when to remind?	„%1$s” — kiedy przypomnieć?	common	F2QuickAddAmbiguous	
+reminder_before	нове	За %1$s до	%1$s before	%1$s przed	common	F2QuickAddAmbiguous	
+reminder_needs_due_time	нове	потрібен час задачі	needs a task time	wymaga godziny zadania	common	F2QuickAddAmbiguous	
+reminder_in	нове	Через %1$s	In %1$s	Za %1$s	common	F2QuickAddAmbiguous	
+reminder_at_today	нове	о %1$s сьогодні	at %1$s today	o %1$s dziś	common	F2QuickAddAmbiguous	
+clarify_count	нове	Уточніть %1$d з %2$d	Clarify %1$d of %2$d	Doprecyzuj %1$d z %2$d	common	F2QuickAddAmbiguous	
+word_kept_in_name	нове	«%1$s» лишено в назві	“%1$s” kept in the name	„%1$s” zostawiono w nazwie	common	F2QuickAddText	
+recognize_again	нове	Розпізнати знову	Recognize again	Rozpoznaj ponownie	common	F2QuickAddText	
+quick_add_description_hint	нове	Після « // » — опис задачі. URL і «https://» опис не відкривають. Назва: «%1$s».	After “ // ” comes the task description. A URL or “https://” doesn't start a description. Name: “%1$s”.	Po „ // ” — opis zadania. URL i „https://” nie rozpoczynają opisu. Nazwa: „%1$s”.	common	F2QuickAddText	
+description_a11y	нове	Опис: %1$s	Description: %1$s	Opis: %1$s	common	F2QuickAddText	
+add_date	нове	Додати дату	Add date	Dodaj datę	common	F2QuickAddText	
+repeat	нове	Повтор	Repeat	Powtarzanie	common	F2QuickAddRepeat	
+repeat_every_n_days	нове	one: Кожен %1$d день || few: Кожні %1$d дні || many: Кожні %1$d днів || other: Кожні %1$d дня	one: Every %1$d day || other: Every %1$d days	one: Co %1$d dzień || few: Co %1$d dni || many: Co %1$d dni || other: Co %1$d dnia	common	F2QuickAddRepeat	plurals
+repeat_range	нове	%1$s, з %2$s до %3$s включно	%1$s, from %2$s to %3$s inclusive	%1$s, od %2$s do %3$s włącznie	common	F2QuickAddRepeat	
+next_occurrences	нове	Наступні появи	Next occurrences	Następne wystąpienia	common	F2QuickAddRepeat	
+repeat_anchor	нове	Відлік	Counted from	Liczone od	common	F2QuickAddRepeat	
+repeat_anchor_schedule_hint	нове	За розкладом — пропуск не зсуває дати	By schedule: skipping doesn't shift dates	Według harmonogramu — pominięcie nie przesuwa dat	common	F2QuickAddRepeat	
+repeat_after_completion_hint	нове	«кожні 3 дні після виконання» рахує від дня виконання. Змінити — дотик до чипа «%1$s».	“every 3 days after completion” counts from the day it's completed. To change it, tap the “%1$s” chip.	„co 3 dni po ukończeniu” liczy od dnia ukończenia. Aby zmienić, dotknij elementu „%1$s”.	common	F2QuickAddRepeat	приклад фрази — у мові інтерфейсу
+preview_a11y	нове	Превʼю	Preview	Podgląd	common	F2QuickAddRepeat, F2Multiline	і F2Multiline (дошку виправлено)
+pasted_lines	нове	one: Вставлено %1$d рядок || few: Вставлено %1$d рядки || many: Вставлено %1$d рядків || other: Вставлено %1$d рядка	one: Pasted %1$d line || other: Pasted %1$d lines	one: Wklejono %1$d wiersz || few: Wklejono %1$d wiersze || many: Wklejono %1$d wierszy || other: Wklejono %1$d wiersza	common	F2Multiline	plurals
+how_to_create	нове	Як створити?	How to create?	Jak utworzyć?	common	F2Multiline	
+one_task	нове	Одна задача	One task	Jedno zadanie	common	F2Multiline	
+separate_tasks	нове	%1$d окремих	%1$d separate	%1$d osobnych	common	F2Multiline	
+invalid_date_kept	нове	%1$s — немає такої дати, лишиться в назві	%1$s isn't a real date, it stays in the name	%1$s — nie ma takiej daty, zostanie w nazwie	common	F2Multiline	
+create_tasks	нове	one: Створити %1$d задачу || few: Створити %1$d задачі || many: Створити %1$d задач || other: Створити %1$d задачі	one: Create %1$d task || other: Create %1$d tasks	one: Utwórz %1$d zadanie || few: Utwórz %1$d zadania || many: Utwórz %1$d zadań || other: Utwórz %1$d zadania	common	F2Multiline, F2ShareMultiple	plurals
+# Ф2 · налаштування Quick Add
+qa_settings_recognize	нове	Розпізнавати дати й токени	Recognize dates and tokens	Rozpoznawaj daty i tokeny	common	F2QuickAddSettings	
+qa_settings_recognize_off	нове	Вимкнено — усе лишається текстом назви	Off: everything stays in the name	Wyłączone — wszystko zostaje tekstem nazwy	common	F2QuickAddSettings	
+qa_settings_description	нове	Опис після « // »	Description after “ // ”	Opis po „ // ”	common	F2QuickAddSettings	
+qa_settings_description_example	нове	«Купити фільтр // модель X»	“Buy a filter // model X”	„Kupić filtr // model X”	common	F2QuickAddSettings	
+qa_settings_at_labels	нове	@ для міток	@ for labels	@ dla etykiet	common	F2QuickAddSettings	
+qa_settings_at_labels_hint	нове	Як у Todoist; не всередині адреси пошти	As in Todoist; not inside an email address	Jak w Todoist; nie w adresie e-mail	common	F2QuickAddSettings	
+qa_settings_buttons	нове	Кнопки під полем	Buttons below the field	Przyciski pod polem	common	F2QuickAddSettings	
+qa_settings_default_project	нове	Проєкт за замовчуванням	Default project	Domyślny projekt	common	F2QuickAddSettings	
+qa_settings_default_project_hint	нове	З екрана проєкту, віджета чи «Поділитися» береться їхній проєкт.	From a project screen, widget or Share, their project is used.	Z ekranu projektu, widżetu lub „Udostępnij” brany jest ich projekt.	common	F2QuickAddSettings	
+move_item_up_a11y	нове	«%1$s» вище, %2$d з %3$d	“%1$s” up, %2$d of %3$d	„%1$s” wyżej, %2$d z %3$d	common	F2QuickAddSettings	
+move_item_down_a11y	нове	«%1$s» нижче	“%1$s” down	„%1$s” niżej	common	F2QuickAddSettings	
+# Ф2 · «Поділитися»
+share_source	нове	Джерело · %1$s	Source · %1$s	Źródło · %1$s	common	F2ShareSingle	
+share_from_browser	нове	з браузера	from the browser	z przeglądarki	common	F2ShareSingle	
+chip_label	нове	Мітка	Label	Etykieta	common	F2ShareSingle	
+share_single_hint	нове	Назва — заголовок, який передав застосунок, без HTML. Посилання збережеться як джерело задачі й відкриється лише з підтвердженням.	The name is the title the app sent, without HTML. The link is saved as the task's source and opens only after you confirm.	Nazwa to tytuł przekazany przez aplikację, bez HTML. Link zostanie zapisany jako źródło zadania i otworzy się tylko po potwierdzeniu.	common	F2ShareSingle	
+shared_from	нове	Поділилися з %1$s	Shared from %1$s	Udostępniono z %1$s	common	F2ShareSingle	
+remove_source_a11y	нове	Прибрати джерело	Remove source	Usuń źródło	common	F2ShareSingle	
+shared_links	нове	one: Поділилися %1$d посиланням || few: Поділилися %1$d посиланнями || many: Поділилися %1$d посиланнями || other: Поділилися %1$d посилання	one: Shared %1$d link || other: Shared %1$d links	one: Udostępniono %1$d link || few: Udostępniono %1$d linki || many: Udostępniono %1$d linków || other: Udostępniono %1$d linku	common	F2ShareMultiple	plurals
+shared_from_into	нове	З %1$s · у «%2$s»	From %1$s · to %2$s	Z %1$s · do „%2$s”	common	F2ShareMultiple	
+separate_tasks_title	нове	Окремі задачі	Separate tasks	Osobne zadania	common	F2ShareMultiple	
+share_duplicate	нове	уже є задача з цим посиланням	a task with this link already exists	zadanie z tym linkiem już istnieje	common	F2ShareMultiple	
+share_duplicate_hint	нове	Дубль не вибрано: повторне «Поділитися» не створює ту саму задачу вдруге.	The duplicate isn't selected: sharing again doesn't create the same task twice.	Duplikat nie jest zaznaczony: ponowne „Udostępnij” nie tworzy tego samego zadania drugi raz.	common	F2ShareMultiple	
+# Ф2 · вибір повтору
+repeat_daily	нове	Щодня	Daily	Codziennie	common	F2RepeatPicker	
+repeat_weekdays	нове	Робочі дні	Weekdays	Dni robocze	common	F2RepeatPicker	
+repeat_weekly_on	нове	Щотижня в %1$s	Weekly on %1$s	Co tydzień w %1$s	common	F2RepeatPicker	%1$s — weekday_* (uk знахідний: «в сб»)
+repeat_monthly_on	нове	Щомісяця %1$d-го	Monthly on the %1$d	Co miesiąc %1$d.	common	F2RepeatPicker	en: порядковий суфікс — у коді
+repeat_yearly_on	нове	Щороку %1$s	Yearly on %1$s	Co roku %1$s	common	F2RepeatPicker	
+repeat_every	нове	Кожні	Every	Co	common	F2RepeatPicker	
+unit_week	нове	тиждень	week	tydzień	common	F2RepeatPicker	
+weekdays_a11y	нове	Дні тижня	Days of the week	Dni tygodnia	common	F2RepeatPicker	
+repeat_next_counted	нове	Наступна дата рахується	Next date is counted	Następna data liczona jest	common	F2RepeatPicker	
+repeat_by_schedule	нове	За розкладом	By schedule	Według harmonogramu	common	F2RepeatPicker	
+repeat_from_completion	нове	Від виконання	From completion	Od ukończenia	common	F2RepeatPicker	
+repeat_ends	нове	Закінчується	Ends	Kończy się	common	F2RepeatPicker	
+repeat_ends_never	нове	Ніколи	Never	Nigdy	common	F2RepeatPicker	
+repeat_ends_on_date	нове	До дати	On a date	Do daty	common	F2RepeatPicker	
+repeat_ends_after	нове	Після N разів	After N times	Po N razach	common	F2RepeatPicker	на F2WideRepeat «Після N» — брати повний текст
+repeat_summary_weekly	нове	Щосуботи; наступна — %1$s. Пропущена субота не зсуває наступні.	Every Saturday; next: %1$s. A skipped Saturday doesn't shift the next ones.	W każdą sobotę; następna — %1$s. Pominięta sobota nie przesuwa kolejnych.	common	F2RepeatPicker	приклад для суботи; у коді — з назвою дня
+repeat_in_days	нове	one: за %1$d день || few: за %1$d дні || many: за %1$d днів || other: за %1$d дня	one: in %1$d day || other: in %1$d days	one: za %1$d dzień || few: za %1$d dni || many: za %1$d dni || other: za %1$d dnia	common	F2WideRepeat	plurals
+repeat_of_task_a11y	нове	Повтор задачі «%1$s»	Repeat of “%1$s”	Powtarzanie zadania „%1$s”	common	F2WideRepeat	
+back_to_details_a11y	нове	Назад до деталей «%1$s»	Back to details of “%1$s”	Wróć do szczegółów „%1$s”	common	F2WideRepeat	
+# Ф2 · повтори на «Сьогодні» й дії
+schedule_ended_group	нове	Розклад закінчився	Schedule ended	Harmonogram zakończony	common	F2RecurToday	
+schedule_ended_detail	нове	%1$d разів — усі пройдено або пропущено	%1$d times, all done or skipped	%1$d razy — wszystkie wykonane lub pominięte	common	F2RecurToday	
+resume_repeat	нове	Відновити повтор	Resume repeat	Wznów powtarzanie	common	F2RecurToday	
+snackbar_completed_next	нове	Виконано · далі %1$s	Completed · next %1$s	Ukończono · następnie %1$s	common	F2RecurToday	
+occurrence_meta	нове	%1$s · %2$s, поява %3$d з %4$d	%1$s · %2$s, occurrence %3$d of %4$d	%1$s · %2$s, wystąpienie %3$d z %4$d	common	F2RecurActions	
+next_date	нове	наступна: %1$s	next: %1$s	następna: %1$s	common	F2RecurActions	
+complete_and_reset_subtasks	нове	Виконати й скинути підзадачі	Complete and reset subtasks	Ukończ i zresetuj podzadania	common	F2RecurActions	
+subtasks_will_reopen	нове	one: %1$d виконана підзадача стане невиконаною || few: %1$d виконані підзадачі стануть невиконаними || many: %1$d виконаних підзадач стануть невиконаними || other: %1$d виконаної підзадачі стануть невиконаними	one: %1$d completed subtask will be reopened || other: %1$d completed subtasks will be reopened	one: %1$d ukończone podzadanie wróci do nieukończonych || few: %1$d ukończone podzadania wrócą do nieukończonych || many: %1$d ukończonych podzadań wróci do nieukończonych || other: %1$d ukończonego podzadania wróci do nieukończonych	common	F2RecurActions	plurals
+skip_occurrence	нове	Пропустити цю появу	Skip this occurrence	Pomiń to wystąpienie	common	F2RecurActions	
+skip_occurrence_hint	нове	без виконання, наступна: %1$s	not completed, next: %1$s	bez ukończenia, następna: %1$s	common	F2RecurActions	
+reschedule_this_only	нове	Перенести лише цю…	Reschedule only this one…	Przenieś tylko to…	common	F2RecurActions	
+reschedule_this_only_hint	нове	решта серії не зміниться	the rest of the series stays the same	reszta serii się nie zmieni	common	F2RecurActions	
+change_repeat	нове	Змінити повтор…	Change repeat…	Zmień powtarzanie…	common	F2RecurActions	
+change_repeat_hint	нове	для всієї серії	for the whole series	dla całej serii	common	F2RecurActions	
+stop_repeat_ellipsis	нове	Зупинити повтор…	Stop repeat…	Zatrzymaj powtarzanie…	common	F2RecurActions	
+stop_repeat_hint	нове	задача лишиться без дати	the task will have no date	zadanie zostanie bez daty	common	F2RecurActions	
+recurring_actions_a11y	нове	Дії з повторюваною задачею	Actions for the recurring task	Działania dla zadania cyklicznego	common	F2RecurActions	
+stop_repeat_title	нове	Зупинити повтор?	Stop repeat?	Zatrzymać powtarzanie?	common	F2RecurStop	
+stop_repeat_body	нове	Наступні появи не створюватимуться. Задача «%1$s» лишиться відкритою без дати; %2$s збережуться в історії.	No more occurrences will be created. “%1$s” will stay open with no date; %2$s will be kept in the history.	Kolejne wystąpienia nie będą tworzone. Zadanie „%1$s” zostanie otwarte bez daty; %2$s zostanie w historii.	common	F2RecurStop	%2$s — completions_count
+completions_count	нове	one: %1$d виконання || few: %1$d виконання || many: %1$d виконань || other: %1$d виконання	one: %1$d completion || other: %1$d completions	one: %1$d ukończenie || few: %1$d ukończenia || many: %1$d ukończeń || other: %1$d ukończenia	common	F2RecurStop	plurals
+stop_repeat_resume_note	нове	Повтор можна відновити з деталей задачі.	You can resume the repeat from the task details.	Powtarzanie można wznowić w szczegółach zadania.	common	F2RecurStop	
+stop	нове	Зупинити	Stop	Zatrzymaj	common	F2RecurStop	
+# Ф2 · широкий екран
+quick_add_from_screen	нове	з екрана «%1$s»	from “%1$s”	z ekranu „%1$s”	common	F2WideQuickAdd	
+remind	нове	Нагадати	Remind	Przypomnij	common	F2WideQuickAdd	
+quick_add_project_replaced	нове	Проєкт з екрана замінено на #%1$s з запису.	The screen's project was replaced with #%1$s from the text.	Projekt z ekranu zastąpiono #%1$s z wpisu.	common	F2WideQuickAdd	далі — quick_add_deadline_next_year без останнього речення
+quick_add_keys_hint	нове	Enter — додати · Tab — до чипів · Esc — закрити	Enter: add · Tab: to chips · Esc: close	Enter — dodaj · Tab — do elementów · Esc — zamknij	common	F2WideQuickAdd	
+# Ф2 · доімпорт повторів (ADR-021)
+deferred_recurring_ready	нове	Повтори вже працюють. Створіть файл скриптом перенесення в режимі повторів і додайте його сюди: задачі додадуться до наявних, без дублів, з тим самим звʼязком із Todoist.	Recurring tasks work now. Create a file with the import script in recurring mode and add it here: the tasks will be added to the existing ones, without duplicates and with the same link to Todoist.	Powtórzenia już działają. Utwórz plik skryptem przenoszenia w trybie powtórzeń i dodaj go tutaj: zadania dołączą do istniejących, bez duplikatów, z tym samym powiązaniem z Todoist.	common	F2Deferred	ADR-021
+add_recurring_from_file	нове	Додати повтори з файлу…	Add recurring tasks from file…	Dodaj powtórzenia z pliku…	common	F2Deferred	ADR-021
+deferred_recurring_file_hint	нове	Файл створює import.ts --recurring-only. Рядок «Ще в Todoist» зникне з «Огляду», щойно всі повтори буде додано.	The file is made by import.ts --recurring-only. The “Still in Todoist” row disappears from Browse as soon as all recurring tasks are added.	Plik tworzy import.ts --recurring-only. Wiersz „Nadal w Todoist” zniknie z Przeglądu, gdy wszystkie powtórzenia zostaną dodane.	common	F2Deferred	
+recurring_preview_ok	нове	Файл цілий. Повтори з Todoist, формат v%1$d, контрольна сума збігається.	The file is intact. Recurring tasks from Todoist, format v%1$d, checksum matches.	Plik jest cały. Powtórzenia z Todoist, format v%1$d, suma kontrolna się zgadza.	common	F2ImportPreview	
+row_recurring_tasks	нове	Повторювані задачі	Recurring tasks	Zadania cykliczne	common	F2ImportPreview	
+row_subtasks_under	нове	Підзадачі під ними	Subtasks under them	Podzadania pod nimi	common	F2ImportPreview	
+row_rule_recognized	нове	Правило розпізнано	Rule recognized	Reguła rozpoznana	common	F2ImportPreview	
+row_rule_check	нове	Перевірити правило	Rule to check	Reguła do sprawdzenia	common	F2ImportPreview	
+row_already_in_app	нове	Уже є в застосунку	Already in the app	Już w aplikacji	common	F2ImportPreview	
+rules_to_check	нове	one: %1$d правило треба перевірити || few: %1$d правила треба перевірити || many: %1$d правил треба перевірити || other: %1$d правила треба перевірити	one: %1$d rule needs checking || other: %1$d rules need checking	one: %1$d regułę trzeba sprawdzić || few: %1$d reguły trzeba sprawdzić || many: %1$d reguł trzeba sprawdzić || other: %1$d reguły trzeba sprawdzić	common	F2ImportPreview	plurals; ADR-021
+rules_to_check_body	нове	Ці задачі стануть на дату наступної появи з позначкою «перевірити повтор». Виконати їх можна після того, як ви підтвердите або виправите правило.	These tasks will be placed on their next occurrence date marked “check repeat”. You can complete them after you confirm or fix the rule.	Te zadania trafią na datę następnego wystąpienia z oznaczeniem „sprawdź powtarzanie”. Można je ukończyć po potwierdzeniu lub poprawieniu reguły.	common	F2ImportPreview	
+recurring_merge_note	нове	Повтори додадуться до наявних задач, нічого не перезапишеться. Звʼязок кожного запису з Todoist збережеться.	Recurring tasks will be added to existing tasks; nothing will be overwritten. Each item's link to Todoist will be kept.	Powtórzenia dołączą do istniejących zadań, nic nie zostanie nadpisane. Powiązanie każdego wpisu z Todoist zostanie zachowane.	common	F2ImportPreview	
+add_recurring_confirm	нове	one: Додати %1$d повтор || few: Додати %1$d повтори || many: Додати %1$d повторів || other: Додати %1$d повтору	one: Add %1$d recurring task || other: Add %1$d recurring tasks	one: Dodaj %1$d powtórzenie || few: Dodaj %1$d powtórzenia || many: Dodaj %1$d powtórzeń || other: Dodaj %1$d powtórzenia	common	F2ImportPreview	plurals; ADR-021
+recurring_added_title	нове	Повтори додано	Recurring tasks added	Powtórzenia dodane	common	F2ImportDone	ADR-021
+recurring_added_body	нове	%1$s тепер тут. У Todoist нічого не лишилося.	%1$s are here now. Nothing is left in Todoist.	%1$s są teraz tutaj. W Todoist nic nie zostało.	common	F2ImportDone	%1$s — deferred_count
+recurring_waiting_check	нове	one: %1$d повтор чекає перевірки || few: %1$d повтори чекають перевірки || many: %1$d повторів чекають перевірки || other: %1$d повтору чекають перевірки	one: %1$d recurring task awaits checking || other: %1$d recurring tasks await checking	one: %1$d powtórzenie czeka na sprawdzenie || few: %1$d powtórzenia czekają na sprawdzenie || many: %1$d powtórzeń czeka na sprawdzenie || other: %1$d powtórzenia czeka na sprawdzenie	common	F2ImportDone	plurals
+recurring_waiting_check_body	нове	Вони вже стоять на своїх датах. Перед першим виконанням підтвердьте правило або виправте його.	They're already on their dates. Before the first completion, confirm the rule or fix it.	Są już na swoich datach. Przed pierwszym ukończeniem potwierdź regułę albo ją popraw.	common	F2ImportDone	
+check_recurring	нове	one: Перевірити %1$d повтор || few: Перевірити %1$d повтори || many: Перевірити %1$d повторів || other: Перевірити %1$d повтору	one: Check %1$d recurring task || other: Check %1$d recurring tasks	one: Sprawdź %1$d powtórzenie || few: Sprawdź %1$d powtórzenia || many: Sprawdź %1$d powtórzeń || other: Sprawdź %1$d powtórzenia	common	F2ImportDone	plurals; ADR-021
+from_todoist_date	нове	з Todoist · %1$s	from Todoist · %1$s	z Todoist · %1$s	common	F2NeedsReview	
+needs_review_title	нове	Потрібно перевірити повтор	Repeat needs checking	Trzeba sprawdzić powtarzanie	common	F2NeedsReview	ADR-021
+needs_review_body	нове	Потрібно перевірити повтор. Виконати задачу можна після того, як правило підтверджено: інакше наступна дата може бути хибною.	The repeat needs checking. You can complete the task once the rule is confirmed; otherwise the next date may be wrong.	Trzeba sprawdzić powtarzanie. Zadanie można ukończyć po potwierdzeniu reguły: inaczej następna data może być błędna.	common	F2NeedsReview	
+rule_in_todoist	нове	Правило в Todoist	Rule in Todoist	Reguła w Todoist	common	F2NeedsReview	ADR-021
+rule_as_read	нове	Як прочитано	How we read it	Jak odczytano	common	F2NeedsReview	ADR-021 називає «Як ми його прочитали»; на дошці коротше — брати дошку
+rule_exceptions_unsupported	нове	винятки не підтримуються	exceptions aren't supported	wyjątki nie są obsługiwane	common	F2NeedsReview	
+rule_confirm	нове	Так, правило правильне	Yes, the rule is right	Tak, reguła jest poprawna	common	F2NeedsReview	ADR-021
+next_dates	нове	далі %1$s	next %1$s	następnie %1$s	common	F2NeedsReview	
+rule_edit	нове	Редагувати правило…	Edit rule…	Edytuj regułę…	common	F2NeedsReview	ADR-021
+rule_edit_hint	нове	відкриє вибір повтору	opens the repeat picker	otworzy wybór powtarzania	common	F2NeedsReview	
+rule_confirm_one_time	нове	Підтвердити як одноразову…	Confirm as one-time…	Potwierdź jako jednorazowe…	common	F2NeedsReview	ADR-021
+rule_confirm_one_time_hint	нове	повтор зникне, правило з Todoist лишиться в історії	the repeat goes away; the Todoist rule stays in the history	powtarzanie zniknie, reguła z Todoist zostanie w historii	common	F2NeedsReview	
+needs_review_footer	нове	Доки правило не підтверджено, задача стоїть на даті наступної появи з позначкою «перевірити повтор».	Until the rule is confirmed, the task stays on its next occurrence date marked “check repeat”.	Dopóki reguła nie zostanie potwierdzona, zadanie stoi na dacie następnego wystąpienia z oznaczeniem „sprawdź powtarzanie”.	common	F2NeedsReview	
+what_to_do_with_repeat_a11y	нове	Що зробити з повтором	What to do with the repeat	Co zrobić z powtarzaniem	common	F2NeedsReview	

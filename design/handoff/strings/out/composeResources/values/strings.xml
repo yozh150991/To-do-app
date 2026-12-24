@@ -268,7 +268,7 @@
     <string name="project_delete_body">The project has %1$s and %2$s. What should happen to the tasks?</string>
     <string name="project_delete_move_inbox">Move to Inbox</string>
     <string name="project_delete_with_tasks">Delete with the project</string>
-    <string name="project_delete_with_tasks_summary">Tasks go to the trash</string>
+    <string name="project_delete_with_tasks_summary">The tasks will be deleted</string>
     <string name="project_archive_instead">Archive instead</string>
     <string name="project_delete_confirm">Delete project</string>
     <string name="settings_group_reminders">Reminders</string>
@@ -395,10 +395,6 @@
     <plurals name="done_count">
         <item quantity="one">%1$d done</item>
         <item quantity="other">%1$d done</item>
-    </plurals>
-    <plurals name="completed_count">
-        <item quantity="one">%1$d completed</item>
-        <item quantity="other">%1$d completed</item>
     </plurals>
     <plurals name="deferred_todoist">
         <item quantity="one">Still in Todoist: %1$d recurring task</item>

@@ -268,7 +268,7 @@
     <string name="project_delete_body">У проєкті %1$s й %2$s. Що зробити із задачами?</string>
     <string name="project_delete_move_inbox">Перенести у «Вхідні»</string>
     <string name="project_delete_with_tasks">Видалити разом із проєктом</string>
-    <string name="project_delete_with_tasks_summary">Задачі перейдуть у кошик</string>
+    <string name="project_delete_with_tasks_summary">Задачі буде видалено</string>
     <string name="project_archive_instead">Архівувати замість видалення</string>
     <string name="project_delete_confirm">Видалити проєкт</string>
     <string name="settings_group_reminders">Нагадування</string>
@@ -401,12 +401,6 @@
         <item quantity="few">виконано %1$d</item>
         <item quantity="many">виконано %1$d</item>
         <item quantity="other">виконано %1$d</item>
-    </plurals>
-    <plurals name="completed_count">
-        <item quantity="one">%1$d виконана</item>
-        <item quantity="few">%1$d виконані</item>
-        <item quantity="many">%1$d виконаних</item>
-        <item quantity="other">%1$d виконаної</item>
     </plurals>
     <plurals name="deferred_todoist">
         <item quantity="one">Ще в Todoist: %1$d повторювана задача</item>
